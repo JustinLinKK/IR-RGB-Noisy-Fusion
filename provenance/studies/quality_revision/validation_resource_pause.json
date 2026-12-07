@@ -1,0 +1,6 @@
+{
+  "validation_pid": 366358,
+  "started_utc": "2026-12-07T16:03:40.882540+00:00",
+  "resumed_utc": "2026-12-07T16:05:40.999091+00:00",
+  "purpose": "Preserve the approved 9,000-step snapshots inside the 16:16 training cutoff. Same model, predictions, gates, and immutable candidate pool."
+}

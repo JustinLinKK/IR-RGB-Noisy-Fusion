@@ -1,0 +1,12 @@
+{
+  "measured_file_sha256": "f3d65eda25e8230098aea51a74e626aae1e4bd2ff6352978c735bbaeb70d76a5",
+  "replay_file_sha256": "c2131194c58532c2eb3997974d93e48387bb0036ee989de56b902387c981396e",
+  "identical_graph_and_initializer_sha256": "297768aec0c85e2000a0cbd634717cf22656f72cde8e652de5270bb8be4de975",
+  "differing_metadata_keys": [
+    "date"
+  ],
+  "byte_identical_after_restoring_recorded_metadata": true,
+  "measured_export_date": "2026-12-07T07:38:56.898039-08:00",
+  "published_export_source_sha256": "7b8c35ed594ff708dcc2c98e78e643124d4970b0e665fb1bddc80c4f0125a66c",
+  "trtexec_sha256": "b800990508793a9bf50713d78d4fedfe475381d8cd749abda80909b9197fa1c4"
+}

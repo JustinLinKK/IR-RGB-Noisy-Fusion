@@ -1,6 +1,6 @@
 {
-  "selection_sha256": "0d59662435034d0a666c762626ade3a986c95ca51ee74c4dd5867ea696da16ef",
-  "checkpoint_sha256": "89fa2363e6b884a2281aa47359c586b00fe0f2737afdfba632a73cf06bb908e0",
+  "selection_sha256": "3483c232c7f078033065634c6c246e94421814fa6a8bb0b2efbca1011df87728",
+  "checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
   "method": "proposed",
   "domain": "own",
   "split_manifest_sha256": "483f47fd9718b43959a9f75807b3ce6261424c20171a0e08372aa63dfbcaf327",

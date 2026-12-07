@@ -1,0 +1,23 @@
+{
+  "complete": false,
+  "step": 3270,
+  "seconds": 878.505672454834,
+  "stopped_by_signal": true,
+  "candidates": [
+    {
+      "candidate": "task_repair",
+      "step": 2000,
+      "architecture": "signal_aware",
+      "checkpoint": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/training/task_repair/step_002000.pt",
+      "checkpoint_sha256": "b1ad2ccdd4d5e2ff56c1afc27ab028e75f05e7f038a41c3da6a20af22aa77fea"
+    },
+    {
+      "candidate": "task_repair",
+      "step": 3270,
+      "architecture": "signal_aware",
+      "checkpoint": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/training/task_repair/step_003270.pt",
+      "checkpoint_sha256": "42d904a838ac7bd7151d5bf6521cb796670a5f9aa48e3cfa9c0bf44f1af2a9f5"
+    }
+  ],
+  "detector_sha256_unchanged": true
+}

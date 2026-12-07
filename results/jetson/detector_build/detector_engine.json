@@ -1,0 +1,17 @@
+{
+  "build": [
+    "/usr/src/tensorrt/bin/trtexec",
+    "--onnx=research_detector/fruit3_detector.onnx",
+    "--saveEngine=research_detector/fruit3_detector.engine",
+    "--fp16",
+    "--noTF32",
+    "--inputIOFormats=fp16:chw",
+    "--outputIOFormats=fp16:chw",
+    "--memPoolSize=workspace:1024",
+    "--builderOptimizationLevel=3",
+    "--skipInference"
+  ],
+  "checkpoint_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f",
+  "engine_sha256": "1fedeb61f43b359d8c344bbafd0811026636df815555ef9347a0677e17a432e9",
+  "onnx_sha256": "f3d65eda25e8230098aea51a74e626aae1e4bd2ff6352978c735bbaeb70d76a5"
+}

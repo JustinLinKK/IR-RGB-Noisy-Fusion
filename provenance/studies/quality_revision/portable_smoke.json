@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "distributed_input_checkpoint_sha256": "89fa2363e6b884a2281aa47359c586b00fe0f2737afdfba632a73cf06bb908e0",
+  "source_state_sha256": "a6cf4774b7d7da8ffe8a58c942a02c63a51b36a3cc5669260b63aa50fc43db55",
+  "portable_step_state_sha256": "17561812e4ed81f8750458af55ad8569e9ce3389a014f66ebd856418dafa9674",
+  "research_step_state_sha256": "17561812e4ed81f8750458af55ad8569e9ce3389a014f66ebd856418dafa9674",
+  "one_update_nonzero": true,
+  "max_parameter_change": 1.0013580322265625e-05,
+  "max_parameter_error_between_implementations": 0.0,
+  "blend_exact": true,
+  "blend_state_sha256": "d1985414bcb48a2bd9aa8060f50a58471d8a7a6410bfc1c3eedffd8d734ea8dd",
+  "dataset_distribution_verified": true
+}

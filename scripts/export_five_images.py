@@ -17,5 +17,5 @@ def main():
   rs=public_seed('public-val',row['id'],'rgb');ns=public_seed('public-val',row['id'],'ir')
  nr=corrupt(r,np.random.default_rng(rs),profile,'medium');ni=corrupt(n,np.random.default_rng(ns),profile,'medium');a.output.mkdir(parents=True,exist_ok=True)
  for name,x in [('rgb_clean',r),('rgb_noisy',nr),('ir_clean',n),('ir_noisy',ni),('teacher_fusion',t)]:png(a.output/(name+'.png'),x)
- write(a.output/'sample.json',{'id':a.id,'source':a.source,'rgb_noise_seed':rs,'ir_noise_seed':ns,'noise_profile_sha256':sha(ROOT/'configs/noise_profile.json'),'five_images':True,'input_pairs':[['rgb_clean','ir_clean'],['rgb_noisy','ir_clean'],['rgb_clean','ir_noisy'],['rgb_noisy','ir_noisy']],'target':'teacher_fusion','png_noise_quantized_for_display':True,'benchmark_noise_remains_float':True,'clean_means_no_added_noise':True});print(a.output)
+ write(a.output/'sample.json',{'id':a.id,'source':a.source,'rgb_noise_seed':rs,'ir_noise_seed':ns,'noise_profile_sha256':sha(ROOT/'configs/noise_profile.json'),'five_images':True,'input_pairs':[['rgb_clean','ir_clean'],['rgb_noisy','ir_clean'],['rgb_clean','ir_noisy'],['rgb_noisy','ir_noisy']],'target':'teacher_fusion','benchmark_noise_grid':'8bit','png_input_roundtrip_exact':True,'benchmark_input_dtype':'float32','clean_means_no_added_noise':True});print(a.output)
 if __name__=='__main__':main()

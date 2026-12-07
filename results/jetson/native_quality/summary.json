@@ -1,0 +1,1712 @@
+{
+  "complete": true,
+  "weights": {
+    "proposed": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+    "original_dvn": "e9878fd9bad8e916ecfc2f91a25c13e8770f6fa61e93324a291e3bfc2347bc01",
+    "detector": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f"
+  },
+  "backend": {
+    "fusion_source_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+    "backend": "release mixed-precision PyTorch",
+    "gpu_handoff": false
+  },
+  "canvas": "native",
+  "compare_batch8": true,
+  "manifest_sha256": "f52697e7702c21a1755f480b165f1820d309b92757b520cecd7fa7fc635ba7fe",
+  "partition": "evaluation",
+  "aggregate": {
+    "fruit": {
+      "all": {
+        "deployed": {
+          "images": 96,
+          "gt": 96,
+          "map50": 0.7263395636070097,
+          "map50_95": 0.5753070369104213,
+          "precision25": 0.6966292134831461,
+          "recall25": 0.6458333333333334,
+          "tp25": 62,
+          "fp25": 27,
+          "fn25": 34,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 36,
+              "ap50": 0.675729538376373,
+              "map50_95": 0.6046366826819967,
+              "tp": 33,
+              "fp": 24,
+              "fn": 3,
+              "precision": 0.5789473684210527,
+              "recall": 0.9166666666666666,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 36,
+              "ap50": 0.5980198019801979,
+              "map50_95": 0.5601650165016501,
+              "tp": 12,
+              "fp": 3,
+              "fn": 24,
+              "precision": 0.8,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 24,
+              "ap50": 0.9052693504644578,
+              "map50_95": 0.561119411547617,
+              "tp": 17,
+              "fp": 0,
+              "fn": 7,
+              "precision": 1.0,
+              "recall": 0.7083333333333334,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "fp32_fusion": {
+          "images": 96,
+          "gt": 96,
+          "map50": 0.7269564580205597,
+          "map50_95": 0.5744050214203241,
+          "precision25": 0.6931818181818182,
+          "recall25": 0.6354166666666666,
+          "tp25": 61,
+          "fp25": 27,
+          "fn25": 35,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 36,
+              "ap50": 0.6765713402410813,
+              "map50_95": 0.6017689540595512,
+              "tp": 33,
+              "fp": 24,
+              "fn": 3,
+              "precision": 0.5789473684210527,
+              "recall": 0.9166666666666666,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 36,
+              "ap50": 0.5980198019801979,
+              "map50_95": 0.5606600660066005,
+              "tp": 12,
+              "fp": 3,
+              "fn": 24,
+              "precision": 0.8,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 24,
+              "ap50": 0.9062782318404002,
+              "map50_95": 0.5607860441948204,
+              "tp": 16,
+              "fp": 0,
+              "fn": 8,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp": {
+          "images": 96,
+          "gt": 96,
+          "map50": 0.7263395636070097,
+          "map50_95": 0.5753070369104213,
+          "precision25": 0.6966292134831461,
+          "recall25": 0.6458333333333334,
+          "tp25": 62,
+          "fp25": 27,
+          "fn25": 34,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 36,
+              "ap50": 0.675729538376373,
+              "map50_95": 0.6046366826819967,
+              "tp": 33,
+              "fp": 24,
+              "fn": 3,
+              "precision": 0.5789473684210527,
+              "recall": 0.9166666666666666,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 36,
+              "ap50": 0.5980198019801979,
+              "map50_95": 0.5601650165016501,
+              "tp": 12,
+              "fp": 3,
+              "fn": 24,
+              "precision": 0.8,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 24,
+              "ap50": 0.9052693504644578,
+              "map50_95": 0.561119411547617,
+              "tp": 17,
+              "fp": 0,
+              "fn": 7,
+              "precision": 1.0,
+              "recall": 0.7083333333333334,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp_batch8": {
+          "images": 96,
+          "gt": 96,
+          "map50": 0.7263395636070097,
+          "map50_95": 0.5753070369104213,
+          "precision25": 0.6966292134831461,
+          "recall25": 0.6458333333333334,
+          "tp25": 62,
+          "fp25": 27,
+          "fn25": 34,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 36,
+              "ap50": 0.675729538376373,
+              "map50_95": 0.6046366826819967,
+              "tp": 33,
+              "fp": 24,
+              "fn": 3,
+              "precision": 0.5789473684210527,
+              "recall": 0.9166666666666666,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 36,
+              "ap50": 0.5980198019801979,
+              "map50_95": 0.5601650165016501,
+              "tp": 12,
+              "fp": 3,
+              "fn": 24,
+              "precision": 0.8,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 24,
+              "ap50": 0.9052693504644578,
+              "map50_95": 0.561119411547617,
+              "tp": 17,
+              "fp": 0,
+              "fn": 7,
+              "precision": 1.0,
+              "recall": 0.7083333333333334,
+              "ignored_detections": 0
+            }
+          }
+        }
+      },
+      "noise/original": {
+        "deployed": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.7733743154535233,
+          "map50_95": 0.610063286548435,
+          "precision25": 0.8095238095238095,
+          "recall25": 0.7083333333333334,
+          "tp25": 17,
+          "fp25": 4,
+          "fn25": 7,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.7384397780437385,
+              "map50_95": 0.673011641823523,
+              "tp": 9,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.6923076923076923,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.5816831683168316,
+              "map50_95": 0.5571782178217821,
+              "tp": 3,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 1.0,
+              "map50_95": 0.6,
+              "tp": 5,
+              "fp": 0,
+              "fn": 1,
+              "precision": 1.0,
+              "recall": 0.8333333333333334,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "fp32_fusion": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.7806549885757806,
+          "map50_95": 0.611011678090886,
+          "precision25": 0.8,
+          "recall25": 0.6666666666666666,
+          "tp25": 16,
+          "fp25": 4,
+          "fn25": 8,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.7602817974105103,
+              "map50_95": 0.6758568164508758,
+              "tp": 9,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.6923076923076923,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.5816831683168316,
+              "map50_95": 0.5571782178217821,
+              "tp": 3,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 1.0,
+              "map50_95": 0.6,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.7733743154535233,
+          "map50_95": 0.610063286548435,
+          "precision25": 0.8095238095238095,
+          "recall25": 0.7083333333333334,
+          "tp25": 17,
+          "fp25": 4,
+          "fn25": 7,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.7384397780437385,
+              "map50_95": 0.673011641823523,
+              "tp": 9,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.6923076923076923,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.5816831683168316,
+              "map50_95": 0.5571782178217821,
+              "tp": 3,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 1.0,
+              "map50_95": 0.6,
+              "tp": 5,
+              "fp": 0,
+              "fn": 1,
+              "precision": 1.0,
+              "recall": 0.8333333333333334,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp_batch8": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.7733743154535233,
+          "map50_95": 0.610063286548435,
+          "precision25": 0.8095238095238095,
+          "recall25": 0.7083333333333334,
+          "tp25": 17,
+          "fp25": 4,
+          "fn25": 7,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.7384397780437385,
+              "map50_95": 0.673011641823523,
+              "tp": 9,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.6923076923076923,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.5816831683168316,
+              "map50_95": 0.5571782178217821,
+              "tp": 3,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 1.0,
+              "map50_95": 0.6,
+              "tp": 5,
+              "fp": 0,
+              "fn": 1,
+              "precision": 1.0,
+              "recall": 0.8333333333333334,
+              "ignored_detections": 0
+            }
+          }
+        }
+      },
+      "light/no_light": {
+        "deployed": {
+          "images": 36,
+          "gt": 36,
+          "map50": 0.4931759773489032,
+          "map50_95": 0.35109131043519914,
+          "precision25": 0.48484848484848486,
+          "recall25": 0.4444444444444444,
+          "tp25": 16,
+          "fp25": 17,
+          "fn25": 20,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 12,
+              "ap50": 0.702558342230585,
+              "map50_95": 0.6059312077475272,
+              "tp": 11,
+              "fp": 17,
+              "fn": 1,
+              "precision": 0.39285714285714285,
+              "recall": 0.9166666666666666,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 12,
+              "ap50": 0.0,
+              "map50_95": 0.0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 12,
+              "precision": 0.0,
+              "recall": 0.0,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 12,
+              "ap50": 0.7769695898161247,
+              "map50_95": 0.44734272355807014,
+              "tp": 5,
+              "fp": 0,
+              "fn": 7,
+              "precision": 1.0,
+              "recall": 0.4166666666666667,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "fp32_fusion": {
+          "images": 36,
+          "gt": 36,
+          "map50": 0.49315031961071587,
+          "map50_95": 0.3487198326170984,
+          "precision25": 0.45454545454545453,
+          "recall25": 0.4166666666666667,
+          "tp25": 15,
+          "fp25": 18,
+          "fn25": 21,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 12,
+              "ap50": 0.7013292538045016,
+              "map50_95": 0.5986809999681288,
+              "tp": 11,
+              "fp": 18,
+              "fn": 1,
+              "precision": 0.3793103448275862,
+              "recall": 0.9166666666666666,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 12,
+              "ap50": 0.0,
+              "map50_95": 0.0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 12,
+              "precision": 0.0,
+              "recall": 0.0,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 12,
+              "ap50": 0.778121705027646,
+              "map50_95": 0.44747849788316624,
+              "tp": 4,
+              "fp": 0,
+              "fn": 8,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp": {
+          "images": 36,
+          "gt": 36,
+          "map50": 0.4931759773489032,
+          "map50_95": 0.35109131043519914,
+          "precision25": 0.48484848484848486,
+          "recall25": 0.4444444444444444,
+          "tp25": 16,
+          "fp25": 17,
+          "fn25": 20,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 12,
+              "ap50": 0.702558342230585,
+              "map50_95": 0.6059312077475272,
+              "tp": 11,
+              "fp": 17,
+              "fn": 1,
+              "precision": 0.39285714285714285,
+              "recall": 0.9166666666666666,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 12,
+              "ap50": 0.0,
+              "map50_95": 0.0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 12,
+              "precision": 0.0,
+              "recall": 0.0,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 12,
+              "ap50": 0.7769695898161247,
+              "map50_95": 0.44734272355807014,
+              "tp": 5,
+              "fp": 0,
+              "fn": 7,
+              "precision": 1.0,
+              "recall": 0.4166666666666667,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp_batch8": {
+          "images": 36,
+          "gt": 36,
+          "map50": 0.4931759773489032,
+          "map50_95": 0.35109131043519914,
+          "precision25": 0.48484848484848486,
+          "recall25": 0.4444444444444444,
+          "tp25": 16,
+          "fp25": 17,
+          "fn25": 20,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 12,
+              "ap50": 0.702558342230585,
+              "map50_95": 0.6059312077475272,
+              "tp": 11,
+              "fp": 17,
+              "fn": 1,
+              "precision": 0.39285714285714285,
+              "recall": 0.9166666666666666,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 12,
+              "ap50": 0.0,
+              "map50_95": 0.0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 12,
+              "precision": 0.0,
+              "recall": 0.0,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 12,
+              "ap50": 0.7769695898161247,
+              "map50_95": 0.44734272355807014,
+              "tp": 5,
+              "fp": 0,
+              "fn": 7,
+              "precision": 1.0,
+              "recall": 0.4166666666666667,
+              "ignored_detections": 0
+            }
+          }
+        }
+      },
+      "noise/rgb_noisy": {
+        "deployed": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.7939578573241938,
+          "map50_95": 0.627015316916307,
+          "precision25": 0.7619047619047619,
+          "recall25": 0.6666666666666666,
+          "tp25": 16,
+          "fp25": 5,
+          "fn25": 8,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.7858339680121856,
+              "map50_95": 0.7204518913429803,
+              "tp": 9,
+              "fp": 5,
+              "fn": 0,
+              "precision": 0.6428571428571429,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.6633663366336634,
+              "map50_95": 0.600990099009901,
+              "tp": 3,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 0.9326732673267323,
+              "map50_95": 0.5596039603960395,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "fp32_fusion": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.7939578573241938,
+          "map50_95": 0.627015316916307,
+          "precision25": 0.8,
+          "recall25": 0.6666666666666666,
+          "tp25": 16,
+          "fp25": 4,
+          "fn25": 8,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.7858339680121856,
+              "map50_95": 0.7204518913429803,
+              "tp": 9,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.6923076923076923,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.6633663366336634,
+              "map50_95": 0.600990099009901,
+              "tp": 3,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 0.9326732673267323,
+              "map50_95": 0.5596039603960395,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.7939578573241938,
+          "map50_95": 0.627015316916307,
+          "precision25": 0.7619047619047619,
+          "recall25": 0.6666666666666666,
+          "tp25": 16,
+          "fp25": 5,
+          "fn25": 8,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.7858339680121856,
+              "map50_95": 0.7204518913429803,
+              "tp": 9,
+              "fp": 5,
+              "fn": 0,
+              "precision": 0.6428571428571429,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.6633663366336634,
+              "map50_95": 0.600990099009901,
+              "tp": 3,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 0.9326732673267323,
+              "map50_95": 0.5596039603960395,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp_batch8": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.7939578573241938,
+          "map50_95": 0.627015316916307,
+          "precision25": 0.7619047619047619,
+          "recall25": 0.6666666666666666,
+          "tp25": 16,
+          "fp25": 5,
+          "fn25": 8,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.7858339680121856,
+              "map50_95": 0.7204518913429803,
+              "tp": 9,
+              "fp": 5,
+              "fn": 0,
+              "precision": 0.6428571428571429,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.6633663366336634,
+              "map50_95": 0.600990099009901,
+              "tp": 3,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 0.9326732673267323,
+              "map50_95": 0.5596039603960395,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        }
+      },
+      "noise/ir_noisy": {
+        "deployed": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.6791402217144792,
+          "map50_95": 0.544900720841315,
+          "precision25": 0.5833333333333334,
+          "recall25": 0.5833333333333334,
+          "tp25": 14,
+          "fp25": 10,
+          "fn25": 10,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.6016501650165016,
+              "map50_95": 0.5355445544554455,
+              "tp": 7,
+              "fp": 7,
+              "fn": 2,
+              "precision": 0.5,
+              "recall": 0.7777777777777778,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.5544554455445546,
+              "map50_95": 0.5326732673267329,
+              "tp": 3,
+              "fp": 3,
+              "fn": 6,
+              "precision": 0.5,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 0.8813150545823817,
+              "map50_95": 0.5664843407417666,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "fp32_fusion": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.6826382638263827,
+          "map50_95": 0.5442824282428244,
+          "precision25": 0.56,
+          "recall25": 0.5833333333333334,
+          "tp25": 14,
+          "fp25": 11,
+          "fn25": 10,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.5980198019801979,
+              "map50_95": 0.5322772277227722,
+              "tp": 7,
+              "fp": 8,
+              "fn": 2,
+              "precision": 0.4666666666666667,
+              "recall": 0.7777777777777778,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.5544554455445546,
+              "map50_95": 0.5326732673267329,
+              "tp": 3,
+              "fp": 3,
+              "fn": 6,
+              "precision": 0.5,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 0.8954395439543955,
+              "map50_95": 0.567896789678968,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.6791402217144792,
+          "map50_95": 0.544900720841315,
+          "precision25": 0.5833333333333334,
+          "recall25": 0.5833333333333334,
+          "tp25": 14,
+          "fp25": 10,
+          "fn25": 10,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.6016501650165016,
+              "map50_95": 0.5355445544554455,
+              "tp": 7,
+              "fp": 7,
+              "fn": 2,
+              "precision": 0.5,
+              "recall": 0.7777777777777778,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.5544554455445546,
+              "map50_95": 0.5326732673267329,
+              "tp": 3,
+              "fp": 3,
+              "fn": 6,
+              "precision": 0.5,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 0.8813150545823817,
+              "map50_95": 0.5664843407417666,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp_batch8": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.6791402217144792,
+          "map50_95": 0.544900720841315,
+          "precision25": 0.5833333333333334,
+          "recall25": 0.5833333333333334,
+          "tp25": 14,
+          "fp25": 10,
+          "fn25": 10,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.6016501650165016,
+              "map50_95": 0.5355445544554455,
+              "tp": 7,
+              "fp": 7,
+              "fn": 2,
+              "precision": 0.5,
+              "recall": 0.7777777777777778,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.5544554455445546,
+              "map50_95": 0.5326732673267329,
+              "tp": 3,
+              "fp": 3,
+              "fn": 6,
+              "precision": 0.5,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 0.8813150545823817,
+              "map50_95": 0.5664843407417666,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        }
+      },
+      "noise/both_noisy": {
+        "deployed": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.7437390797903319,
+          "map50_95": 0.6048001543851864,
+          "precision25": 0.6521739130434783,
+          "recall25": 0.625,
+          "tp25": 15,
+          "fp25": 8,
+          "fn25": 9,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.7361677344205011,
+              "map50_95": 0.6518179549047343,
+              "tp": 8,
+              "fp": 8,
+              "fn": 1,
+              "precision": 0.5,
+              "recall": 0.8888888888888888,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.6633663366336634,
+              "map50_95": 0.6161716171617162,
+              "tp": 3,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 0.8316831683168316,
+              "map50_95": 0.5464108910891089,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "fp32_fusion": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.7437390797903319,
+          "map50_95": 0.6048001543851864,
+          "precision25": 0.6521739130434783,
+          "recall25": 0.625,
+          "tp25": 15,
+          "fp25": 8,
+          "fn25": 9,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.7361677344205011,
+              "map50_95": 0.6518179549047343,
+              "tp": 8,
+              "fp": 8,
+              "fn": 1,
+              "precision": 0.5,
+              "recall": 0.8888888888888888,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.6633663366336634,
+              "map50_95": 0.6161716171617162,
+              "tp": 3,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 0.8316831683168316,
+              "map50_95": 0.5464108910891089,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.7437390797903319,
+          "map50_95": 0.6048001543851864,
+          "precision25": 0.6521739130434783,
+          "recall25": 0.625,
+          "tp25": 15,
+          "fp25": 8,
+          "fn25": 9,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.7361677344205011,
+              "map50_95": 0.6518179549047343,
+              "tp": 8,
+              "fp": 8,
+              "fn": 1,
+              "precision": 0.5,
+              "recall": 0.8888888888888888,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.6633663366336634,
+              "map50_95": 0.6161716171617162,
+              "tp": 3,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 0.8316831683168316,
+              "map50_95": 0.5464108910891089,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp_batch8": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.7437390797903319,
+          "map50_95": 0.6048001543851864,
+          "precision25": 0.6521739130434783,
+          "recall25": 0.625,
+          "tp25": 15,
+          "fp25": 8,
+          "fn25": 9,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 9,
+              "ap50": 0.7361677344205011,
+              "map50_95": 0.6518179549047343,
+              "tp": 8,
+              "fp": 8,
+              "fn": 1,
+              "precision": 0.5,
+              "recall": 0.8888888888888888,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 9,
+              "ap50": 0.6633663366336634,
+              "map50_95": 0.6161716171617162,
+              "tp": 3,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 6,
+              "ap50": 0.8316831683168316,
+              "map50_95": 0.5464108910891089,
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "ignored_detections": 0
+            }
+          }
+        }
+      },
+      "light/normal": {
+        "deployed": {
+          "images": 36,
+          "gt": 36,
+          "map50": 1.0,
+          "map50_95": 0.8461951909476663,
+          "precision25": 1.0,
+          "recall25": 0.6666666666666666,
+          "tp25": 24,
+          "fp25": 0,
+          "fn25": 12,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.9753182461103254,
+              "tp": 12,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.9,
+              "tp": 0,
+              "fp": 0,
+              "fn": 12,
+              "precision": 0.0,
+              "recall": 0.0,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.6632673267326733,
+              "tp": 12,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "fp32_fusion": {
+          "images": 36,
+          "gt": 36,
+          "map50": 1.0,
+          "map50_95": 0.8456011315417257,
+          "precision25": 1.0,
+          "recall25": 0.6666666666666666,
+          "tp25": 24,
+          "fp25": 0,
+          "fn25": 12,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.9753182461103254,
+              "tp": 12,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.9,
+              "tp": 0,
+              "fp": 0,
+              "fn": 12,
+              "precision": 0.0,
+              "recall": 0.0,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.6614851485148515,
+              "tp": 12,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp": {
+          "images": 36,
+          "gt": 36,
+          "map50": 1.0,
+          "map50_95": 0.8461951909476663,
+          "precision25": 1.0,
+          "recall25": 0.6666666666666666,
+          "tp25": 24,
+          "fp25": 0,
+          "fn25": 12,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.9753182461103254,
+              "tp": 12,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.9,
+              "tp": 0,
+              "fp": 0,
+              "fn": 12,
+              "precision": 0.0,
+              "recall": 0.0,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.6632673267326733,
+              "tp": 12,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp_batch8": {
+          "images": 36,
+          "gt": 36,
+          "map50": 1.0,
+          "map50_95": 0.8461951909476663,
+          "precision25": 1.0,
+          "recall25": 0.6666666666666666,
+          "tp25": 24,
+          "fp25": 0,
+          "fn25": 12,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.9753182461103254,
+              "tp": 12,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.9,
+              "tp": 0,
+              "fp": 0,
+              "fn": 12,
+              "precision": 0.0,
+              "recall": 0.0,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.6632673267326733,
+              "tp": 12,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "ignored_detections": 0
+            }
+          }
+        }
+      },
+      "light/poor_light": {
+        "deployed": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.8243811881188119,
+          "map50_95": 0.775160891089109,
+          "precision25": 0.6875,
+          "recall25": 0.9166666666666666,
+          "tp25": 22,
+          "fp25": 10,
+          "fn25": 2,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 12,
+              "ap50": 0.6487623762376238,
+              "map50_95": 0.5861303630363037,
+              "tp": 10,
+              "fp": 7,
+              "fn": 2,
+              "precision": 0.5882352941176471,
+              "recall": 0.8333333333333334,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.9641914191419142,
+              "tp": 12,
+              "fp": 3,
+              "fn": 0,
+              "precision": 0.8,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 0,
+              "ap50": null,
+              "map50_95": null,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "fp32_fusion": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.8243811881188119,
+          "map50_95": 0.7758209570957096,
+          "precision25": 0.7096774193548387,
+          "recall25": 0.9166666666666666,
+          "tp25": 22,
+          "fp25": 9,
+          "fn25": 2,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 12,
+              "ap50": 0.6487623762376238,
+              "map50_95": 0.5861303630363037,
+              "tp": 10,
+              "fp": 6,
+              "fn": 2,
+              "precision": 0.625,
+              "recall": 0.8333333333333334,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.9655115511551156,
+              "tp": 12,
+              "fp": 3,
+              "fn": 0,
+              "precision": 0.8,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 0,
+              "ap50": null,
+              "map50_95": null,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.8243811881188119,
+          "map50_95": 0.775160891089109,
+          "precision25": 0.6875,
+          "recall25": 0.9166666666666666,
+          "tp25": 22,
+          "fp25": 10,
+          "fn25": 2,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 12,
+              "ap50": 0.6487623762376238,
+              "map50_95": 0.5861303630363037,
+              "tp": 10,
+              "fp": 7,
+              "fn": 2,
+              "precision": 0.5882352941176471,
+              "recall": 0.8333333333333334,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.9641914191419142,
+              "tp": 12,
+              "fp": 3,
+              "fn": 0,
+              "precision": 0.8,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 0,
+              "ap50": null,
+              "map50_95": null,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "ignored_detections": 0
+            }
+          }
+        },
+        "release_amp_batch8": {
+          "images": 24,
+          "gt": 24,
+          "map50": 0.8243811881188119,
+          "map50_95": 0.775160891089109,
+          "precision25": 0.6875,
+          "recall25": 0.9166666666666666,
+          "tp25": 22,
+          "fp25": 10,
+          "fn25": 2,
+          "ignored25": 0,
+          "per_class": {
+            "apple": {
+              "gt": 12,
+              "ap50": 0.6487623762376238,
+              "map50_95": 0.5861303630363037,
+              "tp": 10,
+              "fp": 7,
+              "fn": 2,
+              "precision": 0.5882352941176471,
+              "recall": 0.8333333333333334,
+              "ignored_detections": 0
+            },
+            "orange": {
+              "gt": 12,
+              "ap50": 1.0,
+              "map50_95": 0.9641914191419142,
+              "tp": 12,
+              "fp": 3,
+              "fn": 0,
+              "precision": 0.8,
+              "recall": 1.0,
+              "ignored_detections": 0
+            },
+            "banana": {
+              "gt": 0,
+              "ap50": null,
+              "map50_95": null,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "ignored_detections": 0
+            }
+          }
+        }
+      }
+    },
+    "nonfruit": {
+      "all": {
+        "deployed": {
+          "psnr": 35.38191043006049,
+          "ssim": 0.961760068933169,
+          "mse": 0.0003286798433287509,
+          "edge_error": 0.007000652465244962
+        },
+        "release_amp": {
+          "psnr": 35.38191043006049,
+          "ssim": 0.961760068933169,
+          "mse": 0.0003286798433287509,
+          "edge_error": 0.007000652465244962
+        },
+        "fp32_fusion": {
+          "psnr": 35.38496865166558,
+          "ssim": 0.96176910897096,
+          "mse": 0.0003284530794189777,
+          "edge_error": 0.006996987937276976
+        },
+        "frames": 36
+      },
+      "noise/original": {
+        "deployed": {
+          "psnr": 36.08774185180664,
+          "ssim": 0.9848872224489847,
+          "mse": 0.00027641216648690816,
+          "edge_error": 0.004503402108740475
+        },
+        "release_amp": {
+          "psnr": 36.08774185180664,
+          "ssim": 0.9848872224489847,
+          "mse": 0.00027641216648690816,
+          "edge_error": 0.004503402108740475
+        },
+        "fp32_fusion": {
+          "psnr": 36.09201431274414,
+          "ssim": 0.9848931100633409,
+          "mse": 0.00027613858805529564,
+          "edge_error": 0.004495493731357985
+        },
+        "frames": 9
+      },
+      "light/no_light": {
+        "deployed": {
+          "psnr": 37.56565570831299,
+          "ssim": 0.9517129758993784,
+          "mse": 0.000189515790528579,
+          "edge_error": 0.006893569079693407
+        },
+        "release_amp": {
+          "psnr": 37.56565570831299,
+          "ssim": 0.9517129758993784,
+          "mse": 0.000189515790528579,
+          "edge_error": 0.006893569079693407
+        },
+        "fp32_fusion": {
+          "psnr": 37.56605593363444,
+          "ssim": 0.9517251302798589,
+          "mse": 0.00018949520381283946,
+          "edge_error": 0.006892779958434403
+        },
+        "frames": 12
+      },
+      "noise/rgb_noisy": {
+        "deployed": {
+          "psnr": 36.104966481526695,
+          "ssim": 0.9787939720683627,
+          "mse": 0.00027866645622351725,
+          "edge_error": 0.005433494975376461
+        },
+        "release_amp": {
+          "psnr": 36.104966481526695,
+          "ssim": 0.9787939720683627,
+          "mse": 0.00027866645622351725,
+          "edge_error": 0.005433494975376461
+        },
+        "fp32_fusion": {
+          "psnr": 36.10788345336914,
+          "ssim": 0.9788001841968961,
+          "mse": 0.0002784924331030601,
+          "edge_error": 0.00542921345267031
+        },
+        "frames": 9
+      },
+      "noise/ir_noisy": {
+        "deployed": {
+          "psnr": 34.606529235839844,
+          "ssim": 0.9416796432601081,
+          "mse": 0.000380394055456337,
+          "edge_error": 0.009106045537110832
+        },
+        "release_amp": {
+          "psnr": 34.606529235839844,
+          "ssim": 0.9416796432601081,
+          "mse": 0.000380394055456337,
+          "edge_error": 0.009106045537110832
+        },
+        "fp32_fusion": {
+          "psnr": 34.60966661241319,
+          "ssim": 0.9417009287410312,
+          "mse": 0.00038011105951025255,
+          "edge_error": 0.009104760415438149
+        },
+        "frames": 9
+      },
+      "noise/both_noisy": {
+        "deployed": {
+          "psnr": 34.728404151068794,
+          "ssim": 0.9416794379552206,
+          "mse": 0.0003792466951482412,
+          "edge_error": 0.00895966723975208
+        },
+        "release_amp": {
+          "psnr": 34.728404151068794,
+          "ssim": 0.9416794379552206,
+          "mse": 0.0003792466951482412,
+          "edge_error": 0.00895966723975208
+        },
+        "fp32_fusion": {
+          "psnr": 34.73031022813585,
+          "ssim": 0.9416822128825717,
+          "mse": 0.0003790702370073025,
+          "edge_error": 0.008958484149641462
+        },
+        "frames": 9
+      },
+      "light/normal": {
+        "deployed": {
+          "psnr": 34.034936587015785,
+          "ssim": 0.9624654104312261,
+          "mse": 0.00042273755510298844,
+          "edge_error": 0.007401202087445806
+        },
+        "release_amp": {
+          "psnr": 34.034936587015785,
+          "ssim": 0.9624654104312261,
+          "mse": 0.00042273755510298844,
+          "edge_error": 0.007401202087445806
+        },
+        "fp32_fusion": {
+          "psnr": 34.04181734720866,
+          "ssim": 0.9624778777360916,
+          "mse": 0.00042229349855915643,
+          "edge_error": 0.007393070690644284
+        },
+        "frames": 12
+      },
+      "light/poor_light": {
+        "deployed": {
+          "psnr": 34.5451389948527,
+          "ssim": 0.9711018204689026,
+          "mse": 0.00037378618435468525,
+          "edge_error": 0.006707186228595674
+        },
+        "release_amp": {
+          "psnr": 34.5451389948527,
+          "ssim": 0.9711018204689026,
+          "mse": 0.00037378618435468525,
+          "edge_error": 0.006707186228595674
+        },
+        "fp32_fusion": {
+          "psnr": 34.54703267415365,
+          "ssim": 0.9711043188969294,
+          "mse": 0.00037357053588493727,
+          "edge_error": 0.006705113162752241
+        },
+        "frames": 12
+      }
+    }
+  },
+  "overlap_matches_all_fused_pixels_and_detections": true
+}

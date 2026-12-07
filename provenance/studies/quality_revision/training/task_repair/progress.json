@@ -1,0 +1,18 @@
+{
+  "candidate": "task_repair",
+  "step": 9000,
+  "seconds": 2649.2747547626495,
+  "loss": 0.08100935816764832,
+  "parts": {
+    "pixel": 0.008078476414084435,
+    "structure": 0.025177836418151855,
+    "edge": 0.004261326044797897,
+    "chroma": 0.004086890257894993,
+    "feature": 0.2000732421875,
+    "public_detection": 5.51509952545166,
+    "weighted_target_mse": 0.004469363950192928,
+    "public_anchor_distillation_mse": 2.355978949708515e-06,
+    "fruit_task_distillation_mse": 1.474078726459993e-05
+  },
+  "max_cuda_memory_gb": 3.170173168182373
+}

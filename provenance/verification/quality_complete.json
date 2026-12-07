@@ -1,0 +1,9 @@
+{
+  "state": "passed",
+  "checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+  "own_pairs": 3,
+  "public_pairs": 2,
+  "gallery_pairs": 6,
+  "gallery_cases": 4,
+  "exact_frozen_record_parity": true
+}

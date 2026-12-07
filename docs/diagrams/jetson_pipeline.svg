@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="640" viewBox="0 0 1400 640">
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#183245} .title{font-size:29px;font-weight:700}.label{font-size:20px;font-weight:600}.body{font-size:17px}.note{font-size:16px;fill:#445c69}.box{fill:#edf6f7;stroke:#287783;stroke-width:2}.edge{fill:none;stroke:#41616f;stroke-width:2.5;marker-end:url(#arrow)}</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#41616f"/></marker></defs>
+<rect width="1400" height="640" fill="white"/>
+<text x="40" y="48" class="title">Jetson: two measured workloads, one selected fusion model</text>
+<rect x="30" y="88" width="1340" height="192" rx="18" fill="#f2f4fa"/>
+<text x="54" y="120" class="label">CPU preparation · one-frame lookahead</text>
+<rect x="60" y="149" width="260" height="92" rx="10" class="box"/>
+<text x="190" y="183" text-anchor="middle" class="label">RGB + IR PNG bytes</text><text x="190" y="211" text-anchor="middle" class="body">Already in RAM</text>
+<rect x="410" y="149" width="360" height="92" rx="10" class="box"/>
+<text x="590" y="183" text-anchor="middle" class="label">Decode + normalize</text><text x="590" y="211" text-anchor="middle" class="body">Next frame · one CPU worker</text>
+<rect x="870" y="149" width="430" height="92" rx="10" class="box"/>
+<text x="1085" y="183" text-anchor="middle" class="label">Input layout + host-to-GPU transfer</text><text x="1085" y="211" text-anchor="middle" class="body">Same registered RGB/IR coordinates</text>
+<path d="M320 195 H403" class="edge"/><path d="M770 195 H863" class="edge"/>
+<rect x="30" y="305" width="1340" height="232" rx="18" fill="#edf8f3"/>
+<text x="54" y="339" class="label">GPU processing · batch 1</text>
+<rect x="70" y="378" width="300" height="106" rx="10" class="box"/>
+<text x="220" y="416" text-anchor="middle" class="label">Selected proposed fusion</text><text x="220" y="446" text-anchor="middle" class="body">Validated deployment runtime</text>
+<path d="M1085 242 V288 H380 V355 H220 V371" class="edge"/>
+<rect x="460" y="359" width="315" height="66" rx="10" class="box"/><text x="617" y="386" text-anchor="middle" class="label">Nonfruit: RGB → CPU</text><text x="617" y="411" text-anchor="middle" class="body">Fusion-only FPS endpoint</text>
+<path d="M370 404 H412 V392 H453" class="edge"/>
+<rect x="460" y="453" width="315" height="66" rx="10" class="box"/><text x="617" y="480" text-anchor="middle" class="label">Fruit: GPU detector input</text><text x="617" y="505" text-anchor="middle" class="body">Exact quantization + letterbox</text>
+<path d="M370 453 H412 V486 H453" class="edge"/>
+<rect x="840" y="453" width="240" height="66" rx="10" class="box"/><text x="960" y="480" text-anchor="middle" class="label">Frozen YOLO + NMS</text><text x="960" y="505" text-anchor="middle" class="body">Every fruit frame</text>
+<path d="M775 486 H833" class="edge"/>
+<rect x="1140" y="453" width="200" height="66" rx="10" class="box"/><text x="1240" y="480" text-anchor="middle" class="label">Boxes → CPU</text><text x="1240" y="505" text-anchor="middle" class="body">Fusion + YOLO FPS</text>
+<path d="M1080 486 H1133" class="edge"/>
+<text x="50" y="577" class="note">Time includes decoding, normalization, transfers, fusion and the workload's completed CPU output.</text>
+<text x="50" y="605" class="note">Camera/disk acquisition, registration, model loading, display and output PNG encoding are outside the measured replay.</text>
+</svg>

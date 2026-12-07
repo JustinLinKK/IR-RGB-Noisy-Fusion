@@ -1,0 +1,30 @@
+[
+  {
+    "candidate": "fidelity_to_task",
+    "step": 2000,
+    "architecture": "signal_aware",
+    "checkpoint": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/training/fidelity_to_task/step_002000.pt",
+    "checkpoint_sha256": "d20b6679e21184b630e18aa883e6a6bb264e0041516546cfba5aa541e2013923"
+  },
+  {
+    "candidate": "fidelity_to_task",
+    "step": 3250,
+    "architecture": "signal_aware",
+    "checkpoint": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/training/fidelity_to_task/step_003250.pt",
+    "checkpoint_sha256": "f9a9844a4d282e94fc66a393c99c2d99ad27a59656440f3fdce44529adc63381"
+  },
+  {
+    "candidate": "fidelity_to_task",
+    "step": 5000,
+    "architecture": "signal_aware",
+    "checkpoint": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/training/fidelity_to_task/step_005000.pt",
+    "checkpoint_sha256": "0c333d6c6bd656f0a05e5940a436db454978c955a08bf21d730bd5c096079f56"
+  },
+  {
+    "candidate": "fidelity_to_task",
+    "step": 9000,
+    "architecture": "signal_aware",
+    "checkpoint": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/training/fidelity_to_task/step_009000.pt",
+    "checkpoint_sha256": "4b5e3560a7c982a93697aab1d55ea8223c91000008271f6d8a6532e5904b898e"
+  }
+]

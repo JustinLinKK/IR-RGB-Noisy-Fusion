@@ -2,8 +2,8 @@
   "weights": [
     {
       "path": "assets/weights/proposed.pt",
-      "sha256": "89fa2363e6b884a2281aa47359c586b00fe0f2737afdfba632a73cf06bb908e0",
-      "bytes": 3233786
+      "sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+      "bytes": 3218555
     },
     {
       "path": "assets/weights/fruit3_detector.pt",

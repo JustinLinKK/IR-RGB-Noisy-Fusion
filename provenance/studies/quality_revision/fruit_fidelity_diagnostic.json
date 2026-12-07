@@ -1,0 +1,234 @@
+{
+  "scope": "Descriptive paired diagnostic on 262 withheld fruit pairs after checkpoint freeze; separate from the nonfruit fidelity benchmark and all selection gates.",
+  "reference": "Stored POSTECH teacher output",
+  "selection_sha256": "3483c232c7f078033065634c6c246e94421814fa6a8bb0b2efbca1011df87728",
+  "macro": {
+    "all": {
+      "prior_release": {
+        "psnr": 36.681469318477106,
+        "ssim": 0.9571293062057741,
+        "edge_error": 0.006723362301014686
+      },
+      "selected": {
+        "psnr": 35.85306141019126,
+        "ssim": 0.9562758440308039,
+        "edge_error": 0.006959998333966573
+      },
+      "delta": {
+        "psnr": -0.8284079082858469,
+        "ssim": -0.0008534621749701765,
+        "edge_error": 0.00023663603295188702
+      }
+    },
+    "normal": {
+      "prior_release": {
+        "psnr": 38.91206933557987,
+        "ssim": 0.9719310243381187,
+        "edge_error": 0.0046739618815081485
+      },
+      "selected": {
+        "psnr": 38.14549960196018,
+        "ssim": 0.972461506142281,
+        "edge_error": 0.004894081504971837
+      },
+      "delta": {
+        "psnr": -0.7665697336196899,
+        "ssim": 0.0005304818041622639,
+        "edge_error": 0.00022011962346368819
+      }
+    },
+    "poor_light": {
+      "prior_release": {
+        "psnr": 37.822492729533806,
+        "ssim": 0.9632893197915771,
+        "edge_error": 0.004686961070877838
+      },
+      "selected": {
+        "psnr": 36.06244329972701,
+        "ssim": 0.9584933722561055,
+        "edge_error": 0.00511775703820273
+      },
+      "delta": {
+        "psnr": -1.7600494298067986,
+        "ssim": -0.004795947535471523,
+        "edge_error": 0.0004307959673248915
+      }
+    },
+    "no_light": {
+      "prior_release": {
+        "psnr": 33.309845890317646,
+        "ssim": 0.9361675744876266,
+        "edge_error": 0.010809163950658071
+      },
+      "selected": {
+        "psnr": 33.35124132888658,
+        "ssim": 0.9378726536940251,
+        "edge_error": 0.010868156458725155
+      },
+      "delta": {
+        "psnr": 0.041395438568933685,
+        "ssim": 0.0017050792063985076,
+        "edge_error": 5.899250806708396e-05
+      }
+    }
+  },
+  "cells": {
+    "normal/original": {
+      "pairs": 128,
+      "prior_release": {
+        "psnr": 40.94504705071449,
+        "ssim": 0.9908070559613407,
+        "edge_error": 0.0021928753376414534
+      },
+      "selected": {
+        "psnr": 40.072224378585815,
+        "ssim": 0.9918088535778224,
+        "edge_error": 0.002506937564248801
+      }
+    },
+    "normal/rgb_noisy": {
+      "pairs": 128,
+      "prior_release": {
+        "psnr": 39.943180590867996,
+        "ssim": 0.9878182653337717,
+        "edge_error": 0.0025812475087150233
+      },
+      "selected": {
+        "psnr": 39.36086669564247,
+        "ssim": 0.9896572716534138,
+        "edge_error": 0.002911327441324829
+      }
+    },
+    "normal/ir_noisy": {
+      "pairs": 128,
+      "prior_release": {
+        "psnr": 37.413340359926224,
+        "ssim": 0.9536606995388865,
+        "edge_error": 0.007041458295134362
+      },
+      "selected": {
+        "psnr": 36.575105518102646,
+        "ssim": 0.953687455970794,
+        "edge_error": 0.007007924392382847
+      }
+    },
+    "normal/both_noisy": {
+      "pairs": 128,
+      "prior_release": {
+        "psnr": 37.346709340810776,
+        "ssim": 0.955438076518476,
+        "edge_error": 0.0068802663845417555
+      },
+      "selected": {
+        "psnr": 36.573801815509796,
+        "ssim": 0.9546924433670938,
+        "edge_error": 0.007150136621930869
+      }
+    },
+    "no_light/original": {
+      "pairs": 112,
+      "prior_release": {
+        "psnr": 33.06913074425289,
+        "ssim": 0.9576450522456851,
+        "edge_error": 0.009427827770455874
+      },
+      "selected": {
+        "psnr": 33.16829366343362,
+        "ssim": 0.9595399147697857,
+        "edge_error": 0.009424202846795586
+      }
+    },
+    "no_light/rgb_noisy": {
+      "pairs": 112,
+      "prior_release": {
+        "psnr": 34.294656208583284,
+        "ssim": 0.9492357213582311,
+        "edge_error": 0.010461099267039182
+      },
+      "selected": {
+        "psnr": 34.27466998781477,
+        "ssim": 0.9497190112514156,
+        "edge_error": 0.01051527346966655
+      }
+    },
+    "no_light/ir_noisy": {
+      "pairs": 112,
+      "prior_release": {
+        "psnr": 32.369325280189514,
+        "ssim": 0.9246746301651001,
+        "edge_error": 0.011330140459384503
+      },
+      "selected": {
+        "psnr": 32.44771202972957,
+        "ssim": 0.9249459606196199,
+        "edge_error": 0.011413513832459492
+      }
+    },
+    "no_light/both_noisy": {
+      "pairs": 112,
+      "prior_release": {
+        "psnr": 33.50627132824489,
+        "ssim": 0.9131148941814899,
+        "edge_error": 0.012017588305752724
+      },
+      "selected": {
+        "psnr": 33.51428963456835,
+        "ssim": 0.9172857281352792,
+        "edge_error": 0.012119635685978989
+      }
+    },
+    "poor_light/original": {
+      "pairs": 22,
+      "prior_release": {
+        "psnr": 43.00298500061035,
+        "ssim": 0.985084514726292,
+        "edge_error": 0.002910432691516524
+      },
+      "selected": {
+        "psnr": 39.634606794877485,
+        "ssim": 0.9878001023422588,
+        "edge_error": 0.0031870597264390776
+      }
+    },
+    "poor_light/rgb_noisy": {
+      "pairs": 22,
+      "prior_release": {
+        "psnr": 34.99860694191673,
+        "ssim": 0.9814637113701213,
+        "edge_error": 0.0035321482044475324
+      },
+      "selected": {
+        "psnr": 34.01807195490057,
+        "ssim": 0.9758676832372492,
+        "edge_error": 0.0037860015767033806
+      }
+    },
+    "poor_light/ir_noisy": {
+      "pairs": 22,
+      "prior_release": {
+        "psnr": 39.178780815818094,
+        "ssim": 0.9518355429172516,
+        "edge_error": 0.0059168062130497264
+      },
+      "selected": {
+        "psnr": 37.31455750898881,
+        "ssim": 0.9428835213184357,
+        "edge_error": 0.006413903320208192
+      }
+    },
+    "poor_light/both_noisy": {
+      "pairs": 22,
+      "prior_release": {
+        "psnr": 34.10959815979004,
+        "ssim": 0.9347735101526434,
+        "edge_error": 0.006388457174497572
+      },
+      "selected": {
+        "psnr": 33.282536940141156,
+        "ssim": 0.9274221821264788,
+        "edge_error": 0.007084063529460268
+      }
+    }
+  },
+  "created_utc": "2026-12-07T16:31:06.905974+00:00"
+}

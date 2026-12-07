@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "frozen_utc": "2026-12-07T15:30:27.445653+00:00",
+  "purpose": "Fixed display examples for the final 9AM quality/Jetson revision; display rows do not select the model.",
+  "selection_rule": "Five prior-release median-gap representatives plus the largest native-area poor-light nonfruit evaluation image with at least 95% validity; ties ordered by pair ID. The initial 128x128 poor-light patch was replaced with a larger native image for readability, without inspecting new candidate metrics.",
+  "prior_release_commit": "1f537860f588c0d3b2201b90884911b8349e9feda2e5839178e5c94ee5559ba0",
+  "noise_cases": [
+    "original",
+    "rgb_noisy",
+    "ir_noisy",
+    "both_noisy"
+  ],
+  "columns": [
+    "postech_reference",
+    "original_dvn",
+    "classical",
+    "proposed"
+  ],
+  "examples": [
+    {
+      "id": "dec05__c01_r000831_i000831",
+      "content": "fruit",
+      "condition": "normal",
+      "partition": "evaluation"
+    },
+    {
+      "id": "dec05__c07_r000502_i000502",
+      "content": "fruit",
+      "condition": "poor_light",
+      "partition": "evaluation"
+    },
+    {
+      "id": "video_2026-12-05_18-55-19_777616__f0000495__fruit_black_v9__context_v9",
+      "content": "fruit",
+      "condition": "no_light",
+      "partition": "evaluation"
+    },
+    {
+      "id": "video_2026-11-22_16-39-45_321548__f0006967",
+      "content": "nonfruit",
+      "condition": "normal",
+      "partition": "evaluation"
+    },
+    {
+      "id": "video_2026-11-22_16-26-30_109414__f0005971__poor_light",
+      "content": "nonfruit",
+      "condition": "poor_light",
+      "partition": "evaluation"
+    },
+    {
+      "id": "video_2026-11-22_17-15-31_317770__f0006859__no_light",
+      "content": "nonfruit",
+      "condition": "no_light",
+      "partition": "evaluation"
+    }
+  ],
+  "display_resolution_amendment": {
+    "time_utc": "2026-12-07T15:38:31.185504+00:00",
+    "previous_id": "video_2026-11-22_17-19-52_750499__f0005371__poor_light",
+    "new_id": "video_2026-11-22_16-26-30_109414__f0005971__poor_light",
+    "new_dimensions": [
+      384,
+      384
+    ],
+    "initial_spec_sha256": "a1ebbfcc8f65a1d1c46fe7dd8ad738bbf5cde70f01f54de4598e173c92dcef05",
+    "criterion_uses_only_source_metadata": true
+  },
+  "coverage_amendment": {
+    "time_utc": "2026-12-07T15:48:29.159820+00:00",
+    "reason": "Show both individual sensor-noise artifacts as well as original and combined inputs on the same six fixed sources. No source IDs or model-selection criteria changed."
+  }
+}

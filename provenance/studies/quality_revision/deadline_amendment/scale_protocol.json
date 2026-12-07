@@ -1,0 +1,93 @@
+{
+  "title": "Predeclared time-conditional detector-scale follow-up",
+  "parent_protocol_sha256": "665cd32805d9a1e35fa37fd808cbae3c2acb1f7585d3866075fa38400604ba2c",
+  "created_utc": "2026-12-07T15:34:12.325801+00:00",
+  "new_tuning_metrics_available": false,
+  "evaluation_partition_used": false,
+  "trigger": "Complete first six learning runs and their scheduled evaluations by 17:28 UTC",
+  "start_by_utc": "2026-12-07T17:28:00Z",
+  "stop_training_utc": "2026-12-07T17:58:00Z",
+  "validation_stop_utc": "2026-12-07T18:09:00Z",
+  "basis": "Camera training fruit pairs predominantly have width 320 and height 192. Native evaluation matches the fixed YOLO letterbox at 640, while the original training box loss used a 224-pixel square patch. Test image-scale sensitivity of frozen-detector supervision without changing deployment.",
+  "initialize": "Highest camera-tune AP among candidates passing all original and release-relative gates from first two waves and original pretrained weight blends; usual SSIM/PSNR/tie rules. Fall back to the prior release if none are eligible.",
+  "extra_configs": [
+    {
+      "trainable_scope": "all",
+      "box_loss_weight": 0.013,
+      "own_probability": 0.65,
+      "fruit_probability": 0.55,
+      "feature_weight": 0.03,
+      "steps": 3000,
+      "checkpoints": [
+        1200,
+        3000
+      ],
+      "batch": 6,
+      "patch": 224,
+      "max_seconds": 1800,
+      "name": "scale224_refine",
+      "initial": "tune_selected_parent",
+      "lr": 7e-06,
+      "public_target_mse_weight": 55.0,
+      "camera_target_mse_weight": 40.0,
+      "public_anchor_mse_weight": 95.0,
+      "camera_task_distill_mse_weight": 18.0,
+      "relative_mse_weight": 0.006,
+      "seed": 2026120730,
+      "supervision_image_size": 224,
+      "loss_wrapper_sha256": "dc9d5cda1f1a67b0ad5395fb76289a0eaa2f765de7161cbea3e08ec5d031329b"
+    },
+    {
+      "trainable_scope": "all",
+      "box_loss_weight": 0.01,
+      "own_probability": 0.65,
+      "fruit_probability": 0.55,
+      "feature_weight": 0.03,
+      "steps": 3000,
+      "checkpoints": [
+        1200,
+        3000
+      ],
+      "batch": 6,
+      "patch": 224,
+      "max_seconds": 1800,
+      "name": "scale320_refine",
+      "initial": "tune_selected_parent",
+      "lr": 8e-06,
+      "public_target_mse_weight": 55.0,
+      "camera_target_mse_weight": 40.0,
+      "public_anchor_mse_weight": 95.0,
+      "camera_task_distill_mse_weight": 18.0,
+      "relative_mse_weight": 0.006,
+      "seed": 2026120731,
+      "supervision_image_size": 320,
+      "loss_wrapper_sha256": "dc9d5cda1f1a67b0ad5395fb76289a0eaa2f765de7161cbea3e08ec5d031329b"
+    },
+    {
+      "trainable_scope": "all",
+      "box_loss_weight": 0.01,
+      "own_probability": 0.65,
+      "fruit_probability": 0.55,
+      "feature_weight": 0.03,
+      "steps": 3000,
+      "checkpoints": [
+        1200,
+        3000
+      ],
+      "batch": 6,
+      "patch": 224,
+      "max_seconds": 1800,
+      "name": "scale448_refine",
+      "initial": "tune_selected_parent",
+      "lr": 8e-06,
+      "public_target_mse_weight": 55.0,
+      "camera_target_mse_weight": 40.0,
+      "public_anchor_mse_weight": 95.0,
+      "camera_task_distill_mse_weight": 18.0,
+      "relative_mse_weight": 0.006,
+      "seed": 2026120732,
+      "supervision_image_size": 448,
+      "loss_wrapper_sha256": "dc9d5cda1f1a67b0ad5395fb76289a0eaa2f765de7161cbea3e08ec5d031329b"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "weights": {
+    "proposed": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+    "original_dvn": "e9878fd9bad8e916ecfc2f91a25c13e8770f6fa61e93324a291e3bfc2347bc01",
+    "detector": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f"
+  },
+  "backend": {
+    "fusion_source_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+    "backend": "trt",
+    "gpu_handoff": true,
+    "fusion_artifact_sha256": "0761b3f9da419e052e80df2108f8aa4a94515856188fa5bb9297999e3681a50c",
+    "detector_artifact_sha256": "1fedeb61f43b359d8c344bbafd0811026636df815555ef9347a0677e17a432e9",
+    "detector_source_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f"
+  },
+  "summary": [
+    {
+      "method": "proposed",
+      "track": "fruit",
+      "mode": "overlap",
+      "batch": 1,
+      "canvas": "640x480",
+      "repeats": 5,
+      "frames": 3360,
+      "elapsed_s": 305.8750751595944,
+      "pooled_fps": 10.984876745013876,
+      "repeat_fps_min": 10.975819303243252,
+      "repeat_fps_max": 10.996300704263826,
+      "repeat_fps_sd": 0.008081018664250553,
+      "latency_p50_ms": 181.3057018443942,
+      "latency_p95_ms": 182.090812176466,
+      "cpu_core_equivalents": 0.585692603722375,
+      "mean_decode_normalize_ms": 27.752486067003616,
+      "mean_ready_wait_ms": 62.005533825140446,
+      "mean_fusion_host_span_ms": 11.532619635441474,
+      "mean_detector_and_sync_ms": 79.02249677905014,
+      "yolo_fusion_cuda_ms": 70.99713441076733,
+      "yolo_inference_ms": 12.580324880565916,
+      "yolo_postprocess_ms": 5.891939850435371,
+      "yolo_preprocess_ms": 0.47220089505648327
+    },
+    {
+      "method": "proposed",
+      "track": "nonfruit",
+      "mode": "overlap",
+      "batch": 1,
+      "canvas": "640x480",
+      "repeats": 5,
+      "frames": 4140,
+      "elapsed_s": 302.72719834186137,
+      "pooled_fps": 13.675679036030365,
+      "repeat_fps_min": 13.66076370252705,
+      "repeat_fps_max": 13.699360091073657,
+      "repeat_fps_sd": 0.015221927341407879,
+      "latency_p50_ms": 144.49238497763872,
+      "latency_p95_ms": 145.0515761040151,
+      "cpu_core_equivalents": 0.5803706041952453,
+      "mean_decode_normalize_ms": 29.563444420011436,
+      "mean_ready_wait_ms": 41.38911872121375,
+      "mean_fusion_host_span_ms": 71.9976539813558,
+      "mean_detector_and_sync_ms": 0.16552858585536767
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "protocol": "quality_first_blocked_camera_v2",
+  "created_utc": "2026-12-07T15:28:02.893085+00:00",
+  "authorized_until_utc": "2026-12-07T19:00:00Z",
+  "deadline_utc": "2026-12-07T19:00:00Z",
+  "training_cutoff_utc": "2026-12-07T17:58:00Z",
+  "freeze_selection_by_utc": "2026-12-07T18:15:00Z",
+  "concurrency": 3,
+  "sources": {
+    "public": {
+      "checkpoint": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/results_attempt2/training/signal_aware/step_008000.pt",
+      "checkpoint_sha256": "25fb2f0c4928d2f333348c1b9b89a035db09ca7aa31126ca5e0081f60c8b7881",
+      "architecture": "signal_aware",
+      "candidate": "public_pretrained",
+      "step": 0
+    },
+    "release": {
+      "checkpoint": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/results/training/camera_detail/step_004000.pt",
+      "checkpoint_sha256": "89fa2363e6b884a2281aa47359c586b00fe0f2737afdfba632a73cf06bb908e0",
+      "architecture": "signal_aware",
+      "candidate": "camera_detail",
+      "step": 4000
+    },
+    "task4": {
+      "checkpoint": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/results/training/camera_task/step_004000.pt",
+      "checkpoint_sha256": "95743bd34f828363452e4f4be65ea3cd57c7444befe528fef369320334d721e1",
+      "architecture": "signal_aware",
+      "candidate": "camera_task",
+      "step": 4000
+    },
+    "task8": {
+      "checkpoint": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/results/training/camera_task/step_008000.pt",
+      "checkpoint_sha256": "da7e0fed40aeda7885b93b91b2b7ee17d7c5be060f62443e987782e61ff77305",
+      "architecture": "signal_aware",
+      "candidate": "camera_task",
+      "step": 8000
+    },
+    "fidelity": {
+      "checkpoint": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/results/training/camera_fidelity/step_008000.pt",
+      "checkpoint_sha256": "0c864bb987f98b1af384f020f9cb3b82eb0e3fc7965be34752e39e355f72e4cc",
+      "architecture": "signal_aware",
+      "candidate": "camera_fidelity",
+      "step": 8000
+    }
+  },
+  "split_sha256": "483f47fd9718b43959a9f75807b3ce6261424c20171a0e08372aa63dfbcaf327",
+  "architecture": "signal_aware, single forward, no metadata or extra teacher at inference",
+  "scope": "all module weights; detector, teacher, classical, DVN, data immutable",
+  "evaluation_constraint": "tune391 and public validation729 select; release benchmark historically reused, within-session partitions; evaluation477 accessed only after immutable selection receipt",
+  "gates": {
+    "own_tune_map50_gain_min": 0.003,
+    "own_tune_psnr_max_drop_db": 0.2,
+    "own_tune_ssim_max_drop": 0.002,
+    "own_tune_lighting_map50_max_drop": 0.02,
+    "public_fruit_map50_max_drop": 0.01,
+    "public_postech_psnr_max_drop_db": 0.5,
+    "public_postech_ssim_max_drop": 0.005
+  },
+  "gates_reference": "all original gates against historical public initialization AND against released checkpoint, with the same thresholds",
+  "ranking": [
+    "camera_tune_macro_map50",
+    "camera_tune_ssim",
+    "camera_tune_psnr",
+    "candidate_name_ascending"
+  ],
+  "fallback": "unchanged release",
+  "eligible_steps": "only explicitly named fixed checkpoints; interrupted runs contribute only completed fixed steps",
+  "rounds": [
+    "three fixed conditional-supervision training runs",
+    "bounded weight blends of prior training endpoints",
+    "three fixed training ablations",
+    "eligible top two distinct checkpoints by AP: bounded weights 25/50/75%, plus leading candidate blended 10/25% public initializer"
+  ],
+  "base_comparisons": {
+    "public": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/results/candidate_evaluations/public_pretrained_0.json",
+    "release": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/results/candidate_evaluations/camera_detail_4000.json"
+  },
+  "initial_blends": [
+    {
+      "name": "mix_task4_public_15",
+      "left": "public",
+      "right": "task4",
+      "right_fraction": 0.15
+    },
+    {
+      "name": "mix_task4_public_30",
+      "left": "public",
+      "right": "task4",
+      "right_fraction": 0.3
+    },
+    {
+      "name": "mix_task4_public_45",
+      "left": "public",
+      "right": "task4",
+      "right_fraction": 0.45
+    },
+    {
+      "name": "mix_task4_public_60",
+      "left": "public",
+      "right": "task4",
+      "right_fraction": 0.6
+    },
+    {
+      "name": "mix_task4_public_75",
+      "left": "public",
+      "right": "task4",
+      "right_fraction": 0.75
+    },
+    {
+      "name": "mix_task4_fidelity_15",
+      "left": "fidelity",
+      "right": "task4",
+      "right_fraction": 0.15
+    },
+    {
+      "name": "mix_task4_fidelity_30",
+      "left": "fidelity",
+      "right": "task4",
+      "right_fraction": 0.3
+    },
+    {
+      "name": "mix_task4_fidelity_45",
+      "left": "fidelity",
+      "right": "task4",
+      "right_fraction": 0.45
+    },
+    {
+      "name": "mix_task4_fidelity_60",
+      "left": "fidelity",
+      "right": "task4",
+      "right_fraction": 0.6
+    },
+    {
+      "name": "mix_task4_fidelity_75",
+      "left": "fidelity",
+      "right": "task4",
+      "right_fraction": 0.75
+    }
+  ],
+  "candidates": [
+    {
+      "trainable_scope": "all",
+      "box_loss_weight": 0.01,
+      "own_probability": 0.6,
+      "fruit_probability": 0.5,
+      "feature_weight": 0.03,
+      "steps": 9000,
+      "checkpoints": [
+        2000,
+        5000,
+        9000
+      ],
+      "batch": 8,
+      "patch": 224,
+      "max_seconds": 4500,
+      "name": "task_repair",
+      "initial": "task4",
+      "lr": 1e-05,
+      "public_target_mse_weight": 55,
+      "camera_target_mse_weight": 35,
+      "public_anchor_mse_weight": 100,
+      "camera_task_distill_mse_weight": 10,
+      "relative_mse_weight": 0,
+      "seed": 2026120720
+    },
+    {
+      "trainable_scope": "all",
+      "box_loss_weight": 0.014,
+      "own_probability": 0.65,
+      "fruit_probability": 0.55,
+      "feature_weight": 0.03,
+      "steps": 9000,
+      "checkpoints": [
+        2000,
+        5000,
+        9000
+      ],
+      "batch": 8,
+      "patch": 224,
+      "max_seconds": 4500,
+      "name": "public_anchor",
+      "initial": "release",
+      "lr": 2e-05,
+      "public_target_mse_weight": 65,
+      "camera_target_mse_weight": 35,
+      "public_anchor_mse_weight": 110,
+      "camera_task_distill_mse_weight": 35,
+      "relative_mse_weight": 0,
+      "seed": 2026120721
+    },
+    {
+      "trainable_scope": "all",
+      "box_loss_weight": 0.012,
+      "own_probability": 0.65,
+      "fruit_probability": 0.55,
+      "feature_weight": 0.03,
+      "steps": 9000,
+      "checkpoints": [
+        2000,
+        5000,
+        9000
+      ],
+      "batch": 8,
+      "patch": 224,
+      "max_seconds": 4500,
+      "name": "fidelity_to_task",
+      "initial": "fidelity",
+      "lr": 1.5e-05,
+      "public_target_mse_weight": 50,
+      "camera_target_mse_weight": 28,
+      "public_anchor_mse_weight": 65,
+      "camera_task_distill_mse_weight": 24,
+      "relative_mse_weight": 0,
+      "seed": 2026120722
+    },
+    {
+      "trainable_scope": "all",
+      "box_loss_weight": 0.012,
+      "own_probability": 0.6,
+      "fruit_probability": 0.55,
+      "feature_weight": 0.03,
+      "steps": 9000,
+      "checkpoints": [
+        2000,
+        5000,
+        9000
+      ],
+      "batch": 8,
+      "patch": 224,
+      "max_seconds": 4500,
+      "name": "relative_fidelity",
+      "initial": "task8",
+      "lr": 1e-05,
+      "public_target_mse_weight": 28,
+      "camera_target_mse_weight": 25,
+      "public_anchor_mse_weight": 60,
+      "camera_task_distill_mse_weight": 8,
+      "relative_mse_weight": 0.012,
+      "seed": 2026120723
+    },
+    {
+      "trainable_scope": "all",
+      "box_loss_weight": 0.01,
+      "own_probability": 0.65,
+      "fruit_probability": 0.55,
+      "feature_weight": 0.03,
+      "steps": 9000,
+      "checkpoints": [
+        2000,
+        5000,
+        9000
+      ],
+      "batch": 8,
+      "patch": 224,
+      "max_seconds": 4500,
+      "name": "fruit_distill",
+      "initial": "fidelity",
+      "lr": 1.7e-05,
+      "public_target_mse_weight": 50,
+      "camera_target_mse_weight": 40,
+      "public_anchor_mse_weight": 95,
+      "camera_task_distill_mse_weight": 100,
+      "relative_mse_weight": 0,
+      "seed": 2026120724
+    },
+    {
+      "trainable_scope": "all",
+      "box_loss_weight": 0.02,
+      "own_probability": 0.6,
+      "fruit_probability": 0.55,
+      "feature_weight": 0.03,
+      "steps": 9000,
+      "checkpoints": [
+        2000,
+        5000,
+        9000
+      ],
+      "batch": 8,
+      "patch": 224,
+      "max_seconds": 4500,
+      "name": "strong_task",
+      "initial": "task4",
+      "lr": 1.4e-05,
+      "public_target_mse_weight": 65,
+      "camera_target_mse_weight": 50,
+      "public_anchor_mse_weight": 110,
+      "camera_task_distill_mse_weight": 25,
+      "relative_mse_weight": 0.006,
+      "seed": 2026120725
+    }
+  ],
+  "implementation_hashes": {
+    "adapt/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "adapt/balanced_loss.py": "60c0544e1de318e5441a68f66aae73334ce982137cebe72a3dcf0bcd048acdc2",
+    "adapt/camera_eval.py": "d338847d11c7d0c060563fa8ae3cd271883681d6cc944646d2406fcdb02ccadc",
+    "adapt/common.py": "a772ba8788f2c47218a68729e07e88c8d28d583c1a688667b2ee46d75daa0077",
+    "adapt/data.py": "fe9f239b550616776fccd9dde4f17cee46095ff9f56515c0762286db0c51e80c",
+    "adapt/losses.py": "3765be34a38d97d17e0c9e0f53e86fe0e87e261ff6e92eefba1335e5641589e7",
+    "adapt/mixed_data.py": "c789e7008e7b4523c25de6ea4eaddd243a7bf6ce5e939fe93c7420d9e7c45ae1",
+    "adapt/models.py": "b2e63219faae8ef37b74a46f4b11ab9351c6d050477ea3d56fa542ac764f66ea",
+    "adapt/validate_public.py": "b5b9185174d063bff20e4d7665ee5c4587f0b25ea36f7dea5c648d8a1f14f1a1",
+    "adapt/worker.py": "3122539137a63468985c69e52eccca84e2cf45533f7f7caf708cf6a10d5c941d",
+    "deadline_guard.py": "06570346743d0a0aa61f358b1f05f9e23419aaf62f877e1623d2dd5c00e4bf9d"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "frozen_detector": {
+    "path": "/mnt/d/IR_Fusion_Denoise_paper/assets/weights/fruit3_detector.pt",
+    "sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f",
+    "bytes": 40526428
+  },
+  "noise_profile": {
+    "path": "/mnt/d/IR_Fusion_Denoise_paper/configs/noise_profile.json",
+    "sha256": "66076e8136fe8b73cf483a51fd7ed5f20e695c747b7a9c9ba24d98ee865f69c4",
+    "bytes": 66288
+  },
+  "public_cache_manifest": {
+    "path": "/home/justin/.cache/ir_rgb_fusion/joint_public_revision_20261206/manifest.jsonl",
+    "sha256": "c9d95851edd83f6ccefeb0ca983f5dc78be9d9aa727ab3430e1e427ceadfef9d",
+    "bytes": 13436072
+  },
+  "public_postech_manifest": {
+    "path": "/mnt/d/IR_RGB_Fusion_data/v2/robust_fusion_expanded/manifest.json",
+    "sha256": "52fb4a61ae0d9424cc2e02b682bd3146eeb4de34567f4ba461d2e2bf6aa88bbf",
+    "bytes": 6801280
+  },
+  "public_fruit_manifest": {
+    "path": "/home/justin/IR_RGB_Fusion/data/fruit4_public/manifest.jsonl",
+    "sha256": "aaa7bbccc553511f2dfa889f0ab2ecd6f425eb9664f7214cafb7d4c865a06cf7",
+    "bytes": 1131839
+  },
+  "v11_pairs": {
+    "path": "/mnt/d/IR_Fusion_Denoise_paper/data/v11/pairs.jsonl",
+    "sha256": "5642e6f1c9c9f69651e6252fb76c0142e2cda9ab6596355e060b99357e156343",
+    "bytes": 22605301
+  },
+  "v11_annotations": {
+    "path": "/mnt/d/IR_Fusion_Denoise_paper/data/v11/annotations.jsonl",
+    "sha256": "a74ae261b07d5696581f111e7fdf86cea43fea76adb0a51e33fff91895ce5c29",
+    "bytes": 1722412
+  },
+  "original_public_selection": {
+    "path": "/mnt/d/253_dataset_curated/experiments/joint_public_revision_20261206/selection.json",
+    "sha256": "7663a11e11f672839d5403a392f24dd405fa8a16418df97edf3aeb61b957d117",
+    "bytes": 25489
+  },
+  "original_detection_scores": {
+    "path": "/mnt/d/253_dataset_curated/experiments/joint_public_revision_20261206/detection_summary.jsonl",
+    "sha256": "d7d0b04abfb487e4a4e20c78e939a6170ce6ad27ed6c8b6a83e33453b0a74f74",
+    "bytes": 145955
+  },
+  "original_quality_scores": {
+    "path": "/mnt/d/253_dataset_curated/experiments/joint_public_revision_20261206/quality_summary.jsonl",
+    "sha256": "e39e6f3ab9edd709245aeea0ba1c8b9558bd6e637eedf7205f3b83b120a14b3a",
+    "bytes": 46710
+  },
+  "released_checkpoint": {
+    "path": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/results/training/camera_detail/step_004000.pt",
+    "sha256": "89fa2363e6b884a2281aa47359c586b00fe0f2737afdfba632a73cf06bb908e0"
+  },
+  "camera_split": {
+    "path": "/mnt/d/IR_Fusion_Denoise_paper/configs/camera_split.jsonl",
+    "sha256": "483f47fd9718b43959a9f75807b3ce6261424c20171a0e08372aa63dfbcaf327"
+  },
+  "camera_cache_manifest": {
+    "path": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/camera_cache/manifest.jsonl",
+    "sha256": "7ca9148ba1a7783baa1294f1825cc3a9f0abbd39385ec97ac7228b879a3cda52"
+  }
+}

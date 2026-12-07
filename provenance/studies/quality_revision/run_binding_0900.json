@@ -1,0 +1,29 @@
+{
+  "files": {
+    "plan.json": "665cd32805d9a1e35fa37fd808cbae3c2acb1f7585d3866075fa38400604ba2c",
+    "deadline_0900.json": "a4c0e64442bc9e5776d2e93449fec746a97706a00aea77035c95b074eee177f3",
+    "deadline_guard.py": "bd9a9d19a72bb423fa9a33008d495e3064bba763174234ca7c7fa6a9d97b1b6f",
+    "overlap_first.py": "e8246354faf9cb88291e51d9be143f8da1de53acf5cd21bcbf656fc57c81e559",
+    "controller_0900.py": "e83053439de85494ed138d9b09d9d5d231d5262284925d181d1d83cda3aa250f",
+    "controller.py": "73a8b96d730ecfa360c6ee0f61adf5a60c586abbb231cac48ca51482ef82802b",
+    "candidate_tools.py": "34f9baa2ff08a6be4a89217332b4b3376ad372922f7c35e59642b85c7c3c140d",
+    "run_training.py": "71c2f5574ccc63bd5f3bba3f013aae54b5347f6b2b10d5026debee2a45af2d5a",
+    "evaluate_candidate.py": "5a8aa4fd0635ec97e38ed25e996d0da3074a92c39a56823e407bf27152a21150",
+    "evaluate_many.py": "1eb4ccbac5f04179323c6ea231b1b4be7a807de5b4a61c3cd8942d767a129a3e",
+    "evaluate_final.py": "796ded58f05d01acfa0aa14a19d4749d079056929ec9040c432665b914899830",
+    "final_jobs.py": "765662686530d925c6891ea1dec6121f88377dbd8272e83e459d500bb5dd8a6b",
+    "score_final.py": "056f46d148d89feebbbf752885363468f674e8d2824f11fd4f27fb46bbe8adaf",
+    "adapt/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "adapt/balanced_loss.py": "60c0544e1de318e5441a68f66aae73334ce982137cebe72a3dcf0bcd048acdc2",
+    "adapt/camera_eval.py": "d338847d11c7d0c060563fa8ae3cd271883681d6cc944646d2406fcdb02ccadc",
+    "adapt/common.py": "a772ba8788f2c47218a68729e07e88c8d28d583c1a688667b2ee46d75daa0077",
+    "adapt/data.py": "fe9f239b550616776fccd9dde4f17cee46095ff9f56515c0762286db0c51e80c",
+    "adapt/losses.py": "3765be34a38d97d17e0c9e0f53e86fe0e87e261ff6e92eefba1335e5641589e7",
+    "adapt/mixed_data.py": "c789e7008e7b4523c25de6ea4eaddd243a7bf6ce5e939fe93c7420d9e7c45ae1",
+    "adapt/models.py": "b2e63219faae8ef37b74a46f4b11ab9351c6d050477ea3d56fa542ac764f66ea",
+    "adapt/validate_public.py": "b5b9185174d063bff20e4d7665ee5c4587f0b25ea36f7dea5c648d8a1f14f1a1",
+    "adapt/worker.py": "3122539137a63468985c69e52eccca84e2cf45533f7f7caf708cf6a10d5c941d"
+  },
+  "release_commit": "1f537860f588c0d3b2201b90884911b8349e9feda2e5839178e5c94ee5559ba0",
+  "created_utc": "2026-12-07T15:45:15.223248+00:00"
+}

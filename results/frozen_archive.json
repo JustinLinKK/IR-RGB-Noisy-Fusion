@@ -1,7 +1,7 @@
 {
   "path": "results/frozen_predictions.zip",
-  "sha256": "80eb4b307cc7831cf507275abf6c8c42449f65d8d33d6f13ac9a87cecd0119d5",
-  "bytes": 18970897,
+  "sha256": "a39c06264db4d600b3ae103bf15608f37e9d9969bcbb087449382d6ce94e7d44",
+  "bytes": 18781850,
   "pairs": {
     "own_results": 2436,
     "public_results": 729,

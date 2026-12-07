@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "pid": 369108,
+  "pgid": 369108,
+  "command": [
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "evaluate_tuning_joined.py",
+    "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/candidate_specs/task_repair_9000.json",
+    "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/candidate_specs/public_anchor_9000.json",
+    "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/candidate_specs/fidelity_to_task_9000.json",
+    "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/candidate_specs/mix_task4_fidelity_30_0.json",
+    "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/candidate_specs/mix_task4_fidelity_45_0.json",
+    "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/candidate_specs/mix_task4_public_45_0.json",
+    "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/candidate_specs/mix_task4_public_60_0.json"
+  ],
+  "started_utc": "2026-12-07T16:16:20.519993+00:00",
+  "deadline_epoch": 1796662800.0,
+  "guard_pid": 369107,
+  "returncode": 0,
+  "term_requested": false,
+  "forced_kill": false,
+  "ended_utc": "2026-12-07T16:22:04.953966+00:00"
+}

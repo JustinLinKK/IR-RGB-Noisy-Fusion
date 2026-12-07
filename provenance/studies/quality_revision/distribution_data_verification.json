@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "release_archive_files_manifest_sha256": "715f0f55e7e31a65de9126ee1e32f05ed970b9993ab678f08ba2e4709382c2ce",
+  "public_cache_sample_hashes_matching_release": 14111,
+  "camera_source_and_reference_file_bindings_matching_release": 9744,
+  "camera_pairs": 2436
+}

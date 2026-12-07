@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-12-07T16:11:22.968865+00:00",
+  "adaptive_tuning": true,
+  "originally_preregistered": false,
+  "explicitly_authorized_before_any_heldout_evaluation": true,
+  "timing_amendment_sha256": "dac5825233d29421c890960af084c703599aefe5da4ed28109db788160680941",
+  "motivation": "The completed tuning result of public_anchor at step 2000 improved camera AP while narrowly missing the original public PSNR gate. The owner authorizes exactly two weight interpolations with the public initializer to test retention.",
+  "source_tune_map50": 0.8821600064262043,
+  "source_public_psnr": 40.103130163979635,
+  "required_public_psnr": 40.12787223107498,
+  "left": {
+    "checkpoint": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/results_attempt2/training/signal_aware/step_008000.pt",
+    "checkpoint_sha256": "25fb2f0c4928d2f333348c1b9b89a035db09ca7aa31126ca5e0081f60c8b7881",
+    "architecture": "signal_aware",
+    "candidate": "public_pretrained",
+    "step": 0
+  },
+  "right": {
+    "candidate": "public_anchor",
+    "step": 2000,
+    "architecture": "signal_aware",
+    "checkpoint": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/training/public_anchor/step_002000.pt",
+    "checkpoint_sha256": "95eb659aade8e610a086832301b9cd9ae67acf5c91fce6357282ac44173246b2"
+  },
+  "blends": [
+    {
+      "name": "adaptive_anchor2000_80",
+      "right_fraction": 0.8
+    },
+    {
+      "name": "adaptive_anchor2000_90",
+      "right_fraction": 0.9
+    }
+  ],
+  "original_pool_unchanged": true,
+  "new_training": false,
+  "gates_unchanged": true,
+  "validation_cutoff_utc": "2026-12-07T16:24:00Z",
+  "selection_freeze_by_utc": "2026-12-07T16:25:00Z",
+  "available_gpu_memory_mib_at_authorization": 16688,
+  "camera_evaluation_partition_used": false
+}

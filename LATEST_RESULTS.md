@@ -1,3 +1,3 @@
-# Latest release
+# Final release
 
-[Proposed model and comparison tables](README.md) · [Full public/camera results](docs/RESULTS.md) · [Adaptation study](docs/ADAPTATION.md) · [Replay instructions](docs/REPRODUCE.md).
+[Proposed model and result tables](README.md) · [Public and camera metrics](docs/RESULTS.md) · [Four-method comparisons](docs/comparisons/README.md) · [Jetson throughput](docs/JETSON_RESULTS.md) · [Jetson deployment](docs/JETSON_DEPLOYMENT.md) · [Exact evaluation replay](docs/REPRODUCE.md).

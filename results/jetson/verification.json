@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "selected_fusion_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+  "detector_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f",
+  "final_timing_runs": 10,
+  "baseline_timing_runs": 12,
+  "complete_cycles_and_elapsed_seconds_verified": true,
+  "same_detector_engine_every_fruit_method": true,
+  "all_executed_benchmark_sources_match_release": true,
+  "all_imported_release_modules_match_timing_sources": true,
+  "release_archive_sha256": "a39c06264db4d600b3ae103bf15608f37e9d9969bcbb087449382d6ce94e7d44",
+  "matched_native_and_standardized_quality_cases_each": {
+    "fruit": 96,
+    "nonfruit": 36
+  },
+  "gpu_handoff_exact_cases": 96,
+  "final_detector_precision_cases": 720,
+  "normal_cli_entries_smoke_tested": 3,
+  "schedule_control_runs": 8,
+  "lookahead_meets_prior_speed_criterion": {
+    "fruit": true,
+    "nonfruit": true
+  },
+  "baseline_quality_only_helper_mismatches": [
+    "quality.py",
+    "verify_handoff.py"
+  ],
+  "checked_summary_sha256": "eb48bcf04ff3471beeab924378d7e1d5578f7d6f9584072438bb24d370c518d6"
+}

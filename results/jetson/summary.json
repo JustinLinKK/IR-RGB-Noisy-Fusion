@@ -1,0 +1,500 @@
+{
+  "release_proposed_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+  "release_detector_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f",
+  "original_dvn_sha256": "e9878fd9bad8e916ecfc2f91a25c13e8770f6fa61e93324a291e3bfc2347bc01",
+  "hardware": "NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super",
+  "final_fusion_export": {
+    "checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+    "onnx_sha256": "0ad1ec1c86470ca35674fc2ef2746f6850a1a2c89a93c3051572b8fbef66fc76",
+    "build": [
+      "/usr/src/tensorrt/bin/trtexec",
+      "--onnx=jetson_build/fusion.onnx",
+      "--saveEngine=jetson_build/fusion.engine",
+      "--stronglyTyped",
+      "--noTF32",
+      "--memPoolSize=workspace:1024",
+      "--builderOptimizationLevel=3",
+      "--skipInference"
+    ],
+    "inputs": [
+      [
+        1,
+        3,
+        480,
+        640
+      ],
+      [
+        1,
+        1,
+        480,
+        640
+      ]
+    ],
+    "engine_sha256": "0761b3f9da419e052e80df2108f8aa4a94515856188fa5bb9297999e3681a50c"
+  },
+  "frozen_detector_export": {
+    "checkpoint_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f",
+    "onnx_sha256": "f3d65eda25e8230098aea51a74e626aae1e4bd2ff6352978c735bbaeb70d76a5",
+    "classes": {
+      "0": "apple",
+      "1": "orange",
+      "2": "banana"
+    },
+    "fixed_input": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "export_precision": "FP32",
+    "baked_nms": false
+  },
+  "frozen_detector_engine": {
+    "build": [
+      "/usr/src/tensorrt/bin/trtexec",
+      "--onnx=research_detector/fruit3_detector.onnx",
+      "--saveEngine=research_detector/fruit3_detector.engine",
+      "--fp16",
+      "--noTF32",
+      "--inputIOFormats=fp16:chw",
+      "--outputIOFormats=fp16:chw",
+      "--memPoolSize=workspace:1024",
+      "--builderOptimizationLevel=3",
+      "--skipInference"
+    ],
+    "checkpoint_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f",
+    "engine_sha256": "1fedeb61f43b359d8c344bbafd0811026636df815555ef9347a0677e17a432e9",
+    "onnx_sha256": "f3d65eda25e8230098aea51a74e626aae1e4bd2ff6352978c735bbaeb70d76a5"
+  },
+  "power_mode": "NV Power Mode: MAXN_SUPER\n2",
+  "timing_manifest_sha256": "ac04b60b284216e4a4db4ba962f8e9c9b30105bf522e4dfc7ff525b5c3da48f5",
+  "quality_manifest_sha256": "f52697e7702c21a1755f480b165f1820d309b92757b520cecd7fa7fc635ba7fe",
+  "timing_backend": {
+    "fusion_source_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+    "backend": "trt",
+    "gpu_handoff": true,
+    "fusion_artifact_sha256": "0761b3f9da419e052e80df2108f8aa4a94515856188fa5bb9297999e3681a50c",
+    "detector_artifact_sha256": "1fedeb61f43b359d8c344bbafd0811026636df815555ef9347a0677e17a432e9",
+    "detector_source_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f"
+  },
+  "batch_size": 1,
+  "warmup": 8,
+  "minimum_seconds_per_repeat": 60,
+  "repeats": 5,
+  "selected_mode": "overlap",
+  "standard_geometry": "640x480 RGB+NIR; 640x640 square detector",
+  "proposed": {
+    "fruit": {
+      "method": "proposed",
+      "track": "fruit",
+      "mode": "overlap",
+      "batch": 1,
+      "canvas": "640x480",
+      "repeats": 5,
+      "frames": 3360,
+      "elapsed_s": 305.8750751595944,
+      "pooled_fps": 10.984876745013876,
+      "repeat_fps_min": 10.975819303243252,
+      "repeat_fps_max": 10.996300704263826,
+      "repeat_fps_sd": 0.008081018664250553,
+      "latency_p50_ms": 181.3057018443942,
+      "latency_p95_ms": 182.090812176466,
+      "cpu_core_equivalents": 0.585692603722375,
+      "mean_decode_normalize_ms": 27.752486067003616,
+      "mean_ready_wait_ms": 62.005533825140446,
+      "mean_fusion_host_span_ms": 11.532619635441474,
+      "mean_detector_and_sync_ms": 79.02249677905014,
+      "yolo_fusion_cuda_ms": 70.99713441076733,
+      "yolo_inference_ms": 12.580324880565916,
+      "yolo_postprocess_ms": 5.891939850435371,
+      "yolo_preprocess_ms": 0.47220089505648327
+    },
+    "nonfruit": {
+      "method": "proposed",
+      "track": "nonfruit",
+      "mode": "overlap",
+      "batch": 1,
+      "canvas": "640x480",
+      "repeats": 5,
+      "frames": 4140,
+      "elapsed_s": 302.72719834186137,
+      "pooled_fps": 13.675679036030365,
+      "repeat_fps_min": 13.66076370252705,
+      "repeat_fps_max": 13.699360091073657,
+      "repeat_fps_sd": 0.015221927341407879,
+      "latency_p50_ms": 144.49238497763872,
+      "latency_p95_ms": 145.0515761040151,
+      "cpu_core_equivalents": 0.5803706041952453,
+      "mean_decode_normalize_ms": 29.563444420011436,
+      "mean_ready_wait_ms": 41.38911872121375,
+      "mean_fusion_host_span_ms": 71.9976539813558,
+      "mean_detector_and_sync_ms": 0.16552858585536767
+    }
+  },
+  "baselines": [
+    {
+      "method": "classical",
+      "track": "fruit",
+      "mode": "overlap",
+      "batch": 1,
+      "canvas": "640x480",
+      "repeats": 3,
+      "frames": 1260,
+      "elapsed_s": 213.75359253399074,
+      "pooled_fps": 5.894637769887479,
+      "repeat_fps_min": 5.881723377233208,
+      "repeat_fps_max": 5.9039787586764865,
+      "repeat_fps_sd": 0.011557039824875489,
+      "latency_p50_ms": 351.43620055168867,
+      "latency_p95_ms": 355.34719126299024,
+      "cpu_core_equivalents": 0.9450193106807225,
+      "mean_decode_normalize_ms": 26.780835814064456,
+      "mean_ready_wait_ms": 140.57308491319418,
+      "mean_fusion_host_span_ms": 124.68347892106053,
+      "mean_detector_and_sync_ms": 44.51098929026297,
+      "yolo_fusion_cuda_ms": 124.57395737663148,
+      "yolo_inference_ms": 38.00671369159033,
+      "yolo_postprocess_ms": 3.9462569397593303,
+      "yolo_preprocess_ms": 2.101723227425227
+    },
+    {
+      "method": "classical",
+      "track": "nonfruit",
+      "mode": "overlap",
+      "batch": 1,
+      "canvas": "640x480",
+      "repeats": 3,
+      "frames": 1512,
+      "elapsed_s": 185.35831706225872,
+      "pooled_fps": 8.157173759255404,
+      "repeat_fps_min": 8.145185797059545,
+      "repeat_fps_max": 8.166283706909626,
+      "repeat_fps_sd": 0.01084324491945654,
+      "latency_p50_ms": 259.0936245396733,
+      "latency_p95_ms": 260.61334600672126,
+      "cpu_core_equivalents": 1.2332619351696998,
+      "mean_decode_normalize_ms": 29.960334119904374,
+      "mean_ready_wait_ms": 88.78058866380896,
+      "mean_fusion_host_span_ms": 121.37009691392815,
+      "mean_detector_and_sync_ms": 0.24538296003821036
+    },
+    {
+      "method": "original_dvn",
+      "track": "fruit",
+      "mode": "overlap",
+      "batch": 1,
+      "canvas": "640x480",
+      "repeats": 3,
+      "frames": 504,
+      "elapsed_s": 312.17216228693724,
+      "pooled_fps": 1.6144937341874246,
+      "repeat_fps_min": 1.613693644368852,
+      "repeat_fps_max": 1.6154896173094149,
+      "repeat_fps_sd": 0.0009137444107401677,
+      "latency_p50_ms": 1238.2313469424844,
+      "latency_p95_ms": 1240.2229542843997,
+      "cpu_core_equivalents": 0.19092810299086055,
+      "mean_decode_normalize_ms": 27.830839789073384,
+      "mean_ready_wait_ms": 583.927324433471,
+      "mean_fusion_host_span_ms": 598.6599773649008,
+      "mean_detector_and_sync_ms": 20.288655076116797,
+      "yolo_fusion_cuda_ms": 598.4819765847827,
+      "yolo_inference_ms": 12.874622590958126,
+      "yolo_postprocess_ms": 5.850334973089279,
+      "yolo_preprocess_ms": 0.9379866027406284
+    },
+    {
+      "method": "original_dvn",
+      "track": "nonfruit",
+      "mode": "overlap",
+      "batch": 1,
+      "canvas": "640x480",
+      "repeats": 3,
+      "frames": 324,
+      "elapsed_s": 194.5865372736007,
+      "pooled_fps": 1.6650689433073984,
+      "repeat_fps_min": 1.6646491870971518,
+      "repeat_fps_max": 1.6656297921296341,
+      "repeat_fps_sd": 0.0005052560478192675,
+      "latency_p50_ms": 1199.3334153667092,
+      "latency_p95_ms": 1203.4274098463356,
+      "cpu_core_equivalents": 0.18175073798796695,
+      "mean_decode_normalize_ms": 29.82401696068269,
+      "mean_ready_wait_ms": 553.837252602579,
+      "mean_fusion_host_span_ms": 599.4868729160064,
+      "mean_detector_and_sync_ms": 0.1797899603843689
+    }
+  ],
+  "native_quality": {
+    "fruit_deployed": {
+      "images": 96,
+      "gt": 96,
+      "map50": 0.7263395636070097,
+      "map50_95": 0.5753070369104213,
+      "recall25": 0.6458333333333334,
+      "precision25": 0.6966292134831461
+    },
+    "fruit_release_amp_batch1": {
+      "map50": 0.7263395636070097,
+      "map50_95": 0.5753070369104213,
+      "recall25": 0.6458333333333334,
+      "precision25": 0.6966292134831461
+    },
+    "fruit_fp32_fusion_batch1": {
+      "map50": 0.7269564580205597,
+      "map50_95": 0.5744050214203241,
+      "recall25": 0.6354166666666666,
+      "precision25": 0.6931818181818182
+    },
+    "fruit_release_amp_batch8": {
+      "map50": 0.7263395636070097,
+      "map50_95": 0.5753070369104213,
+      "recall25": 0.6458333333333334,
+      "precision25": 0.6966292134831461
+    },
+    "fruit_compiled_fusion_stock_detector": null,
+    "nonfruit_deployed": {
+      "psnr": 35.38191043006049,
+      "ssim": 0.961760068933169,
+      "mse": 0.0003286798433287509,
+      "edge_error": 0.007000652465244962
+    },
+    "nonfruit_fp32_fusion": {
+      "psnr": 35.38496865166558,
+      "ssim": 0.96176910897096,
+      "mse": 0.0003284530794189777,
+      "edge_error": 0.006996987937276976
+    },
+    "nonfruit_release_amp": {
+      "psnr": 35.38191043006049,
+      "ssim": 0.961760068933169,
+      "mse": 0.0003286798433287509,
+      "edge_error": 0.007000652465244962
+    },
+    "overlap_exact": true
+  },
+  "standardized_quality": {
+    "fruit_deployed": {
+      "images": 96,
+      "gt": 96,
+      "map50": 0.70945372770279,
+      "map50_95": 0.5531902259216362,
+      "recall25": 0.625,
+      "precision25": 0.625
+    },
+    "fruit_release_amp_batch1": {
+      "map50": 0.70925314039571,
+      "map50_95": 0.5508250170912753,
+      "recall25": 0.625,
+      "precision25": 0.625
+    },
+    "fruit_fp32_fusion_batch1": {
+      "map50": 0.7085446049196898,
+      "map50_95": 0.550364452005353,
+      "recall25": 0.625,
+      "precision25": 0.625
+    },
+    "fruit_release_amp_batch8": {
+      "map50": 0.7093996666762449,
+      "map50_95": 0.5524254599890165,
+      "recall25": 0.625,
+      "precision25": 0.625
+    },
+    "fruit_compiled_fusion_stock_detector": {
+      "map50": 0.7093487188600727,
+      "map50_95": 0.5528884678137408,
+      "recall25": 0.625,
+      "precision25": 0.625
+    },
+    "nonfruit_deployed": {
+      "psnr": 31.845129436916775,
+      "ssim": 0.952077544397778,
+      "mse": 0.0008491673328939618,
+      "edge_error": 0.005134922167700198
+    },
+    "nonfruit_fp32_fusion": {
+      "psnr": 31.846446990966797,
+      "ssim": 0.9521024343040254,
+      "mse": 0.0008489183827704336,
+      "edge_error": 0.005124694603081379
+    },
+    "nonfruit_release_amp": {
+      "psnr": 31.845652103424072,
+      "ssim": 0.9520886921220355,
+      "mse": 0.000849124356641874,
+      "edge_error": 0.0051298291299543865
+    },
+    "overlap_exact": true
+  },
+  "final_tune_qualification": {
+    "passed": true,
+    "criteria": {
+      "release_amp": {
+        "map50_loss_points": -0.22118516418634382,
+        "psnr_loss_db": 0.0004691547817614605,
+        "ssim_loss": 8.953942192913011e-06
+      },
+      "fp32_fusion": {
+        "map50_loss_points": -0.2293282136146546,
+        "psnr_loss_db": 0.0012785063849563016,
+        "ssim_loss": 2.7883383962867825e-05
+      }
+    },
+    "thresholds": {
+      "map50_loss_points": 0.5,
+      "psnr_loss_db": 0.2,
+      "ssim_loss": 0.005
+    },
+    "proposed_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546"
+  },
+  "gpu_handoff_exact": true,
+  "same_detector_engine_for_every_fruit_fps_method": true,
+  "handoff_frames": 96,
+  "research_findings": [
+    "The detector-conversion study used all 180 tuning fruit pairs under all four corruption conditions. With the selected fusion checkpoint (`a071a5227522`), the stock and compiled frozen YOLO obtained mAP50 0.87797 and 0.87799, respectively. Recall at 0.25 was 0.61944 for stock inference and 0.61944 for compiled inference. Exactly 1 of 720 complete prediction lists were identical. Scores for each lighting and noise group are available in the [detector qualification receipt](../results/jetson/detector_qualification/summary.json).",
+    "The target runs the same serialized detector engine, stock class-aware NMS, square letterbox and thresholds for every fruit FPS method. The baseline run records the preceding proposed source as build context, but its only executed fusion methods are classical and original DVN.",
+    "The two paired nonfruit lookahead gains were +31.1%, +33.1%. This met the prior project criterion of at least 5% mean gain with improvement in every repeat.",
+    "On the final checkpoint, the short nonfruit scheduling control changed from 10.38 FPS serial to 13.71 FPS with CPU lookahead (+32.1%). Median admission-to-output latency changed from 96.6 to 144.4 ms. These are two shorter runs per schedule, separate from the five sustained runs.",
+    "The two paired fruit lookahead gains were +20.1%, +20.3%. This met the prior project criterion of at least 5% mean gain with improvement in every repeat.",
+    "On the final checkpoint, the short fruit scheduling control changed from 9.18 FPS serial to 11.03 FPS with CPU lookahead (+20.2%). Median admission-to-output latency changed from 109.8 to 180.8 ms. These are two shorter runs per schedule, separate from the five sustained runs."
+  ],
+  "timing_campaign_telemetry": {
+    "samples": 623,
+    "gpu_temperature_c_min_max": [
+      62.843,
+      71.093
+    ],
+    "mean_gr3d_busy_percent": 88.13964686998395,
+    "median_vdd_in_mw_onboard": 18701,
+    "scope": "One-second onboard tegrastats samples spanning warmups, measured trials and transitions."
+  },
+  "native_archive_comparison": {
+    "archive_sha256": "a39c06264db4d600b3ae103bf15608f37e9d9969bcbb087449382d6ce94e7d44",
+    "all_input_hashes_exact": true,
+    "output_hash_matches": {
+      "fruit": {
+        "exact": 0,
+        "total": 96
+      },
+      "nonfruit": {
+        "exact": 0,
+        "total": 36
+      }
+    },
+    "archived_workstation_mixed_batch8": 0.7237030525886322,
+    "native_jetson_batch1": 0.7263395636070097
+  },
+  "schedule_control": {
+    "geometry": "640x480",
+    "repeats": 2,
+    "minimum_duration_s": 5,
+    "summary": [
+      {
+        "method": "proposed",
+        "track": "fruit",
+        "mode": "overlap",
+        "batch": 1,
+        "canvas": "640x480",
+        "repeats": 2,
+        "frames": 168,
+        "elapsed_s": 15.23372738994658,
+        "pooled_fps": 11.028161112484574,
+        "repeat_fps_min": 11.027981439024595,
+        "repeat_fps_max": 11.02834079179931,
+        "repeat_fps_sd": 0.0002541007838396449,
+        "latency_p50_ms": 180.76895643025637,
+        "latency_p95_ms": 181.3929570838809,
+        "cpu_core_equivalents": 0.5866673721559446,
+        "mean_decode_normalize_ms": 27.439755886527045,
+        "mean_ready_wait_ms": 61.8994898340177,
+        "mean_fusion_host_span_ms": 11.732123149115415,
+        "mean_detector_and_sync_ms": 78.58710192764799,
+        "yolo_fusion_cuda_ms": 70.94895076751709,
+        "yolo_inference_ms": 12.495803356170654,
+        "yolo_postprocess_ms": 5.769215036006201,
+        "yolo_preprocess_ms": 0.472416570321435
+      },
+      {
+        "method": "proposed",
+        "track": "fruit",
+        "mode": "serial",
+        "batch": 1,
+        "canvas": "640x480",
+        "repeats": 2,
+        "frames": 168,
+        "elapsed_s": 18.309872156009078,
+        "pooled_fps": 9.175378100325208,
+        "repeat_fps_min": 9.169295251467565,
+        "repeat_fps_max": 9.181469025182535,
+        "repeat_fps_sd": 0.008608157946485893,
+        "latency_p50_ms": 109.84761361032724,
+        "latency_p95_ms": 115.04245521500707,
+        "cpu_core_equivalents": 0.3741788992093827,
+        "mean_decode_normalize_ms": 20.439327295337403,
+        "mean_ready_wait_ms": 0.009268145298673994,
+        "mean_fusion_host_span_ms": 9.523689037277585,
+        "mean_detector_and_sync_ms": 78.9999959081234,
+        "yolo_fusion_cuda_ms": 70.32169578188942,
+        "yolo_inference_ms": 12.552639592261542,
+        "yolo_postprocess_ms": 4.52857026883534,
+        "yolo_preprocess_ms": 0.4733241901156448
+      },
+      {
+        "method": "proposed",
+        "track": "nonfruit",
+        "mode": "overlap",
+        "batch": 1,
+        "canvas": "640x480",
+        "repeats": 2,
+        "frames": 144,
+        "elapsed_s": 10.50296856276691,
+        "pooled_fps": 13.710409503697928,
+        "repeat_fps_min": 13.700486229758665,
+        "repeat_fps_max": 13.720347162928137,
+        "repeat_fps_sd": 0.014043800524826414,
+        "latency_p50_ms": 144.3589124828577,
+        "latency_p95_ms": 144.84969871118665,
+        "cpu_core_equivalents": 0.5735505283101633,
+        "mean_decode_normalize_ms": 29.1454941034317,
+        "mean_ready_wait_ms": 41.587565831529595,
+        "mean_fusion_host_span_ms": 71.91265842670367,
+        "mean_detector_and_sync_ms": 0.16963428869429562
+      },
+      {
+        "method": "proposed",
+        "track": "nonfruit",
+        "mode": "serial",
+        "batch": 1,
+        "canvas": "640x480",
+        "repeats": 2,
+        "frames": 144,
+        "elapsed_s": 13.874234933406115,
+        "pooled_fps": 10.378950673040686,
+        "repeat_fps_min": 10.311162451740035,
+        "repeat_fps_max": 10.447636107084666,
+        "repeat_fps_sd": 0.09650144714750404,
+        "latency_p50_ms": 96.61329444497824,
+        "latency_p95_ms": 106.5626016817987,
+        "cpu_core_equivalents": 0.3704722482119687,
+        "mean_decode_normalize_ms": 24.48094711225066,
+        "mean_ready_wait_ms": 0.01017864431358046,
+        "mean_fusion_host_span_ms": 71.65551587887522,
+        "mean_detector_and_sync_ms": 0.18139900122251776
+      }
+    ],
+    "paired_lookahead_gain_percent": {
+      "fruit": [
+        20.11129601131938,
+        20.274682942881594
+      ],
+      "nonfruit": [
+        31.13479536742483,
+        33.063049167776356
+      ]
+    },
+    "prior_criterion_met": {
+      "fruit": true,
+      "nonfruit": true
+    }
+  }
+}

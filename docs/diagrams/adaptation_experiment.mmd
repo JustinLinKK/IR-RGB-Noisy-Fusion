@@ -3,7 +3,7 @@ flowchart LR
  C[Captured v11 source families and temporal blocks] --> TR[1399 camera training pairs]
  C --> TU[391 tuning pairs]
  C --> EV[477 evaluation pairs]
- TR --> AD[Four camera adaptation candidates + public replay]
+ TR --> AD[Camera parents, task-aware refinement and weight blends: 15 final candidates]
  PRE --> AD
  AD --> SEL[Tune metrics + public retention gates]
  TU --> SEL

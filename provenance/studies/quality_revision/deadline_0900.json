@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-12-07T15:44:24.377500+00:00",
+  "prior_protocol_sha256": "665cd32805d9a1e35fa37fd808cbae3c2acb1f7585d3866075fa38400604ba2c",
+  "prior_scale_protocol_sha256": "645a5f9546b27e677a49e45e3b3bc16479d2a84b10030dda1dcbdbd4baf52c27",
+  "reason": "User changed the local GPU deadline from 11:00 to 09:00 America/Los_Angeles on December 7. No new camera or public tuning result existed when this shorter candidate list was fixed.",
+  "new_validation_results_before_amendment": 0,
+  "hard_deadline_utc": "2026-12-07T17:00:00Z",
+  "graceful_stop_utc": "2026-12-07T16:58:00Z",
+  "training_cutoff_utc": "2026-12-07T16:12:00Z",
+  "finish_first_stage_by_utc": "2026-12-07T16:14:30Z",
+  "all_validation_cutoff_utc": "2026-12-07T16:24:00Z",
+  "selection_freeze_by_utc": "2026-12-07T16:25:00Z",
+  "training_runs": [
+    "task_repair",
+    "public_anchor",
+    "fidelity_to_task"
+  ],
+  "retained_fixed_steps": [
+    2000,
+    5000,
+    9000
+  ],
+  "retained_blends": [
+    "mix_task4_public_45",
+    "mix_task4_public_60",
+    "mix_task4_fidelity_30",
+    "mix_task4_fidelity_45"
+  ],
+  "cancelled": [
+    "wave B",
+    "scale follow-up",
+    "all adaptive interpolation",
+    "six other initial blends"
+  ],
+  "evaluation_scope": "All completed retained fixed checkpoints and four listed blends. Interrupted/partially evaluated candidates explicitly excluded from selection. Original gates against public initializer AND release unchanged. No camera evaluation partition use until immutable selection.",
+  "concurrency": "Three training processes plus one rolling validator during training, then up to three validators or two final-domain evaluators. Each shares one hard-bounded child process group.",
+  "guard_sha256": "bd9a9d19a72bb423fa9a33008d495e3064bba763174234ca7c7fa6a9d97b1b6f"
+}

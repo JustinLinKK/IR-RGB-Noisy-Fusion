@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "pid": 370108,
+  "pgid": 370108,
+  "command": [
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "final_jobs.py"
+  ],
+  "started_utc": "2026-12-07T16:22:05.178112+00:00",
+  "deadline_epoch": 1796662800.0,
+  "guard_pid": 370107,
+  "returncode": 0,
+  "term_requested": false,
+  "forced_kill": false,
+  "ended_utc": "2026-12-07T16:31:06.719895+00:00"
+}

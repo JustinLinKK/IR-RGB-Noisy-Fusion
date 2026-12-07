@@ -93,31 +93,13 @@ This is a new run with the released architecture, data and losses. Select an ini
 
 The public loader samples by source/category/recording and fruit class/lighting, transforms boxes with patches, and injects deterministic index-based noise. Its seven-channel NPZs store RGB(3), IR(1) and teacher fusion(3). Historical absolute cache paths are audit fields; runtime paths resolve locally by sample key. Public train/validation source groups are disjoint. Finite-gradient checks, AMP overflow backoff, gradient clipping and atomic checkpoints are implemented.
 
-## 7. Adapt the proposed model on camera training blocks
+## 7. Replay the selected camera adaptation recipe
 
-```bash
-export IRF_ADAPT_OUTPUT="$PWD/runs/new_camera_adaptation"
-# Use a public checkpoint from step 6. This example path must exist.
-python -m camera_training.prepare --initialize runs/new_public_training/step_024000.pt
-python -m camera_training.worker camera_detail
-python -m camera_training.worker camera_full
-python -m camera_training.worker camera_task
-python -m camera_training.worker camera_fidelity
-python -m camera_training.select
-```
+Follow [SELECTED_FUSION_REPLAY.md](SELECTED_FUSION_REPLAY.md) for the winner-specific public initialization, required camera parents, 2,000-update refinement and final offline 10%/90% parameter interpolation. The commands use only the distributed datasets and locally generated training outputs. Exact published evaluation uses the one supplied proposed checkpoint.
 
-The four worker commands are independent and may run concurrently when GPU memory permits. The measured overnight run used approximately 13 GB total GPU memory for the first three concurrent jobs, then ran a fidelity-focused candidate with extra masked RGB MSE. The preparation command verifies source hashes and builds a cache containing only the 1,399 camera training pairs. Selection uses the 391 tuning pairs plus public retention metrics. It never reads the 477 evaluation-block scores. A predeclared bounded weight-interpolation fallback is tried only if no trained candidate passes all gates. The teacher, detector, DVN and classical parameters remain unchanged.
+Camera preparation uses 1,399 training pairs. Selection uses 391 tuning pairs and public-retention gates; the 477 evaluation-block pairs are excluded from optimization and selection. Source/crop/synthetic families stay together with short temporal buffers, while scenes and specimens can be shared across blocks. This is within-session adaptation, not a fresh blind test.
 
-`configs/camera_study.json`, `camera_split.jsonl` and `camera_split_audit.json` define the experiment. Source frames, crop variants and synthetic siblings remain together; short sequence gaps separate temporal blocks. **Original scenes/specimens are shared across partitions.** This is within-session adaptation, not independent scene generalization or a new blind test. The complete camera benchmark was examined earlier in development. Full-v11 descriptive scores include fitted/tuning samples and must not replace the withheld-block result.
-
-The selected new checkpoint path is recorded in `$IRF_ADAPT_OUTPUT/results/selection.json`. Evaluate it without modifying the release using:
-
-```bash
-python -m ir_fusion_denoise.evaluate --checkpoint PATH_TO_NEW_SELECTED_CHECKPOINT --partition evaluation --output runs/new_model_camera
-python -m ir_fusion_denoise.score --results runs/new_model_camera/own_results --partition evaluation --output runs/new_model_scores
-```
-
-For a one-update smoke run, prepare a **different** output directory with `--steps 1`. Initializing from the released `assets/weights/proposed.pt` is also supported as a new fine-tuning experiment, not a replay of the original public-to-camera trajectory. No training command automatically replaces released weights.
+Historical candidate recipes and rejected scores remain in provenance for audit. They are not alternative released models. See [ADAPTATION.md](ADAPTATION.md) for the complete selection, including the disclosed adaptive two-blend amendment.
 
 ## 8. Train the public fruit detector
 
@@ -139,4 +121,4 @@ python scripts/export_five_images.py --source public --id PUBLIC_SAMPLE_ID --out
 
 Teacher inputs retain their stored lighting: dim remains dim, black remains black. The adapter duplicates the same pair into a batch of two, resets cached padding, pads right/bottom to multiples of 32 and crops to native size; this accommodates the upstream global branch and does not fabricate a stereo capture. All four corruption cases use the same fixed pseudo-reference.
 
-Each sample has five logical images: clean RGB, noisy RGB, clean IR, noisy IR and teacher fusion. They form **four input pairs**, not five independent pairs. Display PNGs quantize noisy floats for inspection; benchmark inference uses the unquantized corruption arrays. POSTECH targets are model-generated pseudo-references, not physical clean ground truth. Fruit boxes, validity masks, synthetic-condition labels, spectral limitations and correlated source families remain part of the experiment.
+Each sample has five logical images: clean RGB, noisy RGB, clean IR, noisy IR and teacher fusion. They form **four input pairs**, not five independent pairs. The released display-domain corruption model rounds onto the 8-bit intensity lattice and returns normalized float32 arrays. PNG export and decode preserve those sensor-input values exactly. Fused model outputs are evaluated as float arrays; display PNGs quantize the fused outputs. POSTECH targets are model-generated pseudo-references, not physical clean ground truth. Fruit boxes, validity masks, synthetic-condition labels, spectral limitations and correlated source families remain part of the experiment.

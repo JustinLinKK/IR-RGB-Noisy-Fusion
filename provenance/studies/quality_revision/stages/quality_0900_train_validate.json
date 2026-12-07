@@ -1,0 +1,16 @@
+{
+  "status": "stopped",
+  "pid": 362589,
+  "pgid": 362589,
+  "command": [
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "overlap_first.py"
+  ],
+  "started_utc": "2026-12-07T15:44:24.406000+00:00",
+  "deadline_epoch": 1796662800.0,
+  "guard_pid": 362588,
+  "returncode": 1,
+  "term_requested": true,
+  "forced_kill": false,
+  "ended_utc": "2026-12-07T16:01:17.837207+00:00"
+}

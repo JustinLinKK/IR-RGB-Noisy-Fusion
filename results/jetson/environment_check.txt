@@ -1,0 +1,3 @@
+CUDA NMS passed on Orin
+PyTorch 2.8.0 torchvision 0.23.0 CUDA 12.6 cuDNN 90300 TensorRT 10.3.0
+OpenCV 4.11.0 NumPy 1.26.4 Pillow 12.3.0 Ultralytics 8.4.211 ONNX 1.21.0

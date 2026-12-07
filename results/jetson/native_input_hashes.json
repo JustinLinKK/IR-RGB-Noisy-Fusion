@@ -1,0 +1,10 @@
+{
+  "native_float32_inputs_match_frozen_release_hashes": true,
+  "frames": {
+    "fruit": 96,
+    "nonfruit": 36
+  },
+  "total": 132,
+  "bundle_manifest_sha256": "f52697e7702c21a1755f480b165f1820d309b92757b520cecd7fa7fc635ba7fe",
+  "archive_sha256": "a39c06264db4d600b3ae103bf15608f37e9d9969bcbb087449382d6ce94e7d44"
+}

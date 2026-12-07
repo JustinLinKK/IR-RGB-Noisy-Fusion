@@ -1,0 +1,137 @@
+&&&& RUNNING TensorRT.trtexec [TensorRT v100300] # /usr/src/tensorrt/bin/trtexec --onnx=research_detector/fruit3_detector.onnx --saveEngine=research_detector/fruit3_detector.engine --fp16 --noTF32 --inputIOFormats=fp16:chw --outputIOFormats=fp16:chw --memPoolSize=workspace:1024 --builderOptimizationLevel=3 --skipInference
+[12/07/2026-07:52:23] [I] === Model Options ===
+[12/07/2026-07:52:23] [I] Format: ONNX
+[12/07/2026-07:52:23] [I] Model: research_detector/fruit3_detector.onnx
+[12/07/2026-07:52:23] [I] Output:
+[12/07/2026-07:52:23] [I] === Build Options ===
+[12/07/2026-07:52:23] [I] Memory Pools: workspace: 1024 MiB, dlaSRAM: default, dlaLocalDRAM: default, dlaGlobalDRAM: default, tacticSharedMem: default
+[12/07/2026-07:52:23] [I] avgTiming: 8
+[12/07/2026-07:52:23] [I] Precision: FP32+FP16
+[12/07/2026-07:52:23] [I] LayerPrecisions: 
+[12/07/2026-07:52:23] [I] Layer Device Types: 
+[12/07/2026-07:52:23] [I] Calibration: 
+[12/07/2026-07:52:23] [I] Refit: Disabled
+[12/07/2026-07:52:23] [I] Strip weights: Disabled
+[12/07/2026-07:52:23] [I] Version Compatible: Disabled
+[12/07/2026-07:52:23] [I] ONNX Plugin InstanceNorm: Disabled
+[12/07/2026-07:52:23] [I] TensorRT runtime: full
+[12/07/2026-07:52:23] [I] Lean DLL Path: 
+[12/07/2026-07:52:23] [I] Tempfile Controls: { in_memory: allow, temporary: allow }
+[12/07/2026-07:52:23] [I] Exclude Lean Runtime: Disabled
+[12/07/2026-07:52:23] [I] Sparsity: Disabled
+[12/07/2026-07:52:23] [I] Safe mode: Disabled
+[12/07/2026-07:52:23] [I] Build DLA standalone loadable: Disabled
+[12/07/2026-07:52:23] [I] Allow GPU fallback for DLA: Disabled
+[12/07/2026-07:52:23] [I] DirectIO mode: Disabled
+[12/07/2026-07:52:23] [I] Restricted mode: Disabled
+[12/07/2026-07:52:23] [I] Skip inference: Enabled
+[12/07/2026-07:52:23] [I] Save engine: research_detector/fruit3_detector.engine
+[12/07/2026-07:52:23] [I] Load engine: 
+[12/07/2026-07:52:23] [I] Profiling verbosity: 0
+[12/07/2026-07:52:23] [I] Tactic sources: Using default tactic sources
+[12/07/2026-07:52:23] [I] timingCacheMode: local
+[12/07/2026-07:52:23] [I] timingCacheFile: 
+[12/07/2026-07:52:23] [I] Enable Compilation Cache: Enabled
+[12/07/2026-07:52:23] [I] errorOnTimingCacheMiss: Disabled
+[12/07/2026-07:52:23] [I] Preview Features: Use default preview flags.
+[12/07/2026-07:52:23] [I] MaxAuxStreams: -1
+[12/07/2026-07:52:23] [I] BuilderOptimizationLevel: 3
+[12/07/2026-07:52:23] [I] Calibration Profile Index: 0
+[12/07/2026-07:52:23] [I] Weight Streaming: Disabled
+[12/07/2026-07:52:23] [I] Runtime Platform: Same As Build
+[12/07/2026-07:52:23] [I] Debug Tensors: 
+[12/07/2026-07:52:23] [I] Input(s): fp16:chw
+[12/07/2026-07:52:23] [I] Output(s): fp16:chw
+[12/07/2026-07:52:23] [I] Input build shapes: model
+[12/07/2026-07:52:23] [I] Input calibration shapes: model
+[12/07/2026-07:52:23] [I] === System Options ===
+[12/07/2026-07:52:23] [I] Device: 0
+[12/07/2026-07:52:23] [I] DLACore: 
+[12/07/2026-07:52:23] [I] Plugins:
+[12/07/2026-07:52:23] [I] setPluginsToSerialize:
+[12/07/2026-07:52:23] [I] dynamicPlugins:
+[12/07/2026-07:52:23] [I] ignoreParsedPluginLibs: 0
+[12/07/2026-07:52:23] [I] 
+[12/07/2026-07:52:23] [I] === Inference Options ===
+[12/07/2026-07:52:23] [I] Batch: Explicit
+[12/07/2026-07:52:23] [I] Input inference shapes: model
+[12/07/2026-07:52:23] [I] Iterations: 10
+[12/07/2026-07:52:23] [I] Duration: 3s (+ 200ms warm up)
+[12/07/2026-07:52:23] [I] Sleep time: 0ms
+[12/07/2026-07:52:23] [I] Idle time: 0ms
+[12/07/2026-07:52:23] [I] Inference Streams: 1
+[12/07/2026-07:52:23] [I] ExposeDMA: Disabled
+[12/07/2026-07:52:23] [I] Data transfers: Enabled
+[12/07/2026-07:52:23] [I] Spin-wait: Disabled
+[12/07/2026-07:52:23] [I] Multithreading: Disabled
+[12/07/2026-07:52:23] [I] CUDA Graph: Disabled
+[12/07/2026-07:52:23] [I] Separate profiling: Disabled
+[12/07/2026-07:52:23] [I] Time Deserialize: Disabled
+[12/07/2026-07:52:23] [I] Time Refit: Disabled
+[12/07/2026-07:52:23] [I] NVTX verbosity: 0
+[12/07/2026-07:52:23] [I] Persistent Cache Ratio: 0
+[12/07/2026-07:52:23] [I] Optimization Profile Index: 0
+[12/07/2026-07:52:23] [I] Weight Streaming Budget: 100.000000%
+[12/07/2026-07:52:23] [I] Inputs:
+[12/07/2026-07:52:23] [I] Debug Tensor Save Destinations:
+[12/07/2026-07:52:23] [I] === Reporting Options ===
+[12/07/2026-07:52:23] [I] Verbose: Disabled
+[12/07/2026-07:52:23] [I] Averages: 10 inferences
+[12/07/2026-07:52:23] [I] Percentiles: 90,95,99
+[12/07/2026-07:52:23] [I] Dump refittable layers:Disabled
+[12/07/2026-07:52:23] [I] Dump output: Disabled
+[12/07/2026-07:52:23] [I] Profile: Disabled
+[12/07/2026-07:52:23] [I] Export timing to JSON file: 
+[12/07/2026-07:52:23] [I] Export output to JSON file: 
+[12/07/2026-07:52:23] [I] Export profile to JSON file: 
+[12/07/2026-07:52:23] [I] 
+[12/07/2026-07:52:23] [I] === Device Information ===
+[12/07/2026-07:52:23] [I] Available Devices: 
+[12/07/2026-07:52:23] [I]   Device 0: "Orin" UUID: [device UUID omitted]
+[12/07/2026-07:52:23] [I] Selected Device: Orin
+[12/07/2026-07:52:23] [I] Selected Device ID: 0
+[12/07/2026-07:52:23] [I] Selected Device UUID: [device UUID omitted]
+[12/07/2026-07:52:23] [I] Compute Capability: 8.7
+[12/07/2026-07:52:23] [I] SMs: 8
+[12/07/2026-07:52:23] [I] Device Global Memory: 7607 MiB
+[12/07/2026-07:52:23] [I] Shared Memory per SM: 164 KiB
+[12/07/2026-07:52:23] [I] Memory Bus Width: 128 bits (ECC disabled)
+[12/07/2026-07:52:23] [I] Application Compute Clock Rate: 1.02 GHz
+[12/07/2026-07:52:23] [I] Application Memory Clock Rate: 1.02 GHz
+[12/07/2026-07:52:23] [I] 
+[12/07/2026-07:52:23] [I] Note: The application clock rates do not reflect the actual clock rates that the GPU is currently running at.
+[12/07/2026-07:52:23] [I] 
+[12/07/2026-07:52:23] [I] TensorRT version: 10.3.0
+[12/07/2026-07:52:23] [I] Loading standard plugins
+[12/07/2026-07:52:23] [I] [TRT] [MemUsageChange] Init CUDA: CPU +2, GPU +0, now: CPU 31, GPU 2557 (MiB)
+[12/07/2026-07:52:25] [I] [TRT] [MemUsageChange] Init builder kernel library: CPU +928, GPU +722, now: CPU 1002, GPU 3324 (MiB)
+[12/07/2026-07:52:25] [I] Start parsing network model.
+[12/07/2026-07:52:25] [I] [TRT] ----------------------------------------------------------------
+[12/07/2026-07:52:25] [I] [TRT] Input filename:   research_detector/fruit3_detector.onnx
+[12/07/2026-07:52:25] [I] [TRT] ONNX IR version:  0.0.8
+[12/07/2026-07:52:25] [I] [TRT] Opset version:    17
+[12/07/2026-07:52:25] [I] [TRT] Producer name:    pytorch
+[12/07/2026-07:52:25] [I] [TRT] Producer version: 2.11.0
+[12/07/2026-07:52:25] [I] [TRT] Domain:           
+[12/07/2026-07:52:25] [I] [TRT] Model version:    0
+[12/07/2026-07:52:25] [I] [TRT] Doc string:       
+[12/07/2026-07:52:25] [I] [TRT] ----------------------------------------------------------------
+[12/07/2026-07:52:25] [I] Finished parsing network model. Parse time: 0.115432
+[12/07/2026-07:52:25] [I] [TRT] Local timing cache in use. Profiling results in this builder pass will not be stored.
+[12/07/2026-08:02:33] [I] [TRT] Detected 1 inputs and 3 output network tensors.
+[12/07/2026-08:02:38] [I] [TRT] Total Host Persistent Memory: 671872
+[12/07/2026-08:02:38] [I] [TRT] Total Device Persistent Memory: 0
+[12/07/2026-08:02:38] [I] [TRT] Total Scratch Memory: 2764800
+[12/07/2026-08:02:38] [I] [TRT] [BlockAssignment] Started assigning block shifts. This will take 181 steps to complete.
+[12/07/2026-08:02:38] [I] [TRT] [BlockAssignment] Algorithm ShiftNTopDown took 19.4072ms to assign 10 blocks to 181 nodes requiring 34406912 bytes.
+[12/07/2026-08:02:38] [I] [TRT] Total Activation Memory: 34406400
+[12/07/2026-08:02:38] [I] [TRT] Total Weights Memory: 40197700
+[12/07/2026-08:02:39] [I] [TRT] Engine generation completed in 613.296 seconds.
+[12/07/2026-08:02:39] [I] [TRT] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 4 MiB, GPU 200 MiB
+[12/07/2026-08:02:39] [I] [TRT] [MemUsageStats] Peak memory usage during Engine building and serialization: CPU: 1917 MiB
+[12/07/2026-08:02:39] [I] Engine built in 613.506 sec.
+[12/07/2026-08:02:39] [I] Created engine with size: 41.8139 MiB
+[12/07/2026-08:02:39] [I] [TRT] Loaded engine size: 41 MiB
+[12/07/2026-08:02:39] [I] Engine deserialized in 0.0813469 sec.
+[12/07/2026-08:02:39] [I] Skipped inference phase since --skipInference is added.
+&&&& PASSED TensorRT.trtexec [TensorRT v100300] # /usr/src/tensorrt/bin/trtexec --onnx=research_detector/fruit3_detector.onnx --saveEngine=research_detector/fruit3_detector.engine --fp16 --noTF32 --inputIOFormats=fp16:chw --outputIOFormats=fp16:chw --memPoolSize=workspace:1024 --builderOptimizationLevel=3 --skipInference

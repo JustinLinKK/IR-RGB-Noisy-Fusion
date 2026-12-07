@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-12-07T15:35:29.421483+00:00",
+  "complete": true,
+  "manifests": {
+    "camera": {
+      "sha256": "7ca9148ba1a7783baa1294f1825cc3a9f0abbd39385ec97ac7228b879a3cda52",
+      "rows": 1399,
+      "partitions": {
+        "train": 1399
+      },
+      "verified_bytes": 420633376
+    },
+    "public": {
+      "sha256": "c9d95851edd83f6ccefeb0ca983f5dc78be9d9aa727ab3430e1e427ceadfef9d",
+      "rows": 14111,
+      "partitions": {
+        "train": 13382,
+        "val": 729
+      },
+      "verified_bytes": 4488014527
+    }
+  },
+  "errors": [],
+  "ended_utc": "2026-12-07T15:35:36.191614+00:00"
+}

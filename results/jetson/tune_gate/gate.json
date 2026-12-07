@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "criteria": {
+    "release_amp": {
+      "map50_loss_points": -0.22118516418634382,
+      "psnr_loss_db": 0.0004691547817614605,
+      "ssim_loss": 8.953942192913011e-06
+    },
+    "fp32_fusion": {
+      "map50_loss_points": -0.2293282136146546,
+      "psnr_loss_db": 0.0012785063849563016,
+      "ssim_loss": 2.7883383962867825e-05
+    }
+  },
+  "thresholds": {
+    "map50_loss_points": 0.5,
+    "psnr_loss_db": 0.2,
+    "ssim_loss": 0.005
+  },
+  "proposed_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546"
+}

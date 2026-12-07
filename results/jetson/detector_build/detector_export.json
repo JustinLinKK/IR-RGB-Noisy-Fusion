@@ -1,0 +1,17 @@
+{
+  "checkpoint_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f",
+  "onnx_sha256": "f3d65eda25e8230098aea51a74e626aae1e4bd2ff6352978c735bbaeb70d76a5",
+  "classes": {
+    "0": "apple",
+    "1": "orange",
+    "2": "banana"
+  },
+  "fixed_input": [
+    1,
+    3,
+    640,
+    640
+  ],
+  "export_precision": "FP32",
+  "baked_nms": false
+}

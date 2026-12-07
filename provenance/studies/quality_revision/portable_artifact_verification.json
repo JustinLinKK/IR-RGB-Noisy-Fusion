@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "private_absolute_paths": 0,
+  "fusion_checkpoints_in_portable_recipe_directory": 0,
+  "files": {
+    "camera_training/selected_recipe.py": "f36e75ca4ec80b5c3686a15a248835ce8026ee00e12b0fac89965636176fff0e",
+    "configs/selected_fusion_recipe.json": "debdef8b1b69f15e7a8b30226b65a2dc42a343f22d236be2ebdad46fe2ff8f38",
+    "docs/SELECTED_FUSION_REPLAY.md": "3d0c259661eabcbaf821f9b0fd559a189f61760902e1901e1cb308f05fcc201c"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "complete": true,
+  "checks": [
+    {
+      "track": "fruit",
+      "canvas": "640x480",
+      "id": "video_2026-12-05_18-52-36_607096__f0001361__fruit_black_v8",
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "png_sha256": "cd5a799c0d68028e9130e85f797b7fd09210cc9134cf5d14b762ea01b66524ba",
+      "detections": 5,
+      "predictions_match": true
+    },
+    {
+      "track": "nonfruit",
+      "canvas": "640x480",
+      "id": "video_2026-11-22_17-15-31_317770__f0004222__no_light",
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "png_sha256": "e936620c7ee0eee23f9855b484d3a5246bdd63b1c9960835deb128c95a90c5ee"
+    },
+    {
+      "track": "fruit",
+      "canvas": "native",
+      "id": "video_2026-12-05_18-52-36_607096__f0001361__fruit_black_v8",
+      "shape": [
+        84,
+        95,
+        3
+      ],
+      "png_sha256": "f13cf5f9cfce09b6928e7fadfabb2c12b2a67d39cee698b54cca37507a329afa",
+      "detections": 10,
+      "predictions_match": true
+    }
+  ]
+}

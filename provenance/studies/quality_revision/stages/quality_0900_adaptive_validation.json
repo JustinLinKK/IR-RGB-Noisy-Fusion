@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "pid": 368230,
+  "pgid": 368230,
+  "command": [
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "adaptive_pair.py"
+  ],
+  "started_utc": "2026-12-07T16:11:49.800973+00:00",
+  "deadline_epoch": 1796660640.0,
+  "guard_pid": 368229,
+  "returncode": 0,
+  "term_requested": false,
+  "forced_kill": false,
+  "ended_utc": "2026-12-07T16:17:56.027947+00:00"
+}

@@ -1,0 +1,81 @@
+{
+  "architecture": "signal_aware",
+  "protocol": "quality_first_blocked_camera_v2",
+  "split_sha256": "483f47fd9718b43959a9f75807b3ce6261424c20171a0e08372aa63dfbcaf327",
+  "detector_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f",
+  "noise_sha256": "66076e8136fe8b73cf483a51fd7ed5f20e695c747b7a9c9ba24d98ee865f69c4",
+  "selected": "adaptive_anchor2000_90_0",
+  "selection_context": {
+    "selected_from_adaptive_tuning": true,
+    "adaptive_authorization_sha256": "a6195afb7d994709aa94862dac576b5733a59af7d784aff240d715235cb2d7c0",
+    "camera_evaluation_used_for_selection": false,
+    "selection_sha256": "3483c232c7f078033065634c6c246e94421814fa6a8bb0b2efbca1011df87728"
+  },
+  "sources": [
+    {
+      "role": "public",
+      "prior_candidate": "public_pretrained",
+      "prior_step": 0,
+      "checkpoint_sha256": "25fb2f0c4928d2f333348c1b9b89a035db09ca7aa31126ca5e0081f60c8b7881",
+      "state_sha256": "2437c2995249492d252918d04f46d4a433a21f1c291d150ca0f49c737a80afae"
+    },
+    {
+      "role": "release",
+      "prior_candidate": "camera_detail",
+      "prior_step": 4000,
+      "checkpoint_sha256": "89fa2363e6b884a2281aa47359c586b00fe0f2737afdfba632a73cf06bb908e0",
+      "state_sha256": "a6cf4774b7d7da8ffe8a58c942a02c63a51b36a3cc5669260b63aa50fc43db55"
+    },
+    {
+      "role": "task4",
+      "prior_candidate": "camera_task",
+      "prior_step": 4000,
+      "checkpoint_sha256": "95743bd34f828363452e4f4be65ea3cd57c7444befe528fef369320334d721e1",
+      "state_sha256": "96b85ffc89f88c46f766b217b1ac9b7770f12495ce124fedc08748627847b1b2"
+    }
+  ],
+  "nodes": [
+    {
+      "operation": "fit",
+      "initial": "release",
+      "public_anchor": "public",
+      "task_anchor": "task4",
+      "target_step": 2000,
+      "config": {
+        "trainable_scope": "all",
+        "box_loss_weight": 0.014,
+        "own_probability": 0.65,
+        "fruit_probability": 0.55,
+        "feature_weight": 0.03,
+        "steps": 9000,
+        "checkpoints": [
+          2000,
+          5000,
+          9000
+        ],
+        "batch": 8,
+        "patch": 224,
+        "name": "public_anchor",
+        "lr": 2e-05,
+        "public_target_mse_weight": 65,
+        "camera_target_mse_weight": 35,
+        "public_anchor_mse_weight": 110,
+        "camera_task_distill_mse_weight": 35,
+        "relative_mse_weight": 0,
+        "seed": 2026120721
+      },
+      "id": "public_anchor_2000",
+      "checkpoint_sha256": "95eb659aade8e610a086832301b9cd9ae67acf5c91fce6357282ac44173246b2",
+      "state_sha256": "f1ce0540c7e50f1ddc9099a20c0f8b76ff1e6731b58162fc02f8d9a50e4400d6"
+    },
+    {
+      "operation": "blend",
+      "left": "public",
+      "right": "public_anchor_2000",
+      "right_fraction": 0.9,
+      "id": "adaptive_anchor2000_90_0",
+      "checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+      "state_sha256": "1207c7225a300ebc453e40aaf0562818f8bf69a34a417c9fd810bd933e65ea85"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-07T16:22:31.199532+00:00",
+  "machine": "aarch64",
+  "kernel": "5.15.185-tegra",
+  "device": "Orin",
+  "board": "NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super",
+  "l4t": "# R36 (release), REVISION: 5.0, GCID: 43688277, BOARD: generic, EABI: aarch64, DATE: Fri Jan 16 03:50:45 UTC 2026",
+  "libraries": {
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "ultralytics": "8.4.211",
+    "Pillow": "12.3.0",
+    "numpy": "1.26.4"
+  },
+  "opencv": "4.11.0",
+  "cuda": "12.6",
+  "cudnn": 90300,
+  "nvpmodel": {
+    "status": 0,
+    "output": "NV Power Mode: MAXN_SUPER\n2"
+  },
+  "clocks": {
+    "status": 1,
+    "output": "SOC family:tegra234  Machine:NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super\nError: Run this script(/usr/bin/jetson_clocks) as a root user"
+  },
+  "memory": {
+    "status": 0,
+    "output": "total        used        free      shared  buff/cache   available\nMem:            7607        3397         575         100        3634        3875\nSwap:           3803         455        3347"
+  }
+}

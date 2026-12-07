@@ -1,62 +1,47 @@
-# Camera adaptation study
+# Camera adaptation and final quality revision
 
-The user requested adaptation to collected data following the course example. This extends public pretraining with a separate blocked within-session experiment. The teacher, fruit detector, original DVN and classical parameters are frozen. No camera evaluation-block metric selects a checkpoint.
+The proposed fusion architecture is fixed. The teacher, fruit detector, DVN and classical parameters remain frozen. The final refinement selects on 391 tuning pairs and public retention; the 477 evaluation-block metrics are calculated after the winner is frozen.
 
 ## Frozen split
 
-1,399 training pairs (675 fruit / 724 nonfruit), 391 tuning pairs (180 / 211), and 477 evaluation pairs (262 / 215). Boundary/diagnostic exclusions: 169. Source IR sequences, source aliases, augmentation families and identical IR hashes are unioned. Each recording is split in temporal order at 60% / 80%, with five sequence counts excluded on each side of each boundary.
+1,399 camera training pairs (675 fruit / 724 nonfruit), 391 tuning pairs (180 / 211), and 477 evaluation pairs (262 / 215). Boundary/diagnostic exclusions: 169. Source IR sequences, aliases, augmentation families and identical IR hashes stay together. Temporal boundaries have five sequence counts excluded on each side.
 
-Original broad leakage groups and specimens overlap temporal partitions. This measures within-session adaptation; it is not a scene- or session-independent test. The complete v11 benchmark was historically examined before this new split.
+The same environments and specimens can occur across partitions. This is within-session adaptation. The full benchmark was previously examined during development; this is not a fresh blind or session-independent test.
 
-## Candidate recipes
+## Selected proposed method
 
-| Candidate | Updated layers | Learning rate | Camera proportion | Fruit-box loss | Extra MSE | Steps/checkpoints |
-|---|---|---:|---:|---:|---:|---|
-| camera_detail | detail | 5e-05 | 75% | 0.003 | 0 | 12000; [4000, 8000, 12000] |
-| camera_full | all | 1e-05 | 75% | 0.003 | 0 | 12000; [4000, 8000, 12000] |
-| camera_task | all | 2e-05 | 70% | 0.012 | 0 | 12000; [4000, 8000, 12000] |
-| camera_fidelity | all | 2e-05 | 60% | 0.0 | 25 | 8000; [2000, 4000, 8000] |
+Checkpoint: `a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546`. Selection identifier: **adaptive_anchor2000_90**, step 0.
 
-All candidates start from the frozen public-study winner. Camera/public replay batches balance content and lighting; camera samples balance recording. Invalid support contributes no gradient, and samples with ignored secondary-fruit regions receive fidelity supervision rather than incomplete detection supervision. The detector weights and running statistics stay fixed.
+Step 0 denotes an offline weight blend; its trained ancestors and retained optimizer updates are recorded in the selected recipe. Only the selected proposed model is shipped. Read the winner-specific recipe and replay commands in [REPRODUCE.md](REPRODUCE.md). Candidate scores and hashes below are audit evidence, not alternative released methods.
 
-## Promotion gates
+The final two weight blends were added through an explicitly documented adaptive amendment after examining tuning scores. Their source checkpoint and 80%/90% fractions were fixed before their own validation. The same gates and evaluation exclusion remained in force; these two trials were not part of the original preregistered pool. See provenance/studies/quality_revision/adaptive_authorization.json.
 
-```json
-{
-  "own_tune_map50_gain_min": 0.003,
-  "own_tune_psnr_max_drop_db": 0.2,
-  "own_tune_ssim_max_drop": 0.002,
-  "own_tune_lighting_map50_max_drop": 0.02,
-  "public_fruit_map50_max_drop": 0.01,
-  "public_postech_psnr_max_drop_db": 0.5,
-  "public_postech_ssim_max_drop": 0.005
-}
-```
+## Selection evidence
 
-Maximize camera-tune macro mAP50 among eligible checkpoints, then tune SSIM and PSNR. A bounded 25/50/75% weight interpolation with the public initializer is predeclared only if no trained candidate passes. Public retention uses the original category-balanced public quality score and six fruit lighting/noise cells; final public reporting uses all four noise cases and image-weighted quality cells.
-
-## Measured selection evidence
+The priority is camera-tuning detection accuracy, subject to the predeclared camera-fidelity and public-retention constraints. The final revision also protects the previously released model. No gate is weakened to obtain a promotion. The immutable plan and deadline amendment are in provenance/studies/quality_revision/.
 
 | Candidate | Step | Tune mAP50 (%) | Tune PSNR | Tune SSIM | Public mAP50 (%) | Public PSNR | Eligible | Reasons |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| public_pretrained | 0 | 67.15 | 34.610 | 0.95505 | 43.66 | 40.628 | baseline | — |
-| camera_detail | 4000 | 68.21 | 34.905 | 0.95727 | 43.86 | 40.221 | True | — |
-| camera_detail | 8000 | 67.43 | 34.952 | 0.95753 | 43.71 | 40.213 | False | insufficient_camera_tune_detection_gain |
-| camera_detail | 12000 | 67.97 | 34.960 | 0.95757 | 43.74 | 40.221 | True | — |
-| camera_full | 4000 | 69.03 | 34.867 | 0.95839 | 43.69 | 39.696 | False | public_psnr_regression, public_ssim_regression |
-| camera_full | 8000 | 69.67 | 34.745 | 0.95849 | 43.57 | 39.569 | False | public_psnr_regression, public_ssim_regression |
-| camera_full | 12000 | 69.20 | 34.726 | 0.95849 | 43.67 | 39.608 | False | public_psnr_regression, public_ssim_regression |
-| camera_task | 4000 | 90.83 | 33.979 | 0.95622 | 43.37 | 38.958 | False | camera_tune_psnr_regression, public_psnr_regression, public_ssim_regression |
-| camera_task | 8000 | 91.73 | 33.513 | 0.95575 | 43.70 | 38.483 | False | camera_tune_psnr_regression, public_psnr_regression, public_ssim_regression |
-| camera_task | 12000 | 91.17 | 33.425 | 0.95569 | 43.64 | 38.409 | False | camera_tune_psnr_regression, public_psnr_regression, public_ssim_regression |
-| camera_fidelity | 2000 | 64.13 | 35.267 | 0.95822 | 43.23 | 40.412 | False | insufficient_camera_tune_detection_gain, camera_tune_poor_light_detection_regression, camera_tune_no_light_detection_regression |
-| camera_fidelity | 4000 | 64.72 | 35.408 | 0.95907 | 43.96 | 40.201 | False | insufficient_camera_tune_detection_gain, camera_tune_poor_light_detection_regression |
-| camera_fidelity | 8000 | 64.64 | 35.491 | 0.95924 | 43.56 | 40.321 | False | insufficient_camera_tune_detection_gain, camera_tune_poor_light_detection_regression |
+| public_pretrained | 0 | 67.15 | 34.610 | 0.95505 | 43.66 | 40.628 | reference | — |
+| camera_detail | 4000 | 68.21 | 34.905 | 0.95727 | 43.86 | 40.221 | reference | — |
+| fidelity_to_task | 9000 | 89.72 | 34.609 | 0.95841 | 43.91 | 39.740 | False | public/public_psnr, release/tune_psnr |
+| fidelity_to_task | 5000 | 89.48 | 34.724 | 0.95844 | 43.39 | 39.787 | False | public/public_psnr |
+| public_anchor | 9000 | 89.29 | 34.407 | 0.95763 | 43.53 | 39.614 | False | public/tune_psnr, public/public_psnr, release/tune_psnr, release/public_psnr |
+| public_anchor | 5000 | 89.15 | 34.611 | 0.95815 | 43.80 | 39.703 | False | public/public_psnr, release/tune_psnr, release/public_psnr |
+| task_repair | 9000 | 88.83 | 33.945 | 0.95626 | 43.78 | 39.330 | False | public/tune_psnr, public/public_psnr, release/tune_psnr, release/public_psnr |
+| public_anchor | 2000 | 88.22 | 34.879 | 0.95829 | 43.78 | 40.103 | False | public/public_psnr |
+| task_repair | 5000 | 88.09 | 34.021 | 0.95632 | 43.55 | 39.394 | False | public/tune_psnr, public/public_psnr, release/tune_psnr, release/public_psnr |
+| task_repair | 2000 | 87.10 | 34.142 | 0.95662 | 43.77 | 39.437 | False | public/tune_psnr, public/public_psnr, release/tune_psnr, release/public_psnr |
+| adaptive_anchor2000_90 | 0 | 85.96 | 34.940 | 0.95811 | 43.64 | 40.256 | True | — |
+| fidelity_to_task | 2000 | 85.70 | 34.931 | 0.95838 | 43.76 | 40.116 | False | public/public_psnr |
+| mix_task4_public_60 | 0 | 85.35 | 34.584 | 0.95430 | 43.78 | 40.087 | False | public/public_psnr, release/tune_psnr, release/tune_ssim |
+| adaptive_anchor2000_80 | 0 | 84.16 | 34.970 | 0.95786 | 43.64 | 40.373 | True | — |
+| mix_task4_public_45 | 0 | 78.69 | 34.672 | 0.95391 | 43.83 | 40.265 | False | release/tune_psnr, release/tune_ssim |
+| mix_task4_fidelity_45 | 0 | 74.75 | 35.053 | 0.95800 | 43.75 | 40.164 | True | — |
+| mix_task4_fidelity_30 | 0 | 69.27 | 35.249 | 0.95849 | 43.72 | 40.303 | True | — |
 
-Selected: **camera_detail**, step 4000. Checkpoint SHA-256: `89fa2363e6b884a2281aa47359c586b00fe0f2737afdfba632a73cf06bb908e0`.
+## Timing and reproducibility
 
-The release contains one proposed checkpoint. Competing fusion checkpoints remain in the local research archive, while configuration, candidate scores, hashes and exact evaluation predictions are preserved.
+The final user deadline was December 7, 2026, 09:00 America/Los_Angeles (17:00 UTC). Later planned waves were cancelled after the deadline amendment. Scoped guards checkpoint and stop only this study. Training/selection receipts retain the actual times. Portable replay commands have no expired historical time restriction.
 
-## Reproduction and runtime
-
-See REPRODUCE.md for public pretraining, camera-cache creation, four candidate workers and selection. The overnight run used three concurrent training jobs and a process-group deadline guard. The final authorized GPU cutoff was December 7, 2026, 09:00 America/Los_Angeles (17:00 UTC). Historical guard receipts record actual completion; portable user-launched reproduction does not inherit an expired deadline.
+The public-only initialization ablation remains in RESULTS.md. Fresh scratch training reproduces the procedure rather than promising identical historical bytes; exact evaluation replay uses the supplied single proposed checkpoint.

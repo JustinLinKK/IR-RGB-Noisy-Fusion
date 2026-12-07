@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "pid": 372420,
+  "pgid": 372420,
+  "command": [
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "smoke_portable.py"
+  ],
+  "started_utc": "2026-12-07T16:31:07.305296+00:00",
+  "deadline_epoch": 1796662800.0,
+  "guard_pid": 372419,
+  "returncode": 0,
+  "term_requested": false,
+  "forced_kill": false,
+  "ended_utc": "2026-12-07T16:31:30.919529+00:00"
+}

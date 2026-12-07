@@ -1,0 +1,1434 @@
+{
+  "schema": 1,
+  "partition": "tune",
+  "per_stratum": 3,
+  "source_pairs_sha256": "5642e6f1c9c9f69651e6252fb76c0142e2cda9ab6596355e060b99357e156343",
+  "source_annotations_sha256": "a74ae261b07d5696581f111e7fdf86cea43fea76adb0a51e33fff91895ce5c29",
+  "source_splits_sha256": "483f47fd9718b43959a9f75807b3ce6261424c20171a0e08372aa63dfbcaf327",
+  "noise_profile_sha256": "66076e8136fe8b73cf483a51fd7ed5f20e695c747b7a9c9ba24d98ee865f69c4",
+  "samples": [
+    {
+      "id": "video_2026-12-05_18-52-36_607096__f0000333__fruit_black_v9",
+      "condition": "no_light",
+      "content": "fruit",
+      "stratum_class": "apple",
+      "files": {
+        "rgb": "rgb/video_2026-12-05_18-52-36_607096__f0000333__fruit_black_v9.png",
+        "nir": "nir/video_2026-12-05_18-52-36_607096__f0000333__fruit_black_v9.png",
+        "valid_mask": "valid_mask/video_2026-12-05_18-52-36_607096__f0000333__fruit_black_v9.png",
+        "postech_reference": "postech_reference/video_2026-12-05_18-52-36_607096__f0000333__fruit_black_v9.png"
+      },
+      "hashes": {
+        "rgb": "bf64a25d66bf0b708a2b18100cca36b70b15e3fc16876734a5d9555e48d6a4d2",
+        "nir": "640657263045fa2be0dbb337d7f3d1f12264d8b4859eaf865cf53eed7f1739c7",
+        "valid_mask": "4366e42a1a1daa2066cf172d1aa6e93f0d7762d0a5f3e7843ab338e0572311d1",
+        "postech_reference": "19b0c36f4c51d168842365d5041ddb52d57c427a502a33452135af39fc7d9a47"
+      },
+      "annotation": {
+        "id": "video_2026-12-05_18-52-36_607096__f0000333__fruit_black_v9",
+        "review_index": 23,
+        "annotations": [
+          {
+            "class_id": 0,
+            "bbox": [
+              15,
+              16,
+              81,
+              80
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          48.0,
+          48.0
+        ],
+        "reference_sha256": "19b0c36f4c51d168842365d5041ddb52d57c427a502a33452135af39fc7d9a47",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "manual coordinate correction by Codex",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded Final native parent/context visual audit: remove finger or board-holder excess; exact source IR crop equality confirmed.",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "no_light",
+        "class_name": "apple",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "ir": "640657263045fa2be0dbb337d7f3d1f12264d8b4859eaf865cf53eed7f1739c7",
+          "rgb": "bf64a25d66bf0b708a2b18100cca36b70b15e3fc16876734a5d9555e48d6a4d2",
+          "valid": "4366e42a1a1daa2066cf172d1aa6e93f0d7762d0a5f3e7843ab338e0572311d1"
+        }
+      }
+    },
+    {
+      "id": "video_2026-12-05_18-52-36_607096__f0000315__fruit_black_v9__context_v9",
+      "condition": "no_light",
+      "content": "fruit",
+      "stratum_class": "apple",
+      "files": {
+        "rgb": "rgb/video_2026-12-05_18-52-36_607096__f0000315__fruit_black_v9__context_v9.png",
+        "nir": "nir/video_2026-12-05_18-52-36_607096__f0000315__fruit_black_v9__context_v9.png",
+        "valid_mask": "valid_mask/video_2026-12-05_18-52-36_607096__f0000315__fruit_black_v9__context_v9.png",
+        "postech_reference": "postech_reference/video_2026-12-05_18-52-36_607096__f0000315__fruit_black_v9__context_v9.png"
+      },
+      "hashes": {
+        "rgb": "532ddcdb0506b1555bd6adf97065c7363e270690f9ad2b9bb1430d1e2a6453c5",
+        "nir": "acbbaa82d43b7dd0b937563fee36042f343ad10e9cd60ccc9304623da1859f6f",
+        "valid_mask": "b35a5dc8e67b96b58db0e804990f6d851c425dea31da0b8afa112a72f27e374c",
+        "postech_reference": "66a60f3d0be9dfc4a46929d3e9dddead5bffc0aec8022c6561d021d26c043c7a"
+      },
+      "annotation": {
+        "id": "video_2026-12-05_18-52-36_607096__f0000315__fruit_black_v9__context_v9",
+        "review_index": 22,
+        "annotations": [
+          {
+            "class_id": 0,
+            "bbox": [
+              76,
+              53,
+              147,
+              121
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          112.0,
+          86.5
+        ],
+        "reference_sha256": "66a60f3d0be9dfc4a46929d3e9dddead5bffc0aec8022c6561d021d26c043c7a",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "no_light",
+        "class_name": "apple",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": true,
+        "source_image_hashes": {
+          "ir": "acbbaa82d43b7dd0b937563fee36042f343ad10e9cd60ccc9304623da1859f6f",
+          "rgb": "532ddcdb0506b1555bd6adf97065c7363e270690f9ad2b9bb1430d1e2a6453c5",
+          "valid": "b35a5dc8e67b96b58db0e804990f6d851c425dea31da0b8afa112a72f27e374c"
+        }
+      }
+    },
+    {
+      "id": "video_2026-12-05_18-52-36_607096__f0000377__fruit_black_v8",
+      "condition": "no_light",
+      "content": "fruit",
+      "stratum_class": "apple",
+      "files": {
+        "rgb": "rgb/video_2026-12-05_18-52-36_607096__f0000377__fruit_black_v8.png",
+        "nir": "nir/video_2026-12-05_18-52-36_607096__f0000377__fruit_black_v8.png",
+        "valid_mask": "valid_mask/video_2026-12-05_18-52-36_607096__f0000377__fruit_black_v8.png",
+        "postech_reference": "postech_reference/video_2026-12-05_18-52-36_607096__f0000377__fruit_black_v8.png"
+      },
+      "hashes": {
+        "rgb": "bf64a25d66bf0b708a2b18100cca36b70b15e3fc16876734a5d9555e48d6a4d2",
+        "nir": "f4be724df781f6d826e909e4b679d93229dfc5f4ae689c285af20f6093cfad73",
+        "valid_mask": "4366e42a1a1daa2066cf172d1aa6e93f0d7762d0a5f3e7843ab338e0572311d1",
+        "postech_reference": "8cb0faeee0fb9781d3a493fbc2ca0663d3952733299488f73857d5c4546d3d13"
+      },
+      "annotation": {
+        "id": "video_2026-12-05_18-52-36_607096__f0000377__fruit_black_v8",
+        "review_index": 25,
+        "annotations": [
+          {
+            "class_id": 0,
+            "bbox": [
+              16,
+              16,
+              81,
+              81
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          48.0,
+          48.0
+        ],
+        "reference_sha256": "8cb0faeee0fb9781d3a493fbc2ca0663d3952733299488f73857d5c4546d3d13",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "no_light",
+        "class_name": "apple",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "ir": "f4be724df781f6d826e909e4b679d93229dfc5f4ae689c285af20f6093cfad73",
+          "rgb": "bf64a25d66bf0b708a2b18100cca36b70b15e3fc16876734a5d9555e48d6a4d2",
+          "valid": "4366e42a1a1daa2066cf172d1aa6e93f0d7762d0a5f3e7843ab338e0572311d1"
+        }
+      }
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001066__fruit_black_v9__context_v9",
+      "condition": "no_light",
+      "content": "fruit",
+      "stratum_class": "banana",
+      "files": {
+        "rgb": "rgb/video_2026-12-05_19-36-37_888949__f0001066__fruit_black_v9__context_v9.png",
+        "nir": "nir/video_2026-12-05_19-36-37_888949__f0001066__fruit_black_v9__context_v9.png",
+        "valid_mask": "valid_mask/video_2026-12-05_19-36-37_888949__f0001066__fruit_black_v9__context_v9.png",
+        "postech_reference": "postech_reference/video_2026-12-05_19-36-37_888949__f0001066__fruit_black_v9__context_v9.png"
+      },
+      "hashes": {
+        "rgb": "87cfeca2c33943d4bc9503f2491d708257ac8190d2b780830bc8b7e6c47e9830",
+        "nir": "06db57185a710d967d785f4d9eaa0ed3ef6a7172f696436b528729b57abb4334",
+        "valid_mask": "c8666336d62cc5aaf46c057377d7b326142a8646729cd70f82eda8ec5bb70cde",
+        "postech_reference": "dd225bd1679d9edb41d36e1c26966fbdeb391c37fe7c3dd9673b7fa64682365f"
+      },
+      "annotation": {
+        "id": "video_2026-12-05_19-36-37_888949__f0001066__fruit_black_v9__context_v9",
+        "review_index": 211,
+        "annotations": [
+          {
+            "class_id": 2,
+            "bbox": [
+              77,
+              51,
+              160,
+              140
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          111,
+          114
+        ],
+        "reference_sha256": "dd225bd1679d9edb41d36e1c26966fbdeb391c37fe7c3dd9673b7fa64682365f",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "manual coordinate correction by Codex",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Codex visual inspection of POSTECH references; hands and checkerboard detections replaced with visible fruit extents; context coordinates transferred only after exact IR pixel crop equality check. Larger context images inspected as overview and via native fruit crop.",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "no_light",
+        "class_name": "banana",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": true,
+        "source_image_hashes": {
+          "ir": "06db57185a710d967d785f4d9eaa0ed3ef6a7172f696436b528729b57abb4334",
+          "rgb": "87cfeca2c33943d4bc9503f2491d708257ac8190d2b780830bc8b7e6c47e9830",
+          "valid": "c8666336d62cc5aaf46c057377d7b326142a8646729cd70f82eda8ec5bb70cde"
+        }
+      }
+    },
+    {
+      "id": "video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8",
+      "condition": "no_light",
+      "content": "fruit",
+      "stratum_class": "banana",
+      "files": {
+        "rgb": "rgb/video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8.png",
+        "nir": "nir/video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8.png",
+        "valid_mask": "valid_mask/video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8.png",
+        "postech_reference": "postech_reference/video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8.png"
+      },
+      "hashes": {
+        "rgb": "37e7bae2c21787dd7c7961b13808e3c59b1518a6f216f6c6de1438a0f77b87a9",
+        "nir": "5b797464b283b0ea6410196e5e2cbea5fe33bdb02f25f8da60f916559554f73c",
+        "valid_mask": "eded6be94713bd77c5ff56ad480ce06348fc09ee433d6ed44a8b335ba144e563",
+        "postech_reference": "5b9c219df3880cc326ac0127f462716a09b9026856a5fb83365aa98a541e050d"
+      },
+      "annotation": {
+        "id": "video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8",
+        "review_index": 232,
+        "annotations": [
+          {
+            "class_id": 2,
+            "bbox": [
+              20,
+              18,
+              187,
+              112
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          108,
+          73
+        ],
+        "reference_sha256": "5b9c219df3880cc326ac0127f462716a09b9026856a5fb83365aa98a541e050d",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "manual coordinate correction by Codex",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Codex visual inspection of POSTECH references; hands and checkerboard detections replaced with visible fruit extents; context coordinates transferred only after exact IR pixel crop equality check. Larger context images inspected as overview and via native fruit crop.",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "no_light",
+        "class_name": "banana",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "ir": "5b797464b283b0ea6410196e5e2cbea5fe33bdb02f25f8da60f916559554f73c",
+          "rgb": "37e7bae2c21787dd7c7961b13808e3c59b1518a6f216f6c6de1438a0f77b87a9",
+          "valid": "eded6be94713bd77c5ff56ad480ce06348fc09ee433d6ed44a8b335ba144e563"
+        }
+      }
+    },
+    {
+      "id": "video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8__context_v9",
+      "condition": "no_light",
+      "content": "fruit",
+      "stratum_class": "banana",
+      "files": {
+        "rgb": "rgb/video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8__context_v9.png",
+        "nir": "nir/video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8__context_v9.png",
+        "valid_mask": "valid_mask/video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8__context_v9.png",
+        "postech_reference": "postech_reference/video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8__context_v9.png"
+      },
+      "hashes": {
+        "rgb": "bdfa565c257b62c67609a1998dc8486167cbe1843dd5284d9f97b6b3d49d5636",
+        "nir": "66f29f104e623b05b32d7f4928e032426b262d5dad52c3197a1b629cf7f1cd6d",
+        "valid_mask": "4e09d0d57cfe1f65fab4b821e1197d70da45dddc8b250d0045d286837d9a09e3",
+        "postech_reference": "b1f7146eac55d22d982cad0d5b7cf5d51755156c43a3d9d08a9ee401ec2ada5d"
+      },
+      "annotation": {
+        "id": "video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8__context_v9",
+        "review_index": 233,
+        "annotations": [
+          {
+            "class_id": 2,
+            "bbox": [
+              102,
+              71,
+              269,
+              165
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          185,
+          142
+        ],
+        "reference_sha256": "b1f7146eac55d22d982cad0d5b7cf5d51755156c43a3d9d08a9ee401ec2ada5d",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "manual coordinate correction by Codex",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Codex visual inspection of POSTECH references; hands and checkerboard detections replaced with visible fruit extents; context coordinates transferred only after exact IR pixel crop equality check. Larger context images inspected as overview and via native fruit crop.",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "no_light",
+        "class_name": "banana",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": true,
+        "source_image_hashes": {
+          "ir": "66f29f104e623b05b32d7f4928e032426b262d5dad52c3197a1b629cf7f1cd6d",
+          "rgb": "bdfa565c257b62c67609a1998dc8486167cbe1843dd5284d9f97b6b3d49d5636",
+          "valid": "4e09d0d57cfe1f65fab4b821e1197d70da45dddc8b250d0045d286837d9a09e3"
+        }
+      }
+    },
+    {
+      "id": "dec05__c02_r000358_i000358",
+      "condition": "normal",
+      "content": "fruit",
+      "stratum_class": "apple",
+      "files": {
+        "rgb": "rgb/dec05__c02_r000358_i000358.png",
+        "nir": "nir/dec05__c02_r000358_i000358.png",
+        "valid_mask": "valid_mask/dec05__c02_r000358_i000358.png",
+        "postech_reference": "postech_reference/dec05__c02_r000358_i000358.png"
+      },
+      "hashes": {
+        "rgb": "5a39df19a317f57f7b3aa5685cf15690f8a9c90ba71b7ca1e69707b9546d1dae",
+        "nir": "94b13781abf7d2d683db7ae748c224f2977f8a84315380457c5a39454424402b",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "7e9617acd9fa24044e165b74903675f03aa14e243aa2cd2c1005629ee341bf97"
+      },
+      "annotation": {
+        "id": "dec05__c02_r000358_i000358",
+        "review_index": 491,
+        "annotations": [
+          {
+            "class_id": 0,
+            "bbox": [
+              128,
+              62,
+              198,
+              133
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          147,
+          94
+        ],
+        "reference_sha256": "7e9617acd9fa24044e165b74903675f03aa14e243aa2cd2c1005629ee341bf97",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "normal",
+        "class_name": "apple",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "e2fce9536bb3141a2de4a78a34dd40fce137b210f7473e75bb8142532c370aa8",
+          "ir": "94b13781abf7d2d683db7ae748c224f2977f8a84315380457c5a39454424402b",
+          "rgb": "5a39df19a317f57f7b3aa5685cf15690f8a9c90ba71b7ca1e69707b9546d1dae",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c02_r000357_i000357",
+      "condition": "normal",
+      "content": "fruit",
+      "stratum_class": "apple",
+      "files": {
+        "rgb": "rgb/dec05__c02_r000357_i000357.png",
+        "nir": "nir/dec05__c02_r000357_i000357.png",
+        "valid_mask": "valid_mask/dec05__c02_r000357_i000357.png",
+        "postech_reference": "postech_reference/dec05__c02_r000357_i000357.png"
+      },
+      "hashes": {
+        "rgb": "b663d92198b0e383f6bdda59becdbd8e78b24b8478e7a0ce34326412b1ca927b",
+        "nir": "44e53dbf55564f1952ed42b842fe01bf2f94809aa7ace13a0515eaec493cd1ed",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "4e41abeb58152cda4edeb8b8c3dc6118207a259ac3a51043df2ce5cbc30deedb"
+      },
+      "annotation": {
+        "id": "dec05__c02_r000357_i000357",
+        "review_index": 490,
+        "annotations": [
+          {
+            "class_id": 0,
+            "bbox": [
+              127,
+              61,
+              197,
+              132
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          147,
+          92
+        ],
+        "reference_sha256": "4e41abeb58152cda4edeb8b8c3dc6118207a259ac3a51043df2ce5cbc30deedb",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "normal",
+        "class_name": "apple",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "715aa8520c63408f8711bd6b7620732559f1cac0b21a95e8f6f55a66d1f0a8d6",
+          "ir": "44e53dbf55564f1952ed42b842fe01bf2f94809aa7ace13a0515eaec493cd1ed",
+          "rgb": "b663d92198b0e383f6bdda59becdbd8e78b24b8478e7a0ce34326412b1ca927b",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c02_r000299_i000299",
+      "condition": "normal",
+      "content": "fruit",
+      "stratum_class": "apple",
+      "files": {
+        "rgb": "rgb/dec05__c02_r000299_i000299.png",
+        "nir": "nir/dec05__c02_r000299_i000299.png",
+        "valid_mask": "valid_mask/dec05__c02_r000299_i000299.png",
+        "postech_reference": "postech_reference/dec05__c02_r000299_i000299.png"
+      },
+      "hashes": {
+        "rgb": "6bb76ae907b7c15aed45054be3f5ccc066864a7ea8687e599aa7b495781bf748",
+        "nir": "6c734e80b9f824e5318144ed09d28fd23ca52cf17d125926ce04dbb825fed3b2",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "cd565b07d74164ae81abbd71fe5b85fa9f95d49e442a4af35570822a328025f1"
+      },
+      "annotation": {
+        "id": "dec05__c02_r000299_i000299",
+        "review_index": 467,
+        "annotations": [
+          {
+            "class_id": 0,
+            "bbox": [
+              124,
+              60,
+              197,
+              133
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          155,
+          100
+        ],
+        "reference_sha256": "cd565b07d74164ae81abbd71fe5b85fa9f95d49e442a4af35570822a328025f1",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "normal",
+        "class_name": "apple",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "7f207ef8f582867d18070d7b480942b37c448c5f9f7f3d79e632cb06337575f8",
+          "ir": "6c734e80b9f824e5318144ed09d28fd23ca52cf17d125926ce04dbb825fed3b2",
+          "rgb": "6bb76ae907b7c15aed45054be3f5ccc066864a7ea8687e599aa7b495781bf748",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c01_r000712_i000712",
+      "condition": "normal",
+      "content": "fruit",
+      "stratum_class": "banana",
+      "files": {
+        "rgb": "rgb/dec05__c01_r000712_i000712.png",
+        "nir": "nir/dec05__c01_r000712_i000712.png",
+        "valid_mask": "valid_mask/dec05__c01_r000712_i000712.png",
+        "postech_reference": "postech_reference/dec05__c01_r000712_i000712.png"
+      },
+      "hashes": {
+        "rgb": "3bc7653eb31eb19d04f6e710ee613651e2f5a31206f7826a5138abf7b17b215d",
+        "nir": "0805212e93c2ab8a8026815c467226e212e6f2e2c8202459843806148795d5b5",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "438c97db2027f20ea80f4ae131c9e316913022a8438daed1b0d5de373d32d68a"
+      },
+      "annotation": {
+        "id": "dec05__c01_r000712_i000712",
+        "review_index": 709,
+        "annotations": [
+          {
+            "class_id": 2,
+            "bbox": [
+              71,
+              72,
+              250,
+              121
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          162,
+          95
+        ],
+        "reference_sha256": "438c97db2027f20ea80f4ae131c9e316913022a8438daed1b0d5de373d32d68a",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "normal",
+        "class_name": "banana",
+        "ignore_regions": [
+          {
+            "bbox": [
+              306,
+              35,
+              320,
+              86
+            ],
+            "reason": "unresolvable clipped secondary fruit at right boundary"
+          }
+        ],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "a8cfe63c6d7b9e6904f5e539fade9da40a7badf1ccf2c054cc24eb9351406855",
+          "ir": "0805212e93c2ab8a8026815c467226e212e6f2e2c8202459843806148795d5b5",
+          "rgb": "3bc7653eb31eb19d04f6e710ee613651e2f5a31206f7826a5138abf7b17b215d",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c01_r000657_i000657",
+      "condition": "normal",
+      "content": "fruit",
+      "stratum_class": "banana",
+      "files": {
+        "rgb": "rgb/dec05__c01_r000657_i000657.png",
+        "nir": "nir/dec05__c01_r000657_i000657.png",
+        "valid_mask": "valid_mask/dec05__c01_r000657_i000657.png",
+        "postech_reference": "postech_reference/dec05__c01_r000657_i000657.png"
+      },
+      "hashes": {
+        "rgb": "2b8f8f88b29a74c7a94d8fe6f68d324ea69d096ae5d394b746c98630f81a42d3",
+        "nir": "9706cd36b2907ce570f7312e18815942b83c95d05f0162be5923fd58c38811b9",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "88a50b3e2efa2fbb07dca37b75ff5acdc5666c918c48bef30d60844972f76ce1"
+      },
+      "annotation": {
+        "id": "dec05__c01_r000657_i000657",
+        "review_index": 693,
+        "annotations": [
+          {
+            "class_id": 2,
+            "bbox": [
+              111,
+              73,
+              211,
+              120
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          182,
+          110
+        ],
+        "reference_sha256": "88a50b3e2efa2fbb07dca37b75ff5acdc5666c918c48bef30d60844972f76ce1",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "normal",
+        "class_name": "banana",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "6374fcb352f2b55bcda03ba2983ad6b8b6664c7b7448de8130215cd3ba27736b",
+          "ir": "9706cd36b2907ce570f7312e18815942b83c95d05f0162be5923fd58c38811b9",
+          "rgb": "2b8f8f88b29a74c7a94d8fe6f68d324ea69d096ae5d394b746c98630f81a42d3",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c01_r000673_i000673",
+      "condition": "normal",
+      "content": "fruit",
+      "stratum_class": "banana",
+      "files": {
+        "rgb": "rgb/dec05__c01_r000673_i000673.png",
+        "nir": "nir/dec05__c01_r000673_i000673.png",
+        "valid_mask": "valid_mask/dec05__c01_r000673_i000673.png",
+        "postech_reference": "postech_reference/dec05__c01_r000673_i000673.png"
+      },
+      "hashes": {
+        "rgb": "4ec17b264f6bc6170a646174f1aced995b0b99d39d28c76b4b2afb519e3ab87a",
+        "nir": "a3b662536dc22adcaaebd55c625cc803d5d3ae01f315f6436fa9f98bf52bc390",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "80640a4fa67e624ac01bf41e477393add503c472c1916f4cb8ad767d524b7e7c"
+      },
+      "annotation": {
+        "id": "dec05__c01_r000673_i000673",
+        "review_index": 705,
+        "annotations": [
+          {
+            "class_id": 2,
+            "bbox": [
+              111,
+              73,
+              211,
+              120
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          182,
+          112
+        ],
+        "reference_sha256": "80640a4fa67e624ac01bf41e477393add503c472c1916f4cb8ad767d524b7e7c",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "normal",
+        "class_name": "banana",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "7a7e46d283a2260046e36461f66ac0c9597ffd9614a10ae2f102d000020cf538",
+          "ir": "a3b662536dc22adcaaebd55c625cc803d5d3ae01f315f6436fa9f98bf52bc390",
+          "rgb": "4ec17b264f6bc6170a646174f1aced995b0b99d39d28c76b4b2afb519e3ab87a",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c03_r000285_i000285",
+      "condition": "normal",
+      "content": "fruit",
+      "stratum_class": "orange",
+      "files": {
+        "rgb": "rgb/dec05__c03_r000285_i000285.png",
+        "nir": "nir/dec05__c03_r000285_i000285.png",
+        "valid_mask": "valid_mask/dec05__c03_r000285_i000285.png",
+        "postech_reference": "postech_reference/dec05__c03_r000285_i000285.png"
+      },
+      "hashes": {
+        "rgb": "569ad28ae4fe476c8dd7d3a4234dbfa3abe17c70ad6713e3ed8c852c74303b68",
+        "nir": "b5589d2320642570624c9676fd0343ccaf9fd2a9eb0eb3655f05f34859e13cd1",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "3007207c55c35f494ff445c1330b704388b558a58ee1231edf1784e066f6fdba"
+      },
+      "annotation": {
+        "id": "dec05__c03_r000285_i000285",
+        "review_index": 1130,
+        "annotations": [
+          {
+            "class_id": 1,
+            "bbox": [
+              129,
+              68,
+              195,
+              125
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          162,
+          93
+        ],
+        "reference_sha256": "3007207c55c35f494ff445c1330b704388b558a58ee1231edf1784e066f6fdba",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "normal",
+        "class_name": "orange",
+        "ignore_regions": [
+          {
+            "bbox": [
+              299,
+              65,
+              320,
+              100
+            ],
+            "reason": "blurred cropped secondary fruit tip at right boundary"
+          }
+        ],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "0d210d954ce35271453c986e43af1a287a15bd200220c935b84ccda7e55ff6ba",
+          "ir": "b5589d2320642570624c9676fd0343ccaf9fd2a9eb0eb3655f05f34859e13cd1",
+          "rgb": "569ad28ae4fe476c8dd7d3a4234dbfa3abe17c70ad6713e3ed8c852c74303b68",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c03_r000339_i000339",
+      "condition": "normal",
+      "content": "fruit",
+      "stratum_class": "orange",
+      "files": {
+        "rgb": "rgb/dec05__c03_r000339_i000339.png",
+        "nir": "nir/dec05__c03_r000339_i000339.png",
+        "valid_mask": "valid_mask/dec05__c03_r000339_i000339.png",
+        "postech_reference": "postech_reference/dec05__c03_r000339_i000339.png"
+      },
+      "hashes": {
+        "rgb": "7eac1a031ef3cf838849220b130ef2814af86569c708f51e5038f76ab28972ba",
+        "nir": "b3d9fd8a7cc7205cd1adc68c7c3ee91584cb292ad7b3332cf167e06387f1ce28",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "74dd188441bb08ec67ebc4136246da1d83aff88fedc6636ee229deeedcf87244"
+      },
+      "annotation": {
+        "id": "dec05__c03_r000339_i000339",
+        "review_index": 1146,
+        "annotations": [
+          {
+            "class_id": 1,
+            "bbox": [
+              132,
+              64,
+              192,
+              132
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          162,
+          87
+        ],
+        "reference_sha256": "74dd188441bb08ec67ebc4136246da1d83aff88fedc6636ee229deeedcf87244",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "normal",
+        "class_name": "orange",
+        "ignore_regions": [
+          {
+            "bbox": [
+              299,
+              65,
+              320,
+              100
+            ],
+            "reason": "blurred cropped secondary fruit tip at right boundary"
+          }
+        ],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "7fca77fab88b923c2aed5c420c5983094f08cdeb253cb674ba88d3e8d9a36643",
+          "ir": "b3d9fd8a7cc7205cd1adc68c7c3ee91584cb292ad7b3332cf167e06387f1ce28",
+          "rgb": "7eac1a031ef3cf838849220b130ef2814af86569c708f51e5038f76ab28972ba",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c03_r000355_i000355",
+      "condition": "normal",
+      "content": "fruit",
+      "stratum_class": "orange",
+      "files": {
+        "rgb": "rgb/dec05__c03_r000355_i000355.png",
+        "nir": "nir/dec05__c03_r000355_i000355.png",
+        "valid_mask": "valid_mask/dec05__c03_r000355_i000355.png",
+        "postech_reference": "postech_reference/dec05__c03_r000355_i000355.png"
+      },
+      "hashes": {
+        "rgb": "e075276317da8f40a15a885e2c068169dfbfe6a3dfde8ac62b26fa62faab95e3",
+        "nir": "481b151e98e7ce1aa2cf19cb2eea17ef5ddc7d6d5a523edfcf9d14fb9e08c71f",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "17348813dc6b87a0609e869d6756cbf4d49171c3f2b0584b717458e8008295bf"
+      },
+      "annotation": {
+        "id": "dec05__c03_r000355_i000355",
+        "review_index": 1162,
+        "annotations": [
+          {
+            "class_id": 1,
+            "bbox": [
+              132,
+              64,
+              192,
+              132
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          163,
+          87
+        ],
+        "reference_sha256": "17348813dc6b87a0609e869d6756cbf4d49171c3f2b0584b717458e8008295bf",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "normal",
+        "class_name": "orange",
+        "ignore_regions": [
+          {
+            "bbox": [
+              299,
+              65,
+              320,
+              100
+            ],
+            "reason": "blurred cropped secondary fruit tip at right boundary"
+          }
+        ],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "63ed75183d94fe963ac7ed544b531410f88020ba47b1dc8b83b5eef6437643c1",
+          "ir": "481b151e98e7ce1aa2cf19cb2eea17ef5ddc7d6d5a523edfcf9d14fb9e08c71f",
+          "rgb": "e075276317da8f40a15a885e2c068169dfbfe6a3dfde8ac62b26fa62faab95e3",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c06_r000416_i000416",
+      "condition": "poor_light",
+      "content": "fruit",
+      "stratum_class": "apple",
+      "files": {
+        "rgb": "rgb/dec05__c06_r000416_i000416.png",
+        "nir": "nir/dec05__c06_r000416_i000416.png",
+        "valid_mask": "valid_mask/dec05__c06_r000416_i000416.png",
+        "postech_reference": "postech_reference/dec05__c06_r000416_i000416.png"
+      },
+      "hashes": {
+        "rgb": "4b3ee4a5d57b10d4779e812984dcec89b00d9b0bcce37b6c323969523a59da97",
+        "nir": "53e622bf3d5be770124b6565f3fd975884234b4b82b25eb2eb0e3081fc59a58a",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "2f865e89d6ad1930f07fcb29d317b43c90e17f1cb724cf8fdba69b23fb9842b7"
+      },
+      "annotation": {
+        "id": "dec05__c06_r000416_i000416",
+        "review_index": 1299,
+        "annotations": [
+          {
+            "class_id": 0,
+            "bbox": [
+              119,
+              59,
+              198,
+              132
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          141,
+          84
+        ],
+        "reference_sha256": "2f865e89d6ad1930f07fcb29d317b43c90e17f1cb724cf8fdba69b23fb9842b7",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "poor_light",
+        "class_name": "apple",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "7ca25e7f9027556578b9b4b2310ae1f97549d1d73a736668a4b7d2cb64dcb340",
+          "ir": "53e622bf3d5be770124b6565f3fd975884234b4b82b25eb2eb0e3081fc59a58a",
+          "rgb": "4b3ee4a5d57b10d4779e812984dcec89b00d9b0bcce37b6c323969523a59da97",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c06_r000415_i000415",
+      "condition": "poor_light",
+      "content": "fruit",
+      "stratum_class": "apple",
+      "files": {
+        "rgb": "rgb/dec05__c06_r000415_i000415.png",
+        "nir": "nir/dec05__c06_r000415_i000415.png",
+        "valid_mask": "valid_mask/dec05__c06_r000415_i000415.png",
+        "postech_reference": "postech_reference/dec05__c06_r000415_i000415.png"
+      },
+      "hashes": {
+        "rgb": "494f54a3aac74759782bedd4312f7cef5ec511e88d615417b83d8fded609e178",
+        "nir": "bb4bff0fd3e049d3fb16dcda08cd0017971176b14728a668cfa64a2cd235ee82",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "d867a55f5eb463625128ed9cb81352e70790b3690633dff79d2ec3bc913f9cad"
+      },
+      "annotation": {
+        "id": "dec05__c06_r000415_i000415",
+        "review_index": 1298,
+        "annotations": [
+          {
+            "class_id": 0,
+            "bbox": [
+              119,
+              60,
+              198,
+              133
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          141,
+          84
+        ],
+        "reference_sha256": "d867a55f5eb463625128ed9cb81352e70790b3690633dff79d2ec3bc913f9cad",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "poor_light",
+        "class_name": "apple",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "2c3d23a64fc7e1c418d655daa98d8fc45b13400acc4bd89d2834b04407012a44",
+          "ir": "bb4bff0fd3e049d3fb16dcda08cd0017971176b14728a668cfa64a2cd235ee82",
+          "rgb": "494f54a3aac74759782bedd4312f7cef5ec511e88d615417b83d8fded609e178",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c06_r000412_i000412",
+      "condition": "poor_light",
+      "content": "fruit",
+      "stratum_class": "apple",
+      "files": {
+        "rgb": "rgb/dec05__c06_r000412_i000412.png",
+        "nir": "nir/dec05__c06_r000412_i000412.png",
+        "valid_mask": "valid_mask/dec05__c06_r000412_i000412.png",
+        "postech_reference": "postech_reference/dec05__c06_r000412_i000412.png"
+      },
+      "hashes": {
+        "rgb": "1c7b6a75ce252e5b3c8486345d0cbb666b4e581f464957798661f2c0949923f0",
+        "nir": "63b45550fdafc266247ad05497da7ffb01d704fd45239de16a93ed15fa49577b",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "d57af797813913ab47357e98fb78858e0507937a9fa57aad5db7fcb8c83a4955"
+      },
+      "annotation": {
+        "id": "dec05__c06_r000412_i000412",
+        "review_index": 1295,
+        "annotations": [
+          {
+            "class_id": 0,
+            "bbox": [
+              119,
+              60,
+              198,
+              133
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          139,
+          88
+        ],
+        "reference_sha256": "d57af797813913ab47357e98fb78858e0507937a9fa57aad5db7fcb8c83a4955",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "poor_light",
+        "class_name": "apple",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "c92d807ddc33d6fe1f1a56e184da24d5250496aca00fea4e8550239309844cb1",
+          "ir": "63b45550fdafc266247ad05497da7ffb01d704fd45239de16a93ed15fa49577b",
+          "rgb": "1c7b6a75ce252e5b3c8486345d0cbb666b4e581f464957798661f2c0949923f0",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c07_r000486_i000486",
+      "condition": "poor_light",
+      "content": "fruit",
+      "stratum_class": "orange",
+      "files": {
+        "rgb": "rgb/dec05__c07_r000486_i000486.png",
+        "nir": "nir/dec05__c07_r000486_i000486.png",
+        "valid_mask": "valid_mask/dec05__c07_r000486_i000486.png",
+        "postech_reference": "postech_reference/dec05__c07_r000486_i000486.png"
+      },
+      "hashes": {
+        "rgb": "32f3b0524841f6700204103ac9ed5fc25342071a95aca8d9a23651d34490e114",
+        "nir": "b6f782332dc6eccf78af8a320392fcb26bbb1c4127626280debaea66be243876",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "7ad431a35b1721ffb33013c7e57fceedc84310cc72c525ea9346566cd0c1fbf4"
+      },
+      "annotation": {
+        "id": "dec05__c07_r000486_i000486",
+        "review_index": 1481,
+        "annotations": [
+          {
+            "class_id": 1,
+            "bbox": [
+              140,
+              73,
+              187,
+              120
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          147,
+          94
+        ],
+        "reference_sha256": "7ad431a35b1721ffb33013c7e57fceedc84310cc72c525ea9346566cd0c1fbf4",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "poor_light",
+        "class_name": "orange",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "9e15b0eee808594626612f43e0eeb1f41b72a10e7de07d67b1a7c60c5a1bb0f0",
+          "ir": "b6f782332dc6eccf78af8a320392fcb26bbb1c4127626280debaea66be243876",
+          "rgb": "32f3b0524841f6700204103ac9ed5fc25342071a95aca8d9a23651d34490e114",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c07_r000473_i000473",
+      "condition": "poor_light",
+      "content": "fruit",
+      "stratum_class": "orange",
+      "files": {
+        "rgb": "rgb/dec05__c07_r000473_i000473.png",
+        "nir": "nir/dec05__c07_r000473_i000473.png",
+        "valid_mask": "valid_mask/dec05__c07_r000473_i000473.png",
+        "postech_reference": "postech_reference/dec05__c07_r000473_i000473.png"
+      },
+      "hashes": {
+        "rgb": "df88a9bef261cc54001f99b457d1ad598bddae62e4cce3f740bad72a3d456370",
+        "nir": "24fd20f47ef0b16a608bbb9d428a0d139a3ddc5596dea0aadaeeb57a7db357e3",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "863c6710356730c631b6262014a20c351fa3da4feb8a8319d513e019a6d820f0"
+      },
+      "annotation": {
+        "id": "dec05__c07_r000473_i000473",
+        "review_index": 1473,
+        "annotations": [
+          {
+            "class_id": 1,
+            "bbox": [
+              140,
+              73,
+              187,
+              120
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          145,
+          97
+        ],
+        "reference_sha256": "863c6710356730c631b6262014a20c351fa3da4feb8a8319d513e019a6d820f0",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "poor_light",
+        "class_name": "orange",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "8c4b6d80f560c012a9bb47116f6aa1c9dc442596a57912f01c64191fa457e061",
+          "ir": "24fd20f47ef0b16a608bbb9d428a0d139a3ddc5596dea0aadaeeb57a7db357e3",
+          "rgb": "df88a9bef261cc54001f99b457d1ad598bddae62e4cce3f740bad72a3d456370",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "dec05__c07_r000478_i000478",
+      "condition": "poor_light",
+      "content": "fruit",
+      "stratum_class": "orange",
+      "files": {
+        "rgb": "rgb/dec05__c07_r000478_i000478.png",
+        "nir": "nir/dec05__c07_r000478_i000478.png",
+        "valid_mask": "valid_mask/dec05__c07_r000478_i000478.png",
+        "postech_reference": "postech_reference/dec05__c07_r000478_i000478.png"
+      },
+      "hashes": {
+        "rgb": "a497b29eed26c21fb1f1996348a3e1034bcec315e785f3d79cf201576e3a5fd0",
+        "nir": "208ec4d414a26d6c373a557180bdfacaf098a6128aef8ec0039a3b6175198d7f",
+        "valid_mask": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a",
+        "postech_reference": "baef5f0d905ff50d55739e1c0009036703927410a01b8729ca41aa70ec69ccd2"
+      },
+      "annotation": {
+        "id": "dec05__c07_r000478_i000478",
+        "review_index": 1476,
+        "annotations": [
+          {
+            "class_id": 1,
+            "bbox": [
+              139,
+              72,
+              186,
+              119
+            ]
+          }
+        ],
+        "proposal_source": "SAM2.1 point prompt on POSTECH fused reference",
+        "prompt_point": [
+          147,
+          95
+        ],
+        "reference_sha256": "baef5f0d905ff50d55739e1c0009036703927410a01b8729ca41aa70ec69ccd2",
+        "review_status": "codex_visually_reviewed",
+        "box_edit": "proposal accepted after Codex visual review",
+        "human_review_status": "not_reviewed_by_human",
+        "review_notes": "Visual check of native-resolution POSTECH reference contact sheet; fruit boundaries checked; hands/background excluded",
+        "coordinate_view": "POSTECH_fused_reference",
+        "annotation_type": "model_assisted_Codex_reviewed",
+        "condition": "poor_light",
+        "class_name": "orange",
+        "ignore_regions": [],
+        "evaluation_subset": "main",
+        "diagnostic_reason": null,
+        "annotation_scope": "visible primary fruit, including visible stem; occluded extents not hallucinated; ambiguous secondary fruit in explicit ignore regions",
+        "crop_variant": false,
+        "source_image_hashes": {
+          "evaluation": "4c65a67b4a57be4be4887744d821bdbf10c5fd94fe128a43fd0a14dedda047dc",
+          "ir": "208ec4d414a26d6c373a557180bdfacaf098a6128aef8ec0039a3b6175198d7f",
+          "rgb": "a497b29eed26c21fb1f1996348a3e1034bcec315e785f3d79cf201576e3a5fd0",
+          "valid": "d02dbfe4bf1d70074babac82bc85819dabb8df2c7247feaa8b2276554254381a"
+        }
+      }
+    },
+    {
+      "id": "video_2026-11-22_17-19-52_750499__f0003893__no_light",
+      "condition": "no_light",
+      "content": "nonfruit",
+      "stratum_class": "",
+      "files": {
+        "rgb": "rgb/video_2026-11-22_17-19-52_750499__f0003893__no_light.png",
+        "nir": "nir/video_2026-11-22_17-19-52_750499__f0003893__no_light.png",
+        "valid_mask": "valid_mask/video_2026-11-22_17-19-52_750499__f0003893__no_light.png",
+        "postech_reference": "postech_reference/video_2026-11-22_17-19-52_750499__f0003893__no_light.png"
+      },
+      "hashes": {
+        "rgb": "f308bded214e093e55e3d758d942308e453c0bda6b2be9df612b57a949877fc5",
+        "nir": "75fa9b60ca71ff537e2665eebaa22970ceaa954857f2fd481417b9fedff616bf",
+        "valid_mask": "bebad89aa9d2df088adae91bdc959b724831b5a8a1ef9a813a6b594a6db0ebba",
+        "postech_reference": "3df9b59d940f2c6622270162cbfc56c162c804872720783281ef6766b7f4c064"
+      },
+      "annotation": null
+    },
+    {
+      "id": "video_2026-11-22_16-36-52_520854__f0001022__no_light",
+      "condition": "no_light",
+      "content": "nonfruit",
+      "stratum_class": "",
+      "files": {
+        "rgb": "rgb/video_2026-11-22_16-36-52_520854__f0001022__no_light.png",
+        "nir": "nir/video_2026-11-22_16-36-52_520854__f0001022__no_light.png",
+        "valid_mask": "valid_mask/video_2026-11-22_16-36-52_520854__f0001022__no_light.png",
+        "postech_reference": "postech_reference/video_2026-11-22_16-36-52_520854__f0001022__no_light.png"
+      },
+      "hashes": {
+        "rgb": "f308bded214e093e55e3d758d942308e453c0bda6b2be9df612b57a949877fc5",
+        "nir": "159390a38eac5bbf8c880a6529ea7c5aa336a80b7f9272c26afd8fac5d597983",
+        "valid_mask": "bebad89aa9d2df088adae91bdc959b724831b5a8a1ef9a813a6b594a6db0ebba",
+        "postech_reference": "dc58e43fb0bec34c46b9ac5178662f46d5191752bca9c7dd25661b1100bd6004"
+      },
+      "annotation": null
+    },
+    {
+      "id": "video_2026-11-22_17-19-52_750499__f0003616__no_light",
+      "condition": "no_light",
+      "content": "nonfruit",
+      "stratum_class": "",
+      "files": {
+        "rgb": "rgb/video_2026-11-22_17-19-52_750499__f0003616__no_light.png",
+        "nir": "nir/video_2026-11-22_17-19-52_750499__f0003616__no_light.png",
+        "valid_mask": "valid_mask/video_2026-11-22_17-19-52_750499__f0003616__no_light.png",
+        "postech_reference": "postech_reference/video_2026-11-22_17-19-52_750499__f0003616__no_light.png"
+      },
+      "hashes": {
+        "rgb": "f308bded214e093e55e3d758d942308e453c0bda6b2be9df612b57a949877fc5",
+        "nir": "8d27455090b4a2a162a5eeb16ade3959bd59816d2efe27aeb27ae8586dad4816",
+        "valid_mask": "bebad89aa9d2df088adae91bdc959b724831b5a8a1ef9a813a6b594a6db0ebba",
+        "postech_reference": "a2dc2e6f60b8a10b29ca240a227456eed7e6d3e2ec347c5f802d40195e366980"
+      },
+      "annotation": null
+    },
+    {
+      "id": "video_2026-11-22_16-26-30_109414__f0005066",
+      "condition": "normal",
+      "content": "nonfruit",
+      "stratum_class": "",
+      "files": {
+        "rgb": "rgb/video_2026-11-22_16-26-30_109414__f0005066.png",
+        "nir": "nir/video_2026-11-22_16-26-30_109414__f0005066.png",
+        "valid_mask": "valid_mask/video_2026-11-22_16-26-30_109414__f0005066.png",
+        "postech_reference": "postech_reference/video_2026-11-22_16-26-30_109414__f0005066.png"
+      },
+      "hashes": {
+        "rgb": "90566d20f663dc57e4dc63b48614fcbda144d7df7537a193e68126b892d10f4c",
+        "nir": "7f63dce03f415a4b002dc434033b216b136471b0fec49cd643ac9b95376fb632",
+        "valid_mask": "4cf6739898cda5d9103c6a8b6c2faf452d32f8bff49dc4bdbf9467700e361017",
+        "postech_reference": "684f0dd9d8a865498b1ede9a485960a419376bdc969cfbf923e209df0f73cadc"
+      },
+      "annotation": null
+    },
+    {
+      "id": "video_2026-11-22_17-19-52_750499__f0003424",
+      "condition": "normal",
+      "content": "nonfruit",
+      "stratum_class": "",
+      "files": {
+        "rgb": "rgb/video_2026-11-22_17-19-52_750499__f0003424.png",
+        "nir": "nir/video_2026-11-22_17-19-52_750499__f0003424.png",
+        "valid_mask": "valid_mask/video_2026-11-22_17-19-52_750499__f0003424.png",
+        "postech_reference": "postech_reference/video_2026-11-22_17-19-52_750499__f0003424.png"
+      },
+      "hashes": {
+        "rgb": "d88e5f703be21d400a405013989f7106516e338dfd3b7bcce313a4d21b4b874c",
+        "nir": "7232d733fd56e1c477eee37bc2808168de02d84fcc5ae6a7ed96f9ceeec12436",
+        "valid_mask": "d5ff183fd2246a1fb1c1f9cf3162650a0cf6d5eddba06f357a53c35ec2f2151d",
+        "postech_reference": "cd3c6862bc148149e19fd9671c4f6fd6a74afb6dff263a42def6bb02e10c915b"
+      },
+      "annotation": null
+    },
+    {
+      "id": "video_2026-11-22_16-39-45_321548__f0005721",
+      "condition": "normal",
+      "content": "nonfruit",
+      "stratum_class": "",
+      "files": {
+        "rgb": "rgb/video_2026-11-22_16-39-45_321548__f0005721.png",
+        "nir": "nir/video_2026-11-22_16-39-45_321548__f0005721.png",
+        "valid_mask": "valid_mask/video_2026-11-22_16-39-45_321548__f0005721.png",
+        "postech_reference": "postech_reference/video_2026-11-22_16-39-45_321548__f0005721.png"
+      },
+      "hashes": {
+        "rgb": "bb9fa0f70f79ca9c7cd219d983fdcf60c443eee5da2e3f5c5f7ae0ccaea381db",
+        "nir": "60c32946d3653608365a21ebc9ca7a9f3fa9a7cb879c4d4c5af37c613225db6c",
+        "valid_mask": "13c03e289d32b7e9e73b090f64eed21fad10c16cbd50e91edff0416cfd13fa02",
+        "postech_reference": "e923e200e04e213628a93866fd0def1693ca169e8ff58f5c95f64284596d61da"
+      },
+      "annotation": null
+    },
+    {
+      "id": "video_2026-11-22_16-39-45_321548__f0004538__poor_light",
+      "condition": "poor_light",
+      "content": "nonfruit",
+      "stratum_class": "",
+      "files": {
+        "rgb": "rgb/video_2026-11-22_16-39-45_321548__f0004538__poor_light.png",
+        "nir": "nir/video_2026-11-22_16-39-45_321548__f0004538__poor_light.png",
+        "valid_mask": "valid_mask/video_2026-11-22_16-39-45_321548__f0004538__poor_light.png",
+        "postech_reference": "postech_reference/video_2026-11-22_16-39-45_321548__f0004538__poor_light.png"
+      },
+      "hashes": {
+        "rgb": "7d6035deb2d51a444f1c16ed6ee0b805faa880b12259713972c8977afa41c48e",
+        "nir": "c5e588744488f16791018b1c91971bd9c12868bf7c6d203a0eb50609c578a29b",
+        "valid_mask": "9e787e6e2e680ca335dacdb87b220350506a92f8377010fd977b6decc06b1cf3",
+        "postech_reference": "e017f3ec7f72bb0bca778844fde8664fac0d506875e41faa56dc31c69e3785f7"
+      },
+      "annotation": null
+    },
+    {
+      "id": "video_2026-11-22_16-26-30_109414__f0004759__poor_light",
+      "condition": "poor_light",
+      "content": "nonfruit",
+      "stratum_class": "",
+      "files": {
+        "rgb": "rgb/video_2026-11-22_16-26-30_109414__f0004759__poor_light.png",
+        "nir": "nir/video_2026-11-22_16-26-30_109414__f0004759__poor_light.png",
+        "valid_mask": "valid_mask/video_2026-11-22_16-26-30_109414__f0004759__poor_light.png",
+        "postech_reference": "postech_reference/video_2026-11-22_16-26-30_109414__f0004759__poor_light.png"
+      },
+      "hashes": {
+        "rgb": "7b2a71f394a0ae140b2fad00c94f5608f1b35cbf7f8598efcbf4e71d8cf6585b",
+        "nir": "49e8f1f1e08cb11d29015f6069750c0cb3e7e2fdfce4f82e8f7fc8f44292d135",
+        "valid_mask": "7ed6541fdd785494c31af32104f6a9fe1fda65a8b102f89db1874c64421b6f37",
+        "postech_reference": "4555ebb6fd0373fe41b5f848d1576fa4bdef6af993975d9b13d92eba50d861c4"
+      },
+      "annotation": null
+    },
+    {
+      "id": "video_2026-11-22_16-26-30_109414__f0004793__poor_light",
+      "condition": "poor_light",
+      "content": "nonfruit",
+      "stratum_class": "",
+      "files": {
+        "rgb": "rgb/video_2026-11-22_16-26-30_109414__f0004793__poor_light.png",
+        "nir": "nir/video_2026-11-22_16-26-30_109414__f0004793__poor_light.png",
+        "valid_mask": "valid_mask/video_2026-11-22_16-26-30_109414__f0004793__poor_light.png",
+        "postech_reference": "postech_reference/video_2026-11-22_16-26-30_109414__f0004793__poor_light.png"
+      },
+      "hashes": {
+        "rgb": "85744d5ea01d3d487a99e6c64997cfe5303327b5b841065abaff553a355235b4",
+        "nir": "7b4ea3e25474744caa29a3fba68eff62d7feaa327d45f691114664e865d49d94",
+        "valid_mask": "be56981b159270920a8de1c9c5d50e9af0690592f3d424c88bfc3fef07af8519",
+        "postech_reference": "0443f2bb381a1ed0fdb9d702a584da19801fd17abbaa9d2f762a797194a9c383"
+      },
+      "annotation": null
+    }
+  ]
+}

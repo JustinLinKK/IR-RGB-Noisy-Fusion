@@ -1,0 +1,19 @@
+{
+  "authorized_utc": "2026-12-07T16:00:56.229262+00:00",
+  "parent_amendment_sha256": "a4c0e64442bc9e5776d2e93449fec746a97706a00aea77035c95b074eee177f3",
+  "reason": "The active run measured ~3.19 updates/s with concurrent validation, placing the three prospectively registered 9,000-update checkpoints just after the provisional 16:12 training cutoff. The project owner explicitly authorized a scheduling-only change inside their original 16:17 bound.",
+  "training_cutoff_utc": "2026-12-07T16:16:00Z",
+  "finish_first_stage_by_utc": "2026-12-07T16:16:20Z",
+  "end_rolling_launch_utc": "2026-12-07T16:13:00Z",
+  "all_validation_cutoff_utc": "2026-12-07T16:24:00Z",
+  "selection_freeze_by_utc": "2026-12-07T16:25:00Z",
+  "hard_deadline_utc": "2026-12-07T17:00:00Z",
+  "same_gates_and_pool": true,
+  "completed_tuning_before_timing_only_amendment": [
+    "fidelity_to_task_2000",
+    "public_anchor_2000",
+    "task_repair_2000",
+    "task_repair_5000"
+  ],
+  "evaluation_partition_used": false
+}

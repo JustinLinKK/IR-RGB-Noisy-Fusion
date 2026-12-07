@@ -1,0 +1,18 @@
+{
+  "candidate": "fidelity_to_task",
+  "step": 9000,
+  "seconds": 2659.354912996292,
+  "loss": 0.11948352307081223,
+  "parts": {
+    "pixel": 0.007613619789481163,
+    "structure": 0.024462521076202393,
+    "edge": 0.003464349079877138,
+    "chroma": 0.003878464689478278,
+    "feature": 0.2442626953125,
+    "public_detection": 7.851168155670166,
+    "weighted_target_mse": 0.0035632834769785404,
+    "public_anchor_distillation_mse": 3.029813569810358e-06,
+    "fruit_task_distillation_mse": 2.2519150206790073e-06
+  },
+  "max_cuda_memory_gb": 3.2068653106689453
+}

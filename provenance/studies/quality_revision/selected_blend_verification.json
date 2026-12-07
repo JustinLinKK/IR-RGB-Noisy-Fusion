@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "tensor_exact": true,
+  "tensors": 221,
+  "state_sha256": "1207c7225a300ebc453e40aaf0562818f8bf69a34a417c9fd810bd933e65ea85",
+  "left_checkpoint_sha256": "25fb2f0c4928d2f333348c1b9b89a035db09ca7aa31126ca5e0081f60c8b7881",
+  "right_checkpoint_sha256": "95eb659aade8e610a086832301b9cd9ae67acf5c91fce6357282ac44173246b2",
+  "right_fraction": 0.9,
+  "selected_checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546"
+}

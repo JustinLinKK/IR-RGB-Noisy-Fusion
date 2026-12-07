@@ -1,0 +1,57 @@
+{
+  "selected": {
+    "candidate": "adaptive_anchor2000_90",
+    "step": 0,
+    "architecture": "signal_aware",
+    "checkpoint": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/blends/adaptive_anchor2000_90.pt",
+    "checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+    "selection_path": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/selection.json",
+    "selection_sha256": "3483c232c7f078033065634c6c246e94421814fa6a8bb0b2efbca1011df87728",
+    "promoted_vs_release": true,
+    "new_evaluations": 15,
+    "eligible": 4,
+    "recipe_path": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/portable/configs/selected_fusion_recipe.json",
+    "recipe_sha256": "debdef8b1b69f15e7a8b30226b65a2dc42a343f22d236be2ebdad46fe2ff8f38",
+    "state_sha256": "1207c7225a300ebc453e40aaf0562818f8bf69a34a417c9fd810bd933e65ea85",
+    "portable_cpu_checks": [
+      {
+        "height": 31,
+        "width": 47,
+        "max_abs_error": 0.0
+      },
+      {
+        "height": 97,
+        "width": 131,
+        "max_abs_error": 0.0
+      },
+      {
+        "height": 192,
+        "width": 320,
+        "max_abs_error": 0.0
+      }
+    ],
+    "candidate_summary": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/candidate_summary.csv",
+    "created_utc": "2026-12-07T16:22:08.371551+00:00"
+  },
+  "scores": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/scores",
+  "headline": "/home/justin/IR_RGB_Fusion_v2/iteration_1100_20261207/quality/results/headline.json",
+  "headline_sha256": "cb9e890917e6a150e06c5da4849dec93a61ea2890d250644fc0c2bc9afcacc6c",
+  "native_completed": {
+    "own": {
+      "complete": true,
+      "pairs": 2436,
+      "seconds": 537.9440784454346,
+      "checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+      "all_own_source_hashes_checked": true,
+      "frozen_baseline_records_reused": true
+    },
+    "public": {
+      "complete": true,
+      "pairs": 729,
+      "seconds": 346.17945194244385,
+      "checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+      "all_own_source_hashes_checked": false,
+      "frozen_baseline_records_reused": false
+    }
+  }
+}

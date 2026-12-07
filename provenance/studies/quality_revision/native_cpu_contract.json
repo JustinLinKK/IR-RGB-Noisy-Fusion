@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "candidates": [
+    {
+      "candidate": "fidelity_to_task",
+      "step": 2000,
+      "checkpoint_sha256": "d20b6679e21184b630e18aa883e6a6bb264e0041516546cfba5aa541e2013923",
+      "portable_native_max_abs_error": 0.0,
+      "size": [
+        1,
+        3,
+        97,
+        131
+      ]
+    },
+    {
+      "candidate": "public_anchor",
+      "step": 2000,
+      "checkpoint_sha256": "95eb659aade8e610a086832301b9cd9ae67acf5c91fce6357282ac44173246b2",
+      "portable_native_max_abs_error": 0.0,
+      "size": [
+        1,
+        3,
+        97,
+        131
+      ]
+    },
+    {
+      "candidate": "task_repair",
+      "step": 2000,
+      "checkpoint_sha256": "b1ad2ccdd4d5e2ff56c1afc27ab028e75f05e7f038a41c3da6a20af22aa77fea",
+      "portable_native_max_abs_error": 0.0,
+      "size": [
+        1,
+        3,
+        97,
+        131
+      ]
+    }
+  ]
+}

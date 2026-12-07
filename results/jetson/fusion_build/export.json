@@ -1,0 +1,29 @@
+{
+  "checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+  "onnx_sha256": "0ad1ec1c86470ca35674fc2ef2746f6850a1a2c89a93c3051572b8fbef66fc76",
+  "build": [
+    "/usr/src/tensorrt/bin/trtexec",
+    "--onnx=jetson_build/fusion.onnx",
+    "--saveEngine=jetson_build/fusion.engine",
+    "--stronglyTyped",
+    "--noTF32",
+    "--memPoolSize=workspace:1024",
+    "--builderOptimizationLevel=3",
+    "--skipInference"
+  ],
+  "inputs": [
+    [
+      1,
+      3,
+      480,
+      640
+    ],
+    [
+      1,
+      1,
+      480,
+      640
+    ]
+  ],
+  "engine_sha256": "0761b3f9da419e052e80df2108f8aa4a94515856188fa5bb9297999e3681a50c"
+}

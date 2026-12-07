@@ -1,0 +1,53 @@
+{
+  "state": "passed",
+  "checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+  "selection_sha256": "3483c232c7f078033065634c6c246e94421814fa6a8bb0b2efbca1011df87728",
+  "domains": {
+    "own": {
+      "pairs": 2436,
+      "unchanged_fixed_records": 41412,
+      "receipt": {
+        "complete": true,
+        "pairs": 2436,
+        "seconds": 537.9440784454346,
+        "checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+        "all_own_source_hashes_checked": true,
+        "frozen_baseline_records_reused": true
+      },
+      "freeze": {
+        "selection_sha256": "3483c232c7f078033065634c6c246e94421814fa6a8bb0b2efbca1011df87728",
+        "checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+        "method": "proposed",
+        "domain": "own",
+        "split_manifest_sha256": "483f47fd9718b43959a9f75807b3ce6261424c20171a0e08372aa63dfbcaf327",
+        "noise_profile_sha256": "66076e8136fe8b73cf483a51fd7ed5f20e695c747b7a9c9ba24d98ee865f69c4",
+        "detector_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f",
+        "detector_batch": 8,
+        "metrics_after_selection_freeze": true
+      }
+    },
+    "public": {
+      "pairs": 729,
+      "unchanged_fixed_records": 12393,
+      "receipt": {
+        "complete": true,
+        "pairs": 729,
+        "seconds": 346.17945194244385,
+        "checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+        "all_own_source_hashes_checked": false,
+        "frozen_baseline_records_reused": false
+      },
+      "freeze": {
+        "selection_sha256": "3483c232c7f078033065634c6c246e94421814fa6a8bb0b2efbca1011df87728",
+        "checkpoint_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+        "method": "proposed",
+        "domain": "public",
+        "split_manifest_sha256": "483f47fd9718b43959a9f75807b3ce6261424c20171a0e08372aa63dfbcaf327",
+        "noise_profile_sha256": "66076e8136fe8b73cf483a51fd7ed5f20e695c747b7a9c9ba24d98ee865f69c4",
+        "detector_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f",
+        "detector_batch": 8,
+        "metrics_after_selection_freeze": true
+      }
+    }
+  }
+}
