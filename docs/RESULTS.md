@@ -474,3 +474,7 @@ Per-class AP, true/false positives, misses and support counts are retained in th
 
 The prespecified fruit target is detection; the separate nonfruit track supplies the image-fidelity gates. After selection, teacher agreement on the 262 camera fruit evaluation pairs changed from 36.68 to 35.85 dB (-0.83 dB), and SSIM from 0.95713 to 0.95628. Poor-light fruit PSNR changed from 37.82 to 36.06 dB. Thus the detection gain does not imply that every fused fruit image is closer to the teacher. This descriptive diagnostic did not select the checkpoint. [Raw paired evidence](../provenance/studies/quality_revision/fruit_fidelity_diagnostic.json).
 
+
+## Supplementary dark-only class experiment
+
+[Apple/banana task, original orange audit, fresh Jetson metrics and reproduction](DARK_CLASS_ABLATION.md). This additional study leaves the primary three-class results unchanged.

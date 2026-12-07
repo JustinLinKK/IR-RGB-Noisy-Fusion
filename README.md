@@ -157,7 +157,7 @@ The proposed public macro mAP50 is 43.15% versus 39.88% classical and 20.99% DVN
 
 ## Four-method comparisons on our camera images
 
-Each row uses the same coordinates and corruption. Columns are **teacher reference**, **original DVN**, **traditional fusion**, and **proposed ML**. Rows show normal, poor-light, and synthetic black-RGB conditions. Green boxes are recorded fruit annotations; cyan boxes are predictions from the same frozen detector at confidence 0.25. Images are not brightened for display.
+Each row uses the same coordinates and corruption. Columns are **teacher reference**, **original DVN**, **traditional fusion**, and **proposed ML**. Rows show normal, poor-light, and synthetic black-RGB conditions. Green boxes are recorded fruit annotations; cyan boxes are predictions from the same frozen detector at confidence 0.25. Red boxes mark a wrong class on a localized target (IoU at least 0.5). The dark orange example is a classification failure: the proposed output predicts apple. Its source RGB frame independently confirms orange; labels and predictions remain unchanged. Images are not brightened for display.
 
 ### Fruit, no added noise
 
@@ -188,6 +188,22 @@ At 640 × 480 on the Jetson Orin Nano Super, the selected model reached **13.68 
 | Proposed ML | 13.68 | 10.98 | 5 |
 
 The 30 FPS proposal target remains unmet. All timed fruit methods use the same compiled frozen detector; acquisition, registration and display are outside this measured replay.
+
+## Additional dark-only fruit experiment
+
+A separate Jetson experiment excludes the 17 dark orange images and retains 50 apple plus 45 banana images. It compares the frozen detector before and after globally suppressing the orange output channel. Values below are mAP50 (%) averaged over four noise cases.
+
+| Method | A: all 112, three classes | B: 95, original outputs | C: same 95, two classes | B → C (pp) |
+|---|---:|---:|---:|---:|
+| Traditional | 40.73 | 63.55 | 63.55 | -0.001 |
+| Original DVN | 3.77 | 6.24 | 8.31 | +2.070 |
+| Proposed ML | 48.40 | 76.51 | 76.51 | -0.003 |
+
+The restricted task gives **76.51% mAP50**, **80.76% precision** and **67.37% recall** at confidence 0.25 for the proposed method. B and C have identical operating detections on all 380 retained source/noise observations. The large A-to-B change reflects the different population and class averaging; it does not mean the excluded oranges were correctly classified. Original dark inputs localize all 17 oranges, but label 14 as apple.
+
+![Dark apple/banana four-method comparison](docs/dark_ablation/retained_both_noisy.png)
+
+Median Jetson fusion-plus-YOLO throughput is **11.04 FPS** for both output modes on this retained-dark 640×480 workload. [Full results, source audit, confusion matrix, timing and replay](docs/DARK_CLASS_ABLATION.md). The original three-class tables and normal/poor-light tasks remain unchanged.
 
 ## Reproduce
 

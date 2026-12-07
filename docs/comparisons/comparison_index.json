@@ -10,8 +10,14 @@
   "prediction_confidence_threshold": 0.25,
   "display_interpolation": "nearest",
   "brightness_adjustment": false,
+  "wrong_class_highlighting": {
+    "color": "red",
+    "minimum_iou": 0.5,
+    "ground_truth_unchanged": true,
+    "predictions_unchanged": true
+  },
   "display_source": "verified quantized native PNGs",
-  "render_only": false,
+  "render_only": true,
   "entries": [
     {
       "id": "dec05__c01_r000831_i000831",

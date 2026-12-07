@@ -21,7 +21,7 @@ def main():
  from ir_fusion_denoise.model import load
  from ir_fusion_denoise.baselines import OriginalDVN,classical
  from ir_fusion_denoise.noise import corrupt
- from ir_fusion_denoise.metrics import phash
+ from ir_fusion_denoise.metrics import phash,overlap
  if not args.render_only:
   setup()
   if not torch.cuda.is_available():raise RuntimeError('CUDA is required to reproduce all released fusion comparators.')
@@ -62,6 +62,13 @@ def main():
    f=entry['images'][method];path=output/f['path'];assert sha(path)==f['png_sha256'];values[method]=image(path).astype(np.float32)/255
   record=read(record_root/(ident+'.json'));rec={(x['method'],x['noise_case']):x for x in record['results']}
   ledger.append(entry);rendered[ident,case]=(row,values,rec);return row,values,rec
+ def wrong_class_target(row,box):
+  targets=anns[row['id']]['annotations']
+  ious,_=overlap(box['bbox'],[b['bbox'] for b in targets])
+  if len(ious) and ious.max()>=.5:
+   target=targets[int(np.argmax(ious))]
+   if target['class_id']!=box['class_id']:return target['class_id']
+  return None
  def draw(axes,row,values,rec,case,heading):
   for ax,method in zip(axes,methods):
    ax.imshow(values[method],interpolation='nearest',vmin=0,vmax=1);ax.axis('off')
@@ -69,15 +76,28 @@ def main():
    if method=='postech_reference':title+=' + GT boxes' if row['content']=='fruit' else ' (pseudo-reference)'
    if row['content']=='nonfruit' and method!='postech_reference':
     q=rec[method,case]['quality'];title+=f"\n{q['psnr']:.2f} dB / {q['ssim']:.4f} SSIM"
+   if row['content']=='fruit' and method!='postech_reference':
+    errors=sorted({CLASSES[t]+' -> '+CLASSES[b['class_id']] for b in rec[method,case]['predictions'] if b['score']>=.25 and (t:=wrong_class_target(row,b)) is not None})
+    conflicts=[]
+    for gtbox in anns[row['id']]['annotations']:
+     classes={b['class_id'] for b in rec[method,case]['predictions'] if b['score']>=.25 and overlap(b['bbox'],[gtbox['bbox']])[0][0]>=.5}
+     if gtbox['class_id'] in classes and len(classes)>1:conflicts.append(' / '.join(CLASSES[c] for c in sorted(classes)))
+    if conflicts:title+='\nConflicting labels: '+', '.join(conflicts)
+    elif errors:title+='\nClass error: '+', '.join(errors)
+    elif not any(b['score']>=.25 for b in rec[method,case]['predictions']):title+='\nNo detection >=0.25'
    ax.set_title(heading+'\n'+title,fontsize=11,pad=10)
    if row['content']=='fruit':
     boxes=anns[row['id']]['annotations'] if method=='postech_reference' else rec[method,case]['predictions']
+    label_anchors=[]
     for box in boxes:
      target=method=='postech_reference'
      if not target and box['score']<.25:continue
-     x1,y1,x2,y2=box['bbox'];color='#32bd60' if target else '#00b9ef';ax.add_patch(Rectangle((x1,y1),x2-x1,y2-y1,fill=False,edgecolor=color,linewidth=1.5))
+     wrong=None if target else wrong_class_target(row,box)
+     x1,y1,x2,y2=box['bbox'];color='#32bd60' if target else ('#ef5350' if wrong is not None else '#00b9ef');ax.add_patch(Rectangle((x1,y1),x2-x1,y2-y1,fill=False,edgecolor=color,linewidth=1.5))
      text=CLASSES[box['class_id']]+(' GT' if target else f" {box['score']:.2f}")
-     ax.text(x1,max(0,y1-2),text,color='white',fontsize=8,va='bottom',bbox={'facecolor':'black','alpha':.8,'pad':1,'edgecolor':'none'})
+     h,w=values[method].shape[:2];stack=sum(abs(x1-x)<w*.05 and abs(y1-y)<h*.05 for x,y in label_anchors);label_anchors.append((x1,y1))
+     near_top=y1<h*.08;offset=-2-12*stack if near_top else 2+12*stack
+     ax.annotate(text,(x1,y1),xytext=(0,offset),textcoords='offset points',color='white',fontsize=8,va='top' if near_top else 'bottom',bbox={'facecolor':'black','alpha':.8,'pad':1,'edgecolor':'none'})
  def save(fig,name):
   for ext in ['png','pdf']:fig.savefig(output/(name+'.'+ext),dpi=180)
   plt.close(fig)
@@ -86,7 +106,7 @@ def main():
    row,values,rec=(replay(example,case) if args.render_only else infer(example,case));h,w=values['proposed'].shape[:2];fig,axes=plt.subplots(1,4,figsize=(18,4.3*h/w+1.6))
    draw(axes,row,values,rec,case,labels[row['condition']]);fig.suptitle(row['content'].capitalize()+' | '+case_labels[case],fontsize=16,y=.99)
    fig.subplots_adjust(left=.015,right=.985,bottom=.10,top=.77,wspace=.035)
-   fig.text(.5,.025,'Same native coordinates; no display brightening. '+('Green: recorded GT boxes; cyan: fixed-YOLO predictions at confidence >=0.25.' if row['content']=='fruit' else 'Quality uses the fixed teacher pseudo-reference and validity mask.'),ha='center',fontsize=10)
+   fig.text(.5,.025,'Same native coordinates; no display brightening. '+('Green: recorded GT; cyan: detector prediction; red: wrong class at IoU >=0.5. Confidence >=0.25.' if row['content']=='fruit' else 'Quality uses the fixed teacher pseudo-reference and validity mask.'),ha='center',fontsize=10)
    name=row['content']+'_'+row['condition']+'_'+case;save(fig,name);print('FOUR_METHOD_STRIP',name,flush=True)
  for content in ['fruit','nonfruit']:
   examples=sorted([x for x in spec['examples'] if x['content']==content],key=lambda x:['normal','poor_light','no_light'].index(x['condition']))
@@ -96,13 +116,13 @@ def main():
    for i,x in enumerate(examples):
     row,values,rec=rendered[x['id'],case];draw(axes[i],row,values,rec,case,labels[x['condition']])
    fig.suptitle('Captured '+content+' | '+case_labels[case],fontsize=17,y=.995);fig.subplots_adjust(left=.015,right=.985,bottom=.045,top=.90,wspace=.035,hspace=.40)
-   fig.text(.5,.012,'Fixed evaluation examples across lighting. Black RGB is synthetic; teacher outputs are model-generated references.',ha='center',fontsize=10);save(fig,content+'_'+case+'_lighting_grid')
- result={'selection_sha256':sha(spec_path),'checkpoint_sha256':sha(checkpoint),'columns':methods,'prediction_confidence_threshold':.25,'display_interpolation':'nearest','brightness_adjustment':False,'display_source':'verified quantized native PNGs','render_only':args.render_only,'entries':ledger};(output/'comparison_index.json').write_text(json.dumps(result,indent=2)+'\n')
+   fig.text(.5,.012,'Green: GT; cyan: prediction; red: wrong class. Black RGB is synthetic; teacher outputs are model-generated references.',ha='center',fontsize=10);save(fig,content+'_'+case+'_lighting_grid')
+ result={'selection_sha256':sha(spec_path),'checkpoint_sha256':sha(checkpoint),'columns':methods,'prediction_confidence_threshold':.25,'display_interpolation':'nearest','brightness_adjustment':False,'wrong_class_highlighting':{'color':'red','minimum_iou':0.5,'ground_truth_unchanged':True,'predictions_unchanged':True},'display_source':'verified quantized native PNGs','render_only':args.render_only,'entries':ledger};(output/'comparison_index.json').write_text(json.dumps(result,indent=2)+'\n')
  doc=['# Four-method comparisons','Columns are the no-added-noise POSTECH teacher reference, original DVN, traditional fusion and the proposed ML model. All views share native coordinates and use identical inputs per corruption case. Teacher panels carry the recorded fruit ground-truth boxes; method panels show the same frozen YOLO detector at confidence 0.25. Nonfruit panels show masked PSNR/SSIM. Teacher targets are model-generated pseudo-references; annotations are model-assisted and not human-certified.','The six source IDs were fixed before candidate validation, using prior-release representatives and the native-resolution rule recorded in the selection configuration. They do not select the new checkpoint. The index binds every native output to its frozen prediction record and checkpoint. Black RGB is synthetic, and the camera split shares sessions/specimens.','[Source/output ledger](comparison_index.json)']
  for content in ['fruit','nonfruit']:
   for case in spec['noise_cases']:
    name=content+'_'+case+'_lighting_grid';doc.extend(['## '+content.capitalize()+' — '+case_labels[case],f'![{name}]({name}.png)',f'[PDF]({name}.pdf)'])
- doc+=['## Individual native-coordinate strips']
+ doc+=['## Dark-orange classification failure','The dark fruit row contains an orange, confirmed against original camera RGB frame 495. The model input remains constant-zero RGB plus captured IR. An apple prediction is a classification error, highlighted in red when its box overlaps the orange ground truth at IoU >= 0.5. Ground truth and predictions are unchanged. The separate dark-only apple/banana study removes orange from its stated evaluation population; it does not correct this orange or replace the original three-class scores. See [the dark-only study](../DARK_CLASS_ABLATION.md).','## Individual native-coordinate strips']
  for example in spec['examples']:
   for case in spec['noise_cases']:
    name=example['content']+'_'+example['condition']+'_'+case;doc.append(f"- [{name}]({name}.png)")

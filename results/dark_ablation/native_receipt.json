@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "protocol_sha256": "3711491e7071df00dfbf2cc49a28bfcc9b4175ed138139dab812cf16eeea342d",
+  "scorer_sha256": "9140aa2e8dc762637e6c37a4c9108f59d795f915b7531e48dfd8a639824eeb53",
+  "metrics_code_sha256": "f7ca1f0658ea7a67816a880512618fafe3357f47eec2a7a2a1fe98da61a70058",
+  "metrics_sha256": "42794133e8f3b64a20410c2b6ed941467dc9d9ac550b23472cd32aae058e2d67",
+  "predictions_sha256": "cbd631a1e361bdec28db6b59c36e1c96bb230bec78367523ee622481b60f38c2",
+  "cohort_sha256": "e3d002c6dd00a231a8bc2e88afbb8fb290497a0430853f0ca5135d1b68f39ef1",
+  "gallery_pngs_checked": 40,
+  "pairs": 112,
+  "unique_pairs_by_class": {
+    "apple": 50,
+    "banana": 45,
+    "orange": 17
+  }
+}

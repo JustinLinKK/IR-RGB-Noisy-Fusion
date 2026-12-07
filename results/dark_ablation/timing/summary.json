@@ -1,0 +1,84 @@
+{
+  "complete": true,
+  "timing_protocol_sha256": "1cfcfb5094f14d9b5ef055ee984e7d131b46c2c8bc1dac5723f23974f373dfc4",
+  "trials": [
+    {
+      "trial": 0,
+      "mode": "full",
+      "fps": 11.026310283346847,
+      "frames": 760,
+      "elapsed_s": 68.92604873888195,
+      "ended_utc": "2026-12-07T23:39:34.034571+00:00",
+      "latency_ms_p50": 181.22063018381596,
+      "latency_ms_p95": 181.91793831065297
+    },
+    {
+      "trial": 1,
+      "mode": "restricted",
+      "fps": 11.03795766393781,
+      "frames": 760,
+      "elapsed_s": 68.85331717506051,
+      "ended_utc": "2026-12-07T23:40:43.849015+00:00",
+      "latency_ms_p50": 181.02166894823313,
+      "latency_ms_p95": 181.72363555058837
+    },
+    {
+      "trial": 2,
+      "mode": "restricted",
+      "fps": 11.052200623889876,
+      "frames": 760,
+      "elapsed_s": 68.76458597369492,
+      "ended_utc": "2026-12-07T23:41:53.575047+00:00",
+      "latency_ms_p50": 180.7545144110918,
+      "latency_ms_p95": 181.59950664266944
+    },
+    {
+      "trial": 3,
+      "mode": "full",
+      "fps": 11.042809515421428,
+      "frames": 760,
+      "elapsed_s": 68.82306526601315,
+      "ended_utc": "2026-12-07T23:43:03.353155+00:00",
+      "latency_ms_p50": 180.94388209283352,
+      "latency_ms_p95": 181.62990445271134
+    },
+    {
+      "trial": 4,
+      "mode": "full",
+      "fps": 11.036230551838623,
+      "frames": 760,
+      "elapsed_s": 68.86409235745668,
+      "ended_utc": "2026-12-07T23:44:13.177105+00:00",
+      "latency_ms_p50": 181.08121491968632,
+      "latency_ms_p95": 181.73012835904956
+    },
+    {
+      "trial": 5,
+      "mode": "restricted",
+      "fps": 11.04004482170515,
+      "frames": 760,
+      "elapsed_s": 68.84030022285879,
+      "ended_utc": "2026-12-07T23:45:22.973110+00:00",
+      "latency_ms_p50": 181.02001398801804,
+      "latency_ms_p95": 181.6866923123598
+    }
+  ],
+  "modes": {
+    "full": {
+      "median_fps": 11.036230551838623,
+      "min_fps": 11.026310283346847,
+      "max_fps": 11.042809515421428,
+      "total_frames": 2280,
+      "median_trial_latency_p50_ms": 181.08121491968632,
+      "median_trial_latency_p95_ms": 181.73012835904956
+    },
+    "restricted": {
+      "median_fps": 11.04004482170515,
+      "min_fps": 11.03795766393781,
+      "max_fps": 11.052200623889876,
+      "total_frames": 2280,
+      "median_trial_latency_p50_ms": 181.02001398801804,
+      "median_trial_latency_p95_ms": 181.6866923123598
+    }
+  }
+}

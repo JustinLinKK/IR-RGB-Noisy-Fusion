@@ -1,0 +1,99 @@
+{
+  "verified_utc": "2026-12-07T23:46:29.762780+00:00",
+  "method": "Independent CPU replay of archived detector rankings, without using either the experiment scoring module or the release detection metric. Exclusive-coordinate IoU and ignore overlap, score-ranked per-image matching, precision envelope with 101 recall thresholds, and confusion matrices were recomputed directly. Timing was checked against individual trial rows.",
+  "native": {
+    "evaluation_positive_images": 112,
+    "retained_positive_images": 95,
+    "noise_cases_per_image": 4,
+    "saved_observations": 448,
+    "frozen_source_input_channel_hashes_checked": 896,
+    "frozen_source_input_channel_hash_mismatches": 0,
+    "v11_evaluation_annotation_rows_verified": 112,
+    "source_rgb_ir_reference_png_hashes_verified": 336,
+    "scoring_cells_verified": 75,
+    "scoring_cell_definition": "3 arms × 5 methods × (4 noise cases + pooled); exact count equality, floating-point AP comparison at 1e-10 tolerance.",
+    "quantities_verified": [
+      "supported-class AP50 and mAP50–95",
+      "per-class and aggregate TP/FP/FN/ignored counts, precision, recall",
+      "class-independent confusion matrices, matched/missed/extra, conditional class accuracy and median matched IoU"
+    ],
+    "native_gallery_outputs_verified": 40,
+    "restricted_ids": [
+      0,
+      2
+    ],
+    "changed_prediction_list_counts": {
+      "proposed": {
+        "post_nms_ranked_lists_at_score_floor": 187,
+        "ranked_lists_at_score_0_25": 0
+      },
+      "original_dvn": {
+        "post_nms_ranked_lists_at_score_floor": 371,
+        "ranked_lists_at_score_0_25": 137
+      },
+      "classical": {
+        "post_nms_ranked_lists_at_score_floor": 188,
+        "ranked_lists_at_score_0_25": 2
+      },
+      "ir_only": {
+        "post_nms_ranked_lists_at_score_floor": 312,
+        "ranked_lists_at_score_0_25": 4
+      },
+      "postech_clean_reference": {
+        "post_nms_ranked_lists_at_score_floor": 256,
+        "ranked_lists_at_score_0_25": 8
+      }
+    },
+    "comparison_denominator_per_method": 380,
+    "comparison_definition": "One full versus restricted output list per retained image and noise case. A difference in list length, order, box coordinates, score or class counts as changed."
+  },
+  "timing": {
+    "raw_trials_verified": 6,
+    "minimum_measured_seconds_per_trial": 68.76458597369492,
+    "observation_keys_per_cycle": 380,
+    "raw_observations_verified": 4560,
+    "trial_checks": [
+      "retained source and fixed noise-case order",
+      "full cycles and wall-clock FPS",
+      "trial P50 and P95 latency from every raw row",
+      "three trials per mode, median FPS and latencies"
+    ],
+    "mode_summaries": {
+      "full": {
+        "median_fps": 11.036230551838623,
+        "min_fps": 11.026310283346847,
+        "max_fps": 11.042809515421428,
+        "total_frames": 2280,
+        "median_trial_latency_p50_ms": 181.08121491968632,
+        "median_trial_latency_p95_ms": 181.73012835904956
+      },
+      "restricted": {
+        "median_fps": 11.04004482170515,
+        "min_fps": 11.03795766393781,
+        "max_fps": 11.052200623889876,
+        "total_frames": 2280,
+        "median_trial_latency_p50_ms": 181.02001398801804,
+        "median_trial_latency_p95_ms": 181.6866923123598
+      }
+    }
+  },
+  "artifact_sha256": {
+    "protocol.json": "3711491e7071df00dfbf2cc49a28bfcc9b4175ed138139dab812cf16eeea342d",
+    "native_receipt.json": "88b74a38baeb15b38c588d29c60135d799d714dd08eba12f07e026a6f7eeb2e1",
+    "metrics.json": "42794133e8f3b64a20410c2b6ed941467dc9d9ac550b23472cd32aae058e2d67",
+    "predictions.json.gz": "cbd631a1e361bdec28db6b59c36e1c96bb230bec78367523ee622481b60f38c2",
+    "cohort_manifest.json.gz": "e3d002c6dd00a231a8bc2e88afbb8fb290497a0430853f0ca5135d1b68f39ef1",
+    "timing/protocol.json": "1cfcfb5094f14d9b5ef055ee984e7d131b46c2c8bc1dac5723f23974f373dfc4",
+    "timing/summary.json": "5bfc85a6609e8a7b1ee5c43e982fc641b87bcaea103b8e739a02cb27d7284f8a",
+    "jetson/dark_ablation/summarize.py": "9140aa2e8dc762637e6c37a4c9108f59d795f915b7531e48dfd8a639824eeb53",
+    "ir_fusion_denoise/metrics.py": "f7ca1f0658ea7a67816a880512618fafe3357f47eec2a7a2a1fe98da61a70058"
+  },
+  "raw_timing_trial_sha256": {
+    "trial_0_full.json.gz": "6a77a66e94bff85602d94b345187867138e73fe9e8d780247febe6bc05157050",
+    "trial_1_restricted.json.gz": "0ef6f42c54714f83b6ece779a5f09c29dddbad5485078ef20969f31f54f40e87",
+    "trial_2_restricted.json.gz": "505cc09698f8fe7941e17407fc17b9c542116824bab5144951b4cc991dc257b3",
+    "trial_3_full.json.gz": "c0a4d4bb1948301eff7a4cd17fbeca886809b5dec7002acb546a729113dce0c5",
+    "trial_4_full.json.gz": "149e702170844666d215bcda5b2f350c7af071879b459abeb826caf127b80d1c",
+    "trial_5_restricted.json.gz": "f1430162bc1f319269da5a682da2b124305f9e2e0a11f691d30dcce3a2409db9"
+  }
+}

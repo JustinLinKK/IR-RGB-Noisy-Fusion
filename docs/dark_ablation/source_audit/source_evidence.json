@@ -1,0 +1,315 @@
+{
+  "id": "video_2026-12-05_18-55-19_777616__f0000495__fruit_black_v9__context_v9",
+  "source_recording": "video_2026-12-05_18-55-19_777616",
+  "source_container_sha256": {
+    "rgb_raw.avi": "edc3d1681051be7db55f254f59f8eb3a321760dc6856d068f300a491504214b5",
+    "ir_raw.avi": "58cd5aaf1f518b0bd8cc5159faa6f192dae1156d14f5aba876d5ae4e71367670",
+    "recording.json": "aea4b392f8b00dfdd894c52473dae527b85957445181e7bcd996ddba579bc9dc",
+    "frame_times.csv": "7eaf3c3b289e2bb6eedfbb19f2a5153d90ef71b47b33fa1c79fcfc18fa391090"
+  },
+  "decoded_frame": 495,
+  "raw_frame_layout": "OpenCV BGR uint8 720x1280x3, row-major, no headers; both sensors decoded without resizing",
+  "raw_bgr_frame_sha256": {
+    "rgb": "015d978b72a9b5bb6695964c5fb5a443d8d03652b1437b4878041d008c222cd6",
+    "ir": "896b824ee65739ff403973e11023aa30e163d88acf3416cb8306edb6bd979732"
+  },
+  "timing": {
+    "frame": "495",
+    "video_time_s": "49.5",
+    "elapsed_s": "49.500454799999716",
+    "rgb_arrival_s": "4874.6050606",
+    "ir_arrival_s": "4874.5599332",
+    "rgb_sequence": "4692",
+    "ir_sequence": "4714",
+    "arrival_gap_ms": "45.12739999972837",
+    "repeated_pair": "False",
+    "reliable_fraction": ""
+  },
+  "source_class": "orange",
+  "class_evidence": "The specimen and scene metadata identify orange. Frame 495 of the paired visible camera shows a round orange-colored fruit on the checkerboard and a separate red apple behind the table. This supports the recorded class. The synthetic dark benchmark replaces the bright source RGB with zeros.",
+  "review_status": "not_reviewed_by_human",
+  "gallery_display": {
+    "rgb_evidence_crop_xywh": [
+      449,
+      493,
+      294,
+      227
+    ],
+    "ir_evidence_crop_xywh": [
+      502,
+      510,
+      224,
+      173
+    ],
+    "crop_display_interpolation": "nearest",
+    "brightness_or_color_adjustment": false,
+    "gt_box_xyxy_native": [
+      86,
+      63,
+      139,
+      108
+    ]
+  },
+  "input_provenance": {
+    "ir_bgr_to_grayscale": "OpenCV COLOR_BGR2GRAY",
+    "raw_ir_crop_xywh": [
+      502,
+      510,
+      224,
+      173
+    ],
+    "ir_native_shape_hw": [
+      173,
+      224
+    ],
+    "source_ir_crop_gray_pixel_sha256": "571702a6b980f784db4f3ad214575faf7768b334e42218c93357673bc4a5636a",
+    "released_ir_pixel_sha256": "571702a6b980f784db4f3ad214575faf7768b334e42218c93357673bc4a5636a",
+    "released_ir_png_sha256": "1fbb3ea3cca7c1ade7706321f2c559959d83801e7546487ddd7340436024c4f6",
+    "compared_pixels": 38752,
+    "unequal_pixels": 0,
+    "maximum_absolute_difference": 0,
+    "released_rgb_png_sha256": "532ddcdb0506b1555bd6adf97065c7363e270690f9ad2b9bb1430d1e2a6453c5",
+    "released_rgb_unique_values": [
+      0
+    ],
+    "reference_png_sha256": "faeda4624ad6d608080963f8bc34261e9089d2f3eb37fafbb9d31e9b6a8072ab"
+  },
+  "partition": "evaluation",
+  "source_group": "src_2f004de59f78259ec3ae",
+  "recording_group": "20261205_orange_bright",
+  "specimen_group": "20261205_orange",
+  "capture_origin": "bright",
+  "frozen_record_sha256": "eb0dba8fb710b58653eb96364451df9922bb6f6e990d48f2b7495d2ede65d13e",
+  "prediction_display_threshold": 0.25,
+  "retained_detections": [
+    {
+      "method": "classical",
+      "noise_case": "original",
+      "detections": [
+        {
+          "class_name": "orange",
+          "confidence": 0.451416015625,
+          "box_xyxy": [
+            85.2249984741211,
+            62.642459869384766,
+            140.0,
+            108.21255493164062
+          ],
+          "gt_iou": 0.9554897895250687
+        },
+        {
+          "class_name": "apple",
+          "confidence": 0.34521484375,
+          "box_xyxy": [
+            85.3125,
+            62.37981033325195,
+            140.08749389648438,
+            108.21255493164062
+          ],
+          "gt_iou": 0.9500143835148905
+        }
+      ]
+    },
+    {
+      "method": "original_dvn",
+      "noise_case": "original",
+      "detections": []
+    },
+    {
+      "method": "proposed",
+      "noise_case": "original",
+      "detections": [
+        {
+          "class_name": "apple",
+          "confidence": 0.69580078125,
+          "box_xyxy": [
+            85.26874542236328,
+            62.59868621826172,
+            140.1750030517578,
+            108.125
+          ],
+          "gt_iou": 0.9541223133600742
+        }
+      ]
+    },
+    {
+      "method": "classical",
+      "noise_case": "rgb_noisy",
+      "detections": [
+        {
+          "class_name": "apple",
+          "confidence": 0.7431640625,
+          "box_xyxy": [
+            85.53125,
+            62.642459869384766,
+            139.8249969482422,
+            108.21255493164062
+          ],
+          "gt_iou": 0.963959159589589
+        }
+      ]
+    },
+    {
+      "method": "original_dvn",
+      "noise_case": "rgb_noisy",
+      "detections": []
+    },
+    {
+      "method": "proposed",
+      "noise_case": "rgb_noisy",
+      "detections": [
+        {
+          "class_name": "apple",
+          "confidence": 0.822265625,
+          "box_xyxy": [
+            85.1812515258789,
+            62.8613395690918,
+            139.8249969482422,
+            108.56275939941406
+          ],
+          "gt_iou": 0.9550326765853895
+        }
+      ]
+    },
+    {
+      "method": "classical",
+      "noise_case": "ir_noisy",
+      "detections": [
+        {
+          "class_name": "apple",
+          "confidence": 0.439697265625,
+          "box_xyxy": [
+            85.0062484741211,
+            62.33603286743164,
+            140.34999084472656,
+            108.38765716552734
+          ],
+          "gt_iou": 0.9357824746666648
+        },
+        {
+          "class_name": "orange",
+          "confidence": 0.390380859375,
+          "box_xyxy": [
+            85.04999542236328,
+            62.46736145019531,
+            140.34999084472656,
+            108.38765716552734
+          ],
+          "gt_iou": 0.9392011417826686
+        }
+      ]
+    },
+    {
+      "method": "original_dvn",
+      "noise_case": "ir_noisy",
+      "detections": []
+    },
+    {
+      "method": "proposed",
+      "noise_case": "ir_noisy",
+      "detections": [
+        {
+          "class_name": "apple",
+          "confidence": 0.75634765625,
+          "box_xyxy": [
+            84.91874694824219,
+            62.46736145019531,
+            140.52499389648438,
+            109.08805847167969
+          ],
+          "gt_iou": 0.9199962073174591
+        }
+      ]
+    },
+    {
+      "method": "classical",
+      "noise_case": "both_noisy",
+      "detections": [
+        {
+          "class_name": "apple",
+          "confidence": 0.71240234375,
+          "box_xyxy": [
+            85.3125,
+            62.423583984375,
+            140.08749389648438,
+            108.47520446777344
+          ],
+          "gt_iou": 0.9454991191923509
+        }
+      ]
+    },
+    {
+      "method": "original_dvn",
+      "noise_case": "both_noisy",
+      "detections": []
+    },
+    {
+      "method": "proposed",
+      "noise_case": "both_noisy",
+      "detections": [
+        {
+          "class_name": "apple",
+          "confidence": 0.79443359375,
+          "box_xyxy": [
+            84.875,
+            62.642459869384766,
+            140.0,
+            109.2631607055664
+          ],
+          "gt_iou": 0.9280277933718107
+        }
+      ]
+    },
+    {
+      "method": "postech_reference",
+      "noise_case": "original",
+      "detections": [
+        {
+          "class_name": "apple",
+          "confidence": 0.57958984375,
+          "box_xyxy": [
+            85.2249984741211,
+            62.204708099365234,
+            140.1750030517578,
+            108.38765716552734
+          ],
+          "gt_iou": 0.9398076775839862
+        }
+      ]
+    }
+  ],
+  "native_crops": {
+    "source_rgb_context.png": {
+      "crop_xywh": [
+        449,
+        493,
+        294,
+        227
+      ],
+      "native_shape_hwc": [
+        227,
+        294,
+        3
+      ],
+      "file_sha256": "b568057fb5e3c07c502a32c57ebea59cfe73d9e1b0a84a0f8612b611cb3e152b",
+      "decoded_bgr_uint8_row_major_sha256": "07bfc17d6df3e8ea782cc26376a1dd37b5576a0ea5fe89aee21e3e9787086296"
+    },
+    "source_ir_color_crop.png": {
+      "crop_xywh": [
+        502,
+        510,
+        224,
+        173
+      ],
+      "native_shape_hwc": [
+        173,
+        224,
+        3
+      ],
+      "file_sha256": "27580ccedf4163adead0f079656c365a10cc3c200ecc01a1b32a555bd25b02e6",
+      "decoded_bgr_uint8_row_major_sha256": "e108d117d916edef057878691a2cd41b1cdeb360be8575a2bce64d15166473f4"
+    }
+  },
+  "reproduction_script": "reproduce_source_crops.py",
+  "opencv_version": "4.11.0"
+}

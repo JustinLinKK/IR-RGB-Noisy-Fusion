@@ -1,0 +1,533 @@
+{
+  "selection": "first SHA256(dark-ablation-gallery-v1|id) ascending within each retained class",
+  "selected_ids": {
+    "apple": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+    "banana": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9"
+  },
+  "head_mode": "fixed apple/banana output restriction",
+  "prediction_threshold": 0.25,
+  "entries": [
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "original",
+      "method": "postech_clean_reference",
+      "image": "gallery/apple/original/postech_clean_reference.png",
+      "image_sha256": "626805b8648620ed85a6a9414b2df851358f1bca7a1a79704a522403439ddd72",
+      "head_mode": "GT",
+      "boxes": [
+        {
+          "class_id": 0,
+          "bbox": [
+            82,
+            54,
+            143,
+            115
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "original",
+      "method": "original_dvn",
+      "image": "gallery/apple/original/original_dvn.png",
+      "image_sha256": "95aef749f8f7ae38ed261550a37943577b3111c4ac71b996621cc22096c31ace",
+      "head_mode": "restricted",
+      "boxes": []
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "original",
+      "method": "classical",
+      "image": "gallery/apple/original/classical.png",
+      "image_sha256": "3998648cc61ec21aec7ec6f2cd774a1d1649bf3e9d35b0e1eb47a70bfc249bb6",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 0,
+          "score": 0.422607421875,
+          "bbox": [
+            81.0687484741211,
+            51.8299560546875,
+            144.02499389648438,
+            115.21659088134766
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "original",
+      "method": "proposed",
+      "image": "gallery/apple/original/proposed.png",
+      "image_sha256": "fc360b09aab42bf29e66a96da93a118cea518fa483da4230630bd417c3b991b0",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 0,
+          "score": 0.72509765625,
+          "bbox": [
+            80.9375,
+            52.35525894165039,
+            143.9375,
+            115.04148864746094
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "original",
+      "method": "postech_clean_reference",
+      "image": "gallery/banana/original/postech_clean_reference.png",
+      "image_sha256": "8488d57073a0207d5b0c99b0c8c8fae38a5a0e36473f5a949ea48cc0b602e167",
+      "head_mode": "GT",
+      "boxes": [
+        {
+          "class_id": 2,
+          "bbox": [
+            104,
+            67,
+            268,
+            148
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "original",
+      "method": "original_dvn",
+      "image": "gallery/banana/original/original_dvn.png",
+      "image_sha256": "7940908d6e00b024285afe33b8304eaab31d147e2bc6fb2e247d8c56d9c6a705",
+      "head_mode": "restricted",
+      "boxes": []
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "original",
+      "method": "classical",
+      "image": "gallery/banana/original/classical.png",
+      "image_sha256": "94a85608b47fc58125f7228f9cb68a33e56aed70421fd3c4f3829d5ede4ccd53",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 2,
+          "score": 0.79931640625,
+          "bbox": [
+            99.7787094116211,
+            66.65131378173828,
+            270.71405029296875,
+            152.26315307617188
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "original",
+      "method": "proposed",
+      "image": "gallery/banana/original/proposed.png",
+      "image_sha256": "46be758cd705e6cf3f825775f5445c4d58b08d16c37219b9f89675389efd4318",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 2,
+          "score": 0.75341796875,
+          "bbox": [
+            99.70624542236328,
+            65.34868621826172,
+            270.71405029296875,
+            152.26315307617188
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "rgb_noisy",
+      "method": "postech_clean_reference",
+      "image": "gallery/apple/rgb_noisy/postech_clean_reference.png",
+      "image_sha256": "626805b8648620ed85a6a9414b2df851358f1bca7a1a79704a522403439ddd72",
+      "head_mode": "GT",
+      "boxes": [
+        {
+          "class_id": 0,
+          "bbox": [
+            82,
+            54,
+            143,
+            115
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "rgb_noisy",
+      "method": "original_dvn",
+      "image": "gallery/apple/rgb_noisy/original_dvn.png",
+      "image_sha256": "7328a46be6b8d0e57c4eb2caed21a5263cd171d70567bbd9057da2b94a02a091",
+      "head_mode": "restricted",
+      "boxes": []
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "rgb_noisy",
+      "method": "classical",
+      "image": "gallery/apple/rgb_noisy/classical.png",
+      "image_sha256": "1a4526208b2eed3c51eb5e7300ae1ca906eb8ca72504ef2df374181cdd018701",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 0,
+          "score": 0.8408203125,
+          "bbox": [
+            81.0250015258789,
+            52.136383056640625,
+            143.84999084472656,
+            115.21659088134766
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "rgb_noisy",
+      "method": "proposed",
+      "image": "gallery/apple/rgb_noisy/proposed.png",
+      "image_sha256": "b520f3c58e7415a4c42829b22b3c6af1d3146690009a5f2f64f1e040dd661721",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 0,
+          "score": 0.83984375,
+          "bbox": [
+            81.0250015258789,
+            52.311485290527344,
+            143.84999084472656,
+            115.04148864746094
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "rgb_noisy",
+      "method": "postech_clean_reference",
+      "image": "gallery/banana/rgb_noisy/postech_clean_reference.png",
+      "image_sha256": "8488d57073a0207d5b0c99b0c8c8fae38a5a0e36473f5a949ea48cc0b602e167",
+      "head_mode": "GT",
+      "boxes": [
+        {
+          "class_id": 2,
+          "bbox": [
+            104,
+            67,
+            268,
+            148
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "rgb_noisy",
+      "method": "original_dvn",
+      "image": "gallery/banana/rgb_noisy/original_dvn.png",
+      "image_sha256": "764dd2a86919bfe003f23eec3b53fe4b19ce768f56993662cd0c86f0c1ff6308",
+      "head_mode": "restricted",
+      "boxes": []
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "rgb_noisy",
+      "method": "classical",
+      "image": "gallery/banana/rgb_noisy/classical.png",
+      "image_sha256": "f7b379eb17a031803a29f413ed9b99d066b206e7ba30ec9532ead0d97b683af3",
+      "head_mode": "restricted",
+      "boxes": []
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "rgb_noisy",
+      "method": "proposed",
+      "image": "gallery/banana/rgb_noisy/proposed.png",
+      "image_sha256": "2c29d17b6f9927f357c16a54a0f43818707762862f5bafb29d321f9f32f84083",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 2,
+          "score": 0.5927734375,
+          "bbox": [
+            98.83671569824219,
+            62.81578826904297,
+            270.71405029296875,
+            151.6842041015625
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "ir_noisy",
+      "method": "postech_clean_reference",
+      "image": "gallery/apple/ir_noisy/postech_clean_reference.png",
+      "image_sha256": "626805b8648620ed85a6a9414b2df851358f1bca7a1a79704a522403439ddd72",
+      "head_mode": "GT",
+      "boxes": [
+        {
+          "class_id": 0,
+          "bbox": [
+            82,
+            54,
+            143,
+            115
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "ir_noisy",
+      "method": "original_dvn",
+      "image": "gallery/apple/ir_noisy/original_dvn.png",
+      "image_sha256": "3f9a10685eee8417a73ac6e06fec82429d9d07d37637f8ca3f67438db6183879",
+      "head_mode": "restricted",
+      "boxes": []
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "ir_noisy",
+      "method": "classical",
+      "image": "gallery/apple/ir_noisy/classical.png",
+      "image_sha256": "ef5416d255d7321dd7171b90f2aae812ba945212e65b55302250992439918a82",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 0,
+          "score": 0.84814453125,
+          "bbox": [
+            80.32499694824219,
+            51.8299560546875,
+            144.1999969482422,
+            115.5667953491211
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "ir_noisy",
+      "method": "proposed",
+      "image": "gallery/apple/ir_noisy/proposed.png",
+      "image_sha256": "6c9620bff70495af4f5784c8042d4b0c3d0dfe9e243096c338594bf8982bd317",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 0,
+          "score": 0.8232421875,
+          "bbox": [
+            80.23749542236328,
+            52.53036117553711,
+            144.28749084472656,
+            115.5667953491211
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "ir_noisy",
+      "method": "postech_clean_reference",
+      "image": "gallery/banana/ir_noisy/postech_clean_reference.png",
+      "image_sha256": "8488d57073a0207d5b0c99b0c8c8fae38a5a0e36473f5a949ea48cc0b602e167",
+      "head_mode": "GT",
+      "boxes": [
+        {
+          "class_id": 2,
+          "bbox": [
+            104,
+            67,
+            268,
+            148
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "ir_noisy",
+      "method": "original_dvn",
+      "image": "gallery/banana/ir_noisy/original_dvn.png",
+      "image_sha256": "22b829633cee6dddfe70a2eef84ed46a47f1458565f5dcd51d3286e402794942",
+      "head_mode": "restricted",
+      "boxes": []
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "ir_noisy",
+      "method": "classical",
+      "image": "gallery/banana/ir_noisy/classical.png",
+      "image_sha256": "7df5d0da3fbea3dfdfb1f733e1d102c4648d1c4179765a57ce404398291623ec",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 2,
+          "score": 0.7919921875,
+          "bbox": [
+            99.0541000366211,
+            68.75,
+            270.1343688964844,
+            152.11842346191406
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "ir_noisy",
+      "method": "proposed",
+      "image": "gallery/banana/ir_noisy/proposed.png",
+      "image_sha256": "f1dc0a0152c256aee35d7ab9538409c1275804e1f30eb23d1e1135e778d1fc99",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 2,
+          "score": 0.56591796875,
+          "bbox": [
+            100.64823913574219,
+            62.52631378173828,
+            271.00390625,
+            151.3947296142578
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "both_noisy",
+      "method": "postech_clean_reference",
+      "image": "gallery/apple/both_noisy/postech_clean_reference.png",
+      "image_sha256": "626805b8648620ed85a6a9414b2df851358f1bca7a1a79704a522403439ddd72",
+      "head_mode": "GT",
+      "boxes": [
+        {
+          "class_id": 0,
+          "bbox": [
+            82,
+            54,
+            143,
+            115
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "both_noisy",
+      "method": "original_dvn",
+      "image": "gallery/apple/both_noisy/original_dvn.png",
+      "image_sha256": "b2aa3a8828184f2eb27317226d87b87c01351d82e21cebd8b03ec9467eaf95ed",
+      "head_mode": "restricted",
+      "boxes": []
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "both_noisy",
+      "method": "classical",
+      "image": "gallery/apple/both_noisy/classical.png",
+      "image_sha256": "644c22e30c1c3646bf78b3a9a9c98fe472dc392d4cb07b93da0f112d51c1f3d2",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 0,
+          "score": 0.85888671875,
+          "bbox": [
+            80.98124694824219,
+            52.3990364074707,
+            144.02499389648438,
+            115.39169311523438
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+      "case": "both_noisy",
+      "method": "proposed",
+      "image": "gallery/apple/both_noisy/proposed.png",
+      "image_sha256": "e6192e0c90fa108cebb436eea22239d62ef3be5f3bc2f32510eea7ceeff24c5c",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 0,
+          "score": 0.81396484375,
+          "bbox": [
+            80.5,
+            52.53036117553711,
+            144.1999969482422,
+            115.74189758300781
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "both_noisy",
+      "method": "postech_clean_reference",
+      "image": "gallery/banana/both_noisy/postech_clean_reference.png",
+      "image_sha256": "8488d57073a0207d5b0c99b0c8c8fae38a5a0e36473f5a949ea48cc0b602e167",
+      "head_mode": "GT",
+      "boxes": [
+        {
+          "class_id": 2,
+          "bbox": [
+            104,
+            67,
+            268,
+            148
+          ]
+        }
+      ]
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "both_noisy",
+      "method": "original_dvn",
+      "image": "gallery/banana/both_noisy/original_dvn.png",
+      "image_sha256": "9b9f38fc9c51e6dd0d7805339679e0aa244195e0f113a15dcbabc3900d3e0edf",
+      "head_mode": "restricted",
+      "boxes": []
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "both_noisy",
+      "method": "classical",
+      "image": "gallery/banana/both_noisy/classical.png",
+      "image_sha256": "b0f30db888345cb31bf60b16b1314d39cb450cb84cb4e11840fb3e604a334fce",
+      "head_mode": "restricted",
+      "boxes": []
+    },
+    {
+      "id": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9",
+      "case": "both_noisy",
+      "method": "proposed",
+      "image": "gallery/banana/both_noisy/proposed.png",
+      "image_sha256": "05a82620e341632e78cbab5a164d441692befab509294ed5e0bf5963ed4a4ac6",
+      "head_mode": "restricted",
+      "boxes": [
+        {
+          "class_id": 2,
+          "score": 0.418701171875,
+          "bbox": [
+            99.70624542236328,
+            61.15131378173828,
+            271.2937316894531,
+            154.86842346191406
+          ]
+        }
+      ]
+    }
+  ]
+}

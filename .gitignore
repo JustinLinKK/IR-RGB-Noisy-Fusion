@@ -28,3 +28,6 @@ results/frozen/ablation_own/
 results/frozen/ablation_public/
 *training_smoke*/
 *private*/
+dark_inputs/
+dark_work/
+dark_rescore/

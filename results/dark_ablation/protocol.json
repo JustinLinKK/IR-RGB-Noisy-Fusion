@@ -1,0 +1,150 @@
+{
+  "weights": {
+    "proposed": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+    "original_dvn": "e9878fd9bad8e916ecfc2f91a25c13e8770f6fa61e93324a291e3bfc2347bc01",
+    "detector": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f"
+  },
+  "engines": {
+    "fusion_source_sha256": "a071a5227522628abea6c3b3c6a33c431ce5944b9f83fdbea6f5ab28b410d546",
+    "backend": "trt",
+    "gpu_handoff": true,
+    "fusion_artifact_sha256": "0761b3f9da419e052e80df2108f8aa4a94515856188fa5bb9297999e3681a50c",
+    "detector_artifact_sha256": "1fedeb61f43b359d8c344bbafd0811026636df815555ef9347a0677e17a432e9",
+    "detector_source_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f"
+  },
+  "condition": "no_light",
+  "partition": "evaluation",
+  "methods": [
+    "proposed",
+    "original_dvn",
+    "classical",
+    "ir_only",
+    "postech_clean_reference"
+  ],
+  "noise_cases": [
+    "original",
+    "rgb_noisy",
+    "ir_noisy",
+    "both_noisy"
+  ],
+  "manifest_sha256": "cf5879f59c1460ec6e6d850ae76efd19fef99057ac90180999a74b64cb53f93f",
+  "source_counts": {
+    "apple": 50,
+    "banana": 45,
+    "orange": 17
+  },
+  "gallery_ids": {
+    "apple": "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9",
+    "banana": "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9"
+  },
+  "gallery_selection": "first SHA256(dark-ablation-gallery-v1|id) ascending within each retained class",
+  "native_detector": "frozen PyTorch FP16; stock square 640 letterbox; one shared head per method/input",
+  "arms": {
+    "A_all_3": [
+      "all",
+      "full"
+    ],
+    "B_retained_3": [
+      "retained",
+      "full"
+    ],
+    "C_retained_2": [
+      "retained",
+      "restricted"
+    ]
+  },
+  "retained_source_classes": [
+    "apple",
+    "banana"
+  ],
+  "restricted_output_ids": [
+    0,
+    2
+  ],
+  "suppressed_channel_index": 5,
+  "renormalize": false,
+  "nms": {
+    "score_floor": 0.001,
+    "iou": 0.7,
+    "class_aware": true,
+    "multi_label": false,
+    "max_det": 300
+  },
+  "metrics": "release score-ranked 101-point AP over supported GT classes, per-image top 100; confidence .25, IoU .50; release ignore regions",
+  "localization": "score-ranked class-independent one-to-one matching at IoU .50 and score .25; confusion matrix includes missed/background; same release ignore semantics and top 100",
+  "timing": {
+    "geometry": "640x480",
+    "workload": "all retained 95 x 4 cases",
+    "engine": "final proposed + FP16 detector",
+    "batch": 1,
+    "order": "shuffle seed dark-ablation-timing-v1, cycle to completion",
+    "arm_order": [
+      "full",
+      "restricted",
+      "restricted",
+      "full",
+      "full",
+      "restricted"
+    ],
+    "warmup": 8,
+    "minimum_seconds_per_trial": 60,
+    "trials_per_arm": 3,
+    "schedule": "bounded one-frame CPU lookahead"
+  },
+  "clean_control": "POSTECH reference read once per source; duplicated detections for each noise case",
+  "dependencies": {
+    "ir_fusion_denoise/__init__.py": "114ed121c5485d1ddfc03b76cbcf6049ce6799d9dd91a7c47c683c91ef12cdfa",
+    "ir_fusion_denoise/backbone.py": "a488049191c8a7fb9acdcef0ba4df8c72ce013a441ef8cca922691cbc5d5b16c",
+    "ir_fusion_denoise/baselines.py": "48df2cedad6dd805929325589fe6944fa68764a0abf1265842bb65d52baf3fb3",
+    "ir_fusion_denoise/evaluate.py": "cf8bd9724bb177c271b5f8c2240bb9f25a9a25febdaa4e8c9c164c0f1d1f1f23",
+    "ir_fusion_denoise/io.py": "e1c4b01ebfed18210e3644119e22ab661c28f8cd3566bdfd5042d6b3b2cdf4ef",
+    "ir_fusion_denoise/metrics.py": "f7ca1f0658ea7a67816a880512618fafe3357f47eec2a7a2a1fe98da61a70058",
+    "ir_fusion_denoise/model.py": "275ec907d8c55cfcdf85850b79b56c9b5cb1edc7566db375221a754aae65380c",
+    "ir_fusion_denoise/noise.py": "270ddfeaf65b1a71bef6bfb0c61c77e4fecee786b7626bd25f0532a072306df1",
+    "ir_fusion_denoise/predict.py": "677f994cfce408f19759d50d5b47f89a97e83bd72f8eed752b579683110a4ded",
+    "ir_fusion_denoise/score.py": "e7607a1dbd785df23cce22e11dd57777c0b6c77f0059122e4db8379c7ac0e4bf",
+    "ir_fusion_denoise/teacher.py": "b37a3e58fc498ffa732290afc7c4dda3e901be4932498d6845fa1eb75bb65b52",
+    "jetson/benchmark.py": "85295b0c39d127b115cf92c5368d939b35083b2c6bc382b879ddfe7748633577",
+    "jetson/check_environment.py": "3015d32226c3c71f835fe419720d60f8641e753d04f0a9b946568dbb258b3680",
+    "jetson/compare_detector.py": "3695eb582a2706da2454935afc6cf2d05f221f1ac01b98f45c178f71abdabd02",
+    "jetson/compare_release.py": "ef6443c5121793055804b4e99b610f6d681592036882fa993e9ab3dea98a91f2",
+    "jetson/deploy.py": "55c6354d88961b8c0b72ac5fbf0bc50f491cf412869335a852f05da8f5e8e1c9",
+    "jetson/deployment.py": "19ddea2410d8cb947d4a728653aa7efeccfbd79b630c66bb2e826134a0872694",
+    "jetson/detector_engine.py": "119c11bb52d931e03d5156c3202271ca4399fe142875f3ad79357498ca16db17",
+    "jetson/engine.py": "568d72007cdec119d81575c76cda86f6edd3dbe40d1f71c02c92acdeb0a7b844",
+    "jetson/export_detector.py": "7b8c35ed594ff708dcc2c98e78e643124d4970b0e665fb1bddc80c4f0125a66c",
+    "jetson/export_fusion.py": "b7f19a7ed77dfe173a2831caf49a3c0fc4ff743158a5eb64e93e6e17494b1224",
+    "jetson/handoff.py": "4686ccfda07c179ba754a8c0ea3d7f7621e293c9fa7e810596adf3c9d878e145",
+    "jetson/hardware.py": "8d21baf958bad74c95888defba37671d322bd2664873a67f6e23285206fbb2b5",
+    "jetson/prepare.py": "991af42d428abb4be74927276bb92091937e6832e02c1b040bb8aab6f83450d0",
+    "jetson/qualify.py": "45c0806b51f81e0f4004664d0645df17746a240e90b49eae8bb7f41801660e5d",
+    "jetson/quality.py": "a2af0c24545e3e46424c5c7887dc478ca4cb4270aee8aadac97ec78422b26aac",
+    "jetson/replay.py": "e089a1d2dbd25258160bfbc81c5a7a9d6327687beee56ad65e9efee266cdd1cf",
+    "jetson/summarize.py": "aaeb342ea0822658f1cef907a6f77d595013fe25f3e129e0495e2b7b8a0ffadc",
+    "jetson/verify_handoff.py": "dc61e069aedaf72e7d66e07d21ff7d8324a9a21a4f84e320d665bfcef311f8b2",
+    "assets/vendor/dvn/model/Model_RGB_NIR_Fusion.py": "904d616b906867bb938d63e04fe1b73e7b5e1e3c147ec9d7b363c55ea71cc27e",
+    "assets/vendor/dvn/model/Model_RGB_NIR_Recons.py": "7ee246c1c4c494c452c79020f2383713e0e3f863bc3fd49cd7eef9afd223954f",
+    "assets/vendor/dvn/model/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "assets/vendor/dvn/model/basic_ops.py": "f9e98d8b6bd6ba035581cfff2e599ab80d85e45be41fd065ae4bf66d15ce86e5",
+    "assets/vendor/dvn/model/basic_ops_pretrain.py": "ccd06447d8f9dc0ef8bc4ba821fa3cf973b199ffe37d2d3cab5ea673b97ad110",
+    "assets/vendor/dvn/model/get_model.py": "24149d7c3878e497d0944c6de55242f4d7a54724c14bbe130b24fcd9c6f17379"
+  },
+  "detector_dependency_sha256": {
+    "ultralytics.utils.nms": "eacb46aaa66989a6525b9533a93aa5f21439a7d723f1da338dc4834597313e91",
+    "ultralytics.utils.ops": "50267c27f8364c3c895b78986c7006b72d9c26d273ccd422cba5776d26c29039",
+    "ultralytics.engine.predictor": "0882a92bda9f92d124301a2c9a2a75785fe426d7f43328e2363c7886d7600a02",
+    "ultralytics.models.yolo.detect.predict": "8a8339bc68f8a8f2b00983afc0b7829e1ed03ee37d9ce46a1397a2e00bb38e11"
+  },
+  "packages": {
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "ultralytics": "8.4.211",
+    "numpy": "1.26.4"
+  },
+  "experiment_sources": {
+    "common.py": "a796a9fed91ebaa86ebf1da937baaabdb8e516cdc5334f6bf3510b7f5fbb622f",
+    "head.py": "633a933b201ac7f5f73f45ee76a7a0ae7e6d1355bca1a2c6f1a43b79cf3e03eb",
+    "native.py": "9405945d6d5c1be53f38ff64d1605289ce921cca80c5d5d345faa6cf30a12d68",
+    "prepare.py": "039cbe1a0ae079e17c427afcf037b7eabd9bc883f8b4658627be727ff855608e"
+  }
+}

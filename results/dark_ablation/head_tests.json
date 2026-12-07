@@ -1,0 +1,12 @@
+{
+  "initial_head_unchanged": true,
+  "coordinates_and_allowed_scores_preserved": true,
+  "orange_winners_can_recover_as_apple_or_banana": true,
+  "orange_only_anchor_dropped": true,
+  "postprocess_inputs": [
+    "head tensor",
+    "detector shape",
+    "output shape",
+    "fixed mode"
+  ]
+}

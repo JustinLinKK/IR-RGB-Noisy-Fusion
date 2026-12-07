@@ -122,3 +122,7 @@ python scripts/export_five_images.py --source public --id PUBLIC_SAMPLE_ID --out
 Teacher inputs retain their stored lighting: dim remains dim, black remains black. The adapter duplicates the same pair into a batch of two, resets cached padding, pads right/bottom to multiples of 32 and crops to native size; this accommodates the upstream global branch and does not fabricate a stereo capture. All four corruption cases use the same fixed pseudo-reference.
 
 Each sample has five logical images: clean RGB, noisy RGB, clean IR, noisy IR and teacher fusion. They form **four input pairs**, not five independent pairs. The released display-domain corruption model rounds onto the 8-bit intensity lattice and returns normalized float32 arrays. PNG export and decode preserve those sensor-input values exactly. Fused model outputs are evaluated as float arrays; display PNGs quantize the fused outputs. POSTECH targets are model-generated pseudo-references, not physical clean ground truth. Fruit boxes, validity masks, synthetic-condition labels, spectral limitations and correlated source families remain part of the experiment.
+
+## Supplementary dark-only class experiment
+
+[Apple/banana task, original orange audit, fresh Jetson metrics and reproduction](DARK_CLASS_ABLATION.md). This additional study leaves the primary three-class results unchanged.

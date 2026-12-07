@@ -25,5 +25,17 @@
   "jetson_verified": true,
   "jetson_summary_sha256": "eb48bcf04ff3471beeab924378d7e1d5578f7d6f9584072438bb24d370c518d6",
   "local_gpu_work_complete_utc": "2026-12-07T16:32:52Z",
-  "release_native_record_parity_verified": true
+  "release_native_record_parity_verified": true,
+  "supplementary_dark_class_ablation": {
+    "date": "2026-12-07",
+    "full_dark_images": 112,
+    "retained_images": 95,
+    "excluded_class": "orange",
+    "original_labels_unchanged": true,
+    "primary_scores_unchanged": true,
+    "checkpoints_unchanged": true,
+    "verified": true,
+    "protocol_sha256": "3711491e7071df00dfbf2cc49a28bfcc9b4175ed138139dab812cf16eeea342d",
+    "verification_sha256": "35b309afa77f336e68ad8a5b6ac224525163a7b73afc4b7ffc5ac26f55885067"
+  }
 }

@@ -54,6 +54,10 @@ The six source IDs were fixed before candidate validation, using prior-release r
 
 [PDF](nonfruit_both_noisy_lighting_grid.pdf)
 
+## Dark-orange classification failure
+
+The dark fruit row contains an orange, confirmed against original camera RGB frame 495. The model input remains constant-zero RGB plus captured IR. An apple prediction is a classification error, highlighted in red when its box overlaps the orange ground truth at IoU >= 0.5. Ground truth and predictions are unchanged. The separate dark-only apple/banana study removes orange from its stated evaluation population; it does not correct this orange or replace the original three-class scores. See [the dark-only study](../DARK_CLASS_ABLATION.md).
+
 ## Individual native-coordinate strips
 
 - [fruit_normal_original](fruit_normal_original.png)

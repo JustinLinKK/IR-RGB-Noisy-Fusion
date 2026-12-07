@@ -1,0 +1,1500 @@
+{
+  "subset": {
+    "condition": "no_light",
+    "content": "fruit"
+  },
+  "counting_unit": "Unique release image ID. source_groups deduplicates variants via configs/camera_split.jsonl.",
+  "split_manifest_sha256": "483f47fd9718b43959a9f75807b3ce6261424c20171a0e08372aa63dfbcaf327",
+  "partitions": [
+    "train",
+    "tune",
+    "evaluation",
+    "buffer_excluded",
+    "diagnostic_excluded"
+  ],
+  "counts": [
+    {
+      "class_name": "apple",
+      "partition": "train",
+      "images": 15,
+      "source_groups": 7,
+      "source_recordings": 2
+    },
+    {
+      "class_name": "apple",
+      "partition": "tune",
+      "images": 6,
+      "source_groups": 3,
+      "source_recordings": 1
+    },
+    {
+      "class_name": "apple",
+      "partition": "evaluation",
+      "images": 50,
+      "source_groups": 25,
+      "source_recordings": 3
+    },
+    {
+      "class_name": "apple",
+      "partition": "buffer_excluded",
+      "images": 4,
+      "source_groups": 2,
+      "source_recordings": 1
+    },
+    {
+      "class_name": "apple",
+      "partition": "diagnostic_excluded",
+      "images": 0,
+      "source_groups": 0,
+      "source_recordings": 0
+    },
+    {
+      "class_name": "apple",
+      "partition": "all",
+      "images": 75,
+      "source_groups": 37,
+      "source_recordings": 3
+    },
+    {
+      "class_name": "orange",
+      "partition": "train",
+      "images": 0,
+      "source_groups": 0,
+      "source_recordings": 0
+    },
+    {
+      "class_name": "orange",
+      "partition": "tune",
+      "images": 0,
+      "source_groups": 0,
+      "source_recordings": 0
+    },
+    {
+      "class_name": "orange",
+      "partition": "evaluation",
+      "images": 17,
+      "source_groups": 8,
+      "source_recordings": 2
+    },
+    {
+      "class_name": "orange",
+      "partition": "buffer_excluded",
+      "images": 0,
+      "source_groups": 0,
+      "source_recordings": 0
+    },
+    {
+      "class_name": "orange",
+      "partition": "diagnostic_excluded",
+      "images": 0,
+      "source_groups": 0,
+      "source_recordings": 0
+    },
+    {
+      "class_name": "orange",
+      "partition": "all",
+      "images": 17,
+      "source_groups": 8,
+      "source_recordings": 2
+    },
+    {
+      "class_name": "banana",
+      "partition": "train",
+      "images": 70,
+      "source_groups": 35,
+      "source_recordings": 4
+    },
+    {
+      "class_name": "banana",
+      "partition": "tune",
+      "images": 18,
+      "source_groups": 9,
+      "source_recordings": 4
+    },
+    {
+      "class_name": "banana",
+      "partition": "evaluation",
+      "images": 45,
+      "source_groups": 23,
+      "source_recordings": 4
+    },
+    {
+      "class_name": "banana",
+      "partition": "buffer_excluded",
+      "images": 13,
+      "source_groups": 7,
+      "source_recordings": 4
+    },
+    {
+      "class_name": "banana",
+      "partition": "diagnostic_excluded",
+      "images": 19,
+      "source_groups": 13,
+      "source_recordings": 3
+    },
+    {
+      "class_name": "banana",
+      "partition": "all",
+      "images": 165,
+      "source_groups": 87,
+      "source_recordings": 6
+    },
+    {
+      "class_name": "all",
+      "partition": "train",
+      "images": 85,
+      "source_groups": 42,
+      "source_recordings": 6
+    },
+    {
+      "class_name": "all",
+      "partition": "tune",
+      "images": 24,
+      "source_groups": 12,
+      "source_recordings": 5
+    },
+    {
+      "class_name": "all",
+      "partition": "evaluation",
+      "images": 112,
+      "source_groups": 56,
+      "source_recordings": 9
+    },
+    {
+      "class_name": "all",
+      "partition": "buffer_excluded",
+      "images": 17,
+      "source_groups": 9,
+      "source_recordings": 5
+    },
+    {
+      "class_name": "all",
+      "partition": "diagnostic_excluded",
+      "images": 19,
+      "source_groups": 13,
+      "source_recordings": 3
+    },
+    {
+      "class_name": "all",
+      "partition": "all",
+      "images": 257,
+      "source_groups": 132,
+      "source_recordings": 11
+    }
+  ],
+  "source_groups": [
+    {
+      "source_group": "src_00ee789e9ae0808492ba",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0001376__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0001376__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_060a14ec098c8954b869",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000885__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000885__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_0a18bb7239734d67f6d5",
+      "source_recording": "video_2026-12-05_18-55-19_777616",
+      "partition": "evaluation",
+      "class_name": "orange",
+      "image_ids": [
+        "video_2026-12-05_18-55-19_777616__f0000614__fruit_black_v8",
+        "video_2026-12-05_18-55-19_777616__f0000614__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_0cd1c5ef9dffd48acaa9",
+      "source_recording": "video_2026-12-05_19-39-09_583894",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_19-39-09_583894__f0000462__fruit_black_v9",
+        "video_2026-12-05_19-39-09_583894__f0000462__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_0d4015ba4f761d8f7234",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000261__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000261__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_0ed213c6a61bacb84697",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000188__fruit_black_v8",
+        "video_2026-11-29_18-52-48_635493__f0000188__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_0f9c4980ee5774b2e9e8",
+      "source_recording": "video_2026-12-05_19-44-30_628978",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-44-30_628978__f0000498__fruit_black_v8",
+        "video_2026-12-05_19-44-30_628978__f0000498__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_13ab7ebe78d4780689d8",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0001083__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0001083__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_15584e2861ece5d6a987",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000499__fruit_black_v8",
+        "video_2026-12-05_18-52-36_607096__f0000499__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_162f0b97d0e7f3b7179f",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0001088__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0001088__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_166548a7ba45e6b380ab",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000798__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0000798__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_1667b47b74f05236de71",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "tune",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000765__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000765__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_172616a0c51a85ee6ff7",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000207__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000207__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_1c8fa032cd980914b2d4",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000385__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000385__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_1f1318c34c286376d52d",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000597__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000597__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_216d7d82d4f192e60b1f",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "diagnostic_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000170__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000170__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_2358ee46c687191b86ef",
+      "source_recording": "video_2026-12-05_19-44-30_628978",
+      "partition": "buffer_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-44-30_628978__f0001065__fruit_black_v9",
+        "video_2026-12-05_19-44-30_628978__f0001065__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_2382a9f7d2fc33c959e0",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0001268__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0001268__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_271f17fb2bffb8a018ba",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000000__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000000__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_299e80253d061973d251",
+      "source_recording": "video_2026-11-29_18-00-53_971670",
+      "partition": "diagnostic_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-00-53_971670__f0000180__fruit_black_v6"
+      ]
+    },
+    {
+      "source_group": "src_2a0698c431a453f00273",
+      "source_recording": "video_2026-12-05_19-44-30_628978",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-44-30_628978__f0000575__fruit_black_v8",
+        "video_2026-12-05_19-44-30_628978__f0000575__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_2a10852469aead62665b",
+      "source_recording": "video_2026-12-05_19-36-37_888949",
+      "partition": "buffer_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-36-37_888949__f0001010__fruit_black_v8",
+        "video_2026-12-05_19-36-37_888949__f0001010__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_2a922f0b3dacb2ded5e9",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000192__fruit_black_v8",
+        "video_2026-11-29_18-52-48_635493__f0000192__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_2d8b3df464966e9ff423",
+      "source_recording": "video_2026-12-05_19-40-51_315755",
+      "partition": "evaluation",
+      "class_name": "orange",
+      "image_ids": [
+        "video_2026-12-05_19-40-51_315755__f0000759__fruit_black_v9",
+        "video_2026-12-05_19-40-51_315755__f0000759__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_2f004de59f78259ec3ae",
+      "source_recording": "video_2026-12-05_18-55-19_777616",
+      "partition": "evaluation",
+      "class_name": "orange",
+      "image_ids": [
+        "video_2026-12-05_18-55-19_777616__f0000495__fruit_black_v9",
+        "video_2026-12-05_18-55-19_777616__f0000495__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_31427ef9e05cd70ea81b",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000498__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000498__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_31deb17bbee802a1e3af",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000825__fruit_black_v8",
+        "video_2026-12-05_18-52-36_607096__f0000825__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_3451939046772ddbe0d9",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000555__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0000555__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_36077a5ee9bfaae69fd8",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0001200__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0001200__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_36dc9d979e84e501bde3",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "train",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000246__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0000246__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_38422108ed6a08b5d861",
+      "source_recording": "video_2026-12-05_18-55-19_777616",
+      "partition": "evaluation",
+      "class_name": "orange",
+      "image_ids": [
+        "video_2026-12-05_18-55-19_777616__f0000603__fruit_black_v9",
+        "video_2026-12-05_18-55-19_777616__f0000603__fruit_black_v9__context_v9",
+        "video_2026-12-05_18-55-19_777616__f0000603__fruit_black_v9__portrait_context_v9"
+      ]
+    },
+    {
+      "source_group": "src_38529ceb5c443b990142",
+      "source_recording": "video_2026-12-05_19-40-51_315755",
+      "partition": "evaluation",
+      "class_name": "orange",
+      "image_ids": [
+        "video_2026-12-05_19-40-51_315755__f0000557__fruit_black_v8",
+        "video_2026-12-05_19-40-51_315755__f0000557__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_38740e34c981750501fb",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "diagnostic_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000139__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000139__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_3adc5db1424829d593cf",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000420__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000420__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_3b5d06b242f57cb333a3",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "train",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000220__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0000220__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_3b9f170b7f04ad5f1148",
+      "source_recording": "video_2026-12-05_19-44-30_628978",
+      "partition": "buffer_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-44-30_628978__f0000957__fruit_black_v9",
+        "video_2026-12-05_19-44-30_628978__f0000957__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_3d4d58d9e611d920d1d4",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000591__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000591__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_3f37cecc3019eb010cdb",
+      "source_recording": "video_2026-12-05_19-39-09_583894",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_19-39-09_583894__f0000748__fruit_black_v9",
+        "video_2026-12-05_19-39-09_583894__f0000748__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_4016d64fa5264c82b934",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000066__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000066__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_40224e373da448d3507d",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "diagnostic_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000027__fruit_black_v8"
+      ]
+    },
+    {
+      "source_group": "src_43346e547f724ce33fa1",
+      "source_recording": "video_2026-12-05_19-36-37_888949",
+      "partition": "buffer_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-36-37_888949__f0001081__fruit_black_v8",
+        "video_2026-12-05_19-36-37_888949__f0001081__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_44336f6c0c00c1cfcfbd",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000609__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000609__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_45bfd0f13da9739432e1",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000525__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000525__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_48beb5bf47ec49c5f87e",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000167__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000167__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_4cc8b089bd1b539c6743",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0001530__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0001530__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_4eba8d30b08ff648f576",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000229__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000229__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_501dac0ad1eb5b5f49ad",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000660__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0000660__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_525520cad8db69632b62",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000855__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000855__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_52b0251a379976c3a8a7",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0001101__fruit_black_v8",
+        "video_2026-12-05_18-52-36_607096__f0001101__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_52f674781fce8ca708f5",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000380__no_light_ir"
+      ]
+    },
+    {
+      "source_group": "src_54715e8fb1d0c007099c",
+      "source_recording": "video_2026-12-05_19-36-37_888949",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8",
+        "video_2026-12-05_19-36-37_888949__f0001320__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_5a6ea8d61719e85dd20e",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000690__fruit_black_v8",
+        "video_2026-12-05_18-52-36_607096__f0000690__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_5d3882bb29e526b3eaa4",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "diagnostic_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000070__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000070__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_5e99893363db1baf3034",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "tune",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000315__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0000315__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_5eb0d04032de8ee0254b",
+      "source_recording": "video_2026-12-05_19-44-30_628978",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-44-30_628978__f0001074__fruit_black_v8",
+        "video_2026-12-05_19-44-30_628978__f0001074__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_614457ebbb14cdc8fad6",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000675__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0000675__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_645fae76bc28679e7562",
+      "source_recording": "video_2026-12-05_18-55-19_777616",
+      "partition": "evaluation",
+      "class_name": "orange",
+      "image_ids": [
+        "video_2026-12-05_18-55-19_777616__f0000735__fruit_black_v8",
+        "video_2026-12-05_18-55-19_777616__f0000735__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_6679221ed50fdd16c9d3",
+      "source_recording": "video_2026-12-05_19-39-09_583894",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_19-39-09_583894__f0000729__fruit_black_v9",
+        "video_2026-12-05_19-39-09_583894__f0000729__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_6cf1d52c19bc0a6646b2",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000390__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000390__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_6ede0ed839c7c99aac22",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "tune",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000698__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000698__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_6efb5996a0fa41b2546d",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0001485__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0001485__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_6f6f1d7437414a87cc54",
+      "source_recording": "video_2026-11-29_18-09-20_365807",
+      "partition": "diagnostic_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-09-20_365807__f0000149__fruit_black_v6"
+      ]
+    },
+    {
+      "source_group": "src_74270c7b5d36d4341e42",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "diagnostic_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000065__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000065__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_74315050ee997ca63960",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "diagnostic_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000091__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000091__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_74ba1f7a73b63984a782",
+      "source_recording": "video_2026-11-29_18-00-53_971670",
+      "partition": "diagnostic_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-00-53_971670__f0000012__fruit_black_v6"
+      ]
+    },
+    {
+      "source_group": "src_7586bf6e5beab336b931",
+      "source_recording": "video_2026-12-05_19-39-09_583894",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_19-39-09_583894__f0000647__fruit_black_v8",
+        "video_2026-12-05_19-39-09_583894__f0000647__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_75df477c9b565a57065a",
+      "source_recording": "video_2026-11-29_18-52-02_767055",
+      "partition": "buffer_excluded",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-11-29_18-52-02_767055__f0000264__fruit_black_v6",
+        "video_2026-11-29_18-52-02_767055__f0000264__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_77aede4ddc17c9540306",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "train",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000255__fruit_black_v8",
+        "video_2026-12-05_18-52-36_607096__f0000255__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_7b85ebe70ee8ba03ca7a",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000489__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000489__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_7cfec088a5b1ff119cc0",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000949__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000949__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_7e076dea3e7b0ae5db5c",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000371__fruit_black_v8",
+        "video_2026-11-29_18-52-48_635493__f0000371__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_807a94e4edfeda6c744d",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000563__fruit_black_v8",
+        "video_2026-12-05_18-52-36_607096__f0000563__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_83bc4ac989f49180bd7d",
+      "source_recording": "video_2026-11-29_18-09-20_365807",
+      "partition": "diagnostic_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-09-20_365807__f0000221__fruit_black_v6"
+      ]
+    },
+    {
+      "source_group": "src_871c400e3eede15c0ef7",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000454__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000454__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_8780272fef23e849416f",
+      "source_recording": "video_2026-12-05_19-36-37_888949",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-36-37_888949__f0000929__fruit_black_v8",
+        "video_2026-12-05_19-36-37_888949__f0000929__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_8b262ea01982d5a51511",
+      "source_recording": "video_2026-11-29_18-52-02_767055",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-11-29_18-52-02_767055__f0000271__fruit_black_v6",
+        "video_2026-11-29_18-52-02_767055__f0000271__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_8d2c836ce63907222a98",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "train",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000064__fruit_black_v8",
+        "video_2026-12-05_18-52-36_607096__f0000064__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_8d904a199459a79bedb1",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000404__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000404__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_8ee15b74341b5fcab6dd",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000443__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000443__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_8f91a88236b9c3a1d75e",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0001251__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0001251__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_90e148223d837b283424",
+      "source_recording": "video_2026-12-05_19-36-37_888949",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-36-37_888949__f0000810__fruit_black_v8",
+        "video_2026-12-05_19-36-37_888949__f0000810__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_90fe8a18afc3e69b1184",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "train",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000084__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0000084__fruit_black_v9__context_v9",
+        "video_2026-12-05_18-52-36_607096__f0000084__fruit_black_v9__portrait_context_v9"
+      ]
+    },
+    {
+      "source_group": "src_9131337c07dcde289cc0",
+      "source_recording": "video_2026-12-05_19-39-09_583894",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_19-39-09_583894__f0000516__fruit_black_v9",
+        "video_2026-12-05_19-39-09_583894__f0000516__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_96752dbe336748acd1ed",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "train",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000237__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0000237__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_9a90b4e71f531613fabe",
+      "source_recording": "video_2026-12-05_19-36-37_888949",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-36-37_888949__f0001238__fruit_black_v8",
+        "video_2026-12-05_19-36-37_888949__f0001238__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_9de751594645ad2eb3a6",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "buffer_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000647__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000647__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_aa25b42e74ac14d9d23d",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000068__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000068__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_aa8f1ac680705bd7f65f",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "tune",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000291__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000291__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_b00ae9bac3ce8e416820",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "tune",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000333__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0000333__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_b400a8460b575ddf8599",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000480__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000480__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_b4b8f2caee6fe14831d8",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0001361__fruit_black_v8",
+        "video_2026-12-05_18-52-36_607096__f0001361__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_b4daf564cd06fdc6fa7c",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000201__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000201__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_b52e5a920af7c965cfae",
+      "source_recording": "video_2026-12-05_19-36-37_888949",
+      "partition": "tune",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-36-37_888949__f0001066__fruit_black_v9",
+        "video_2026-12-05_19-36-37_888949__f0001066__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_b5f0f26311a1c3999f5f",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "buffer_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000279__no_light_ir"
+      ]
+    },
+    {
+      "source_group": "src_b8e946a299d6c0abcf0f",
+      "source_recording": "video_2026-12-05_19-44-30_628978",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-44-30_628978__f0000810__fruit_black_v8",
+        "video_2026-12-05_19-44-30_628978__f0000810__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_bbea5711876f5ed95193",
+      "source_recording": "video_2026-12-05_19-39-09_583894",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8",
+        "video_2026-12-05_19-39-09_583894__f0000477__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_bcf9541f16ef3b3fc3bd",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0001071__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0001071__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_bf72b1daf0d489b810d3",
+      "source_recording": "video_2026-11-29_18-00-53_971670",
+      "partition": "diagnostic_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-00-53_971670__f0000228__no_light"
+      ]
+    },
+    {
+      "source_group": "src_c05ed081fb6e5f08fa9b",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0001389__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0001389__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_c2e3a6e5cb455ab7710e",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0001636__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0001636__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_c4c5ab1d6ac50665d3a7",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0001245__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0001245__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_c5f5b01546f1341cbf02",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000353__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000353__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_cc498ccfb37c3da82201",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "tune",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000332__fruit_black_v8",
+        "video_2026-11-29_18-52-48_635493__f0000332__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_cc9eaef139c787a55947",
+      "source_recording": "video_2026-12-05_18-55-19_777616",
+      "partition": "evaluation",
+      "class_name": "orange",
+      "image_ids": [
+        "video_2026-12-05_18-55-19_777616__f0000885__fruit_black_v8",
+        "video_2026-12-05_18-55-19_777616__f0000885__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_ce60d347a3228640c49e",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "tune",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000302__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000302__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_ce9ea4691589f92192cd",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "tune",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000315__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000315__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_d0a11afa5373a864cb86",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000360__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000360__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_d2c03fa15996258a7349",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0001512__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0001512__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_d354b86568b6c51a0545",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "diagnostic_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000112__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000112__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_d6707a5331aebd293eb7",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "buffer_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000353__fruit_black_v6",
+        "video_2026-11-29_18-52-48_635493__f0000353__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_dfb667c2dfb53f47a32e",
+      "source_recording": "video_2026-11-29_18-52-02_767055",
+      "partition": "buffer_excluded",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-11-29_18-52-02_767055__f0000246__fruit_black_v8",
+        "video_2026-11-29_18-52-02_767055__f0000246__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_e1f39df063310b19db1b",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "diagnostic_excluded",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000004__no_light_ir"
+      ]
+    },
+    {
+      "source_group": "src_e2e9d2a6bfc2265f6255",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0001632__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0001632__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_e4a1c2494bd5c90c38a3",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000516__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000516__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_e4df97dc1bd7e7c720d1",
+      "source_recording": "video_2026-12-05_19-44-30_628978",
+      "partition": "tune",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8",
+        "video_2026-12-05_19-44-30_628978__f0000977__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_e7f2315452c4a2a70592",
+      "source_recording": "video_2026-12-05_19-36-37_888949",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-36-37_888949__f0001206__fruit_black_v9",
+        "video_2026-12-05_19-36-37_888949__f0001206__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_ebd850e3458cc536d251",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "tune",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000789__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000789__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_ee253d45365455fce502",
+      "source_recording": "video_2026-11-29_18-52-02_767055",
+      "partition": "train",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-11-29_18-52-02_767055__f0000237__fruit_black_v6",
+        "video_2026-11-29_18-52-02_767055__f0000237__fruit_black_v6__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_eeb1796988f5dc0ac7e1",
+      "source_recording": "video_2026-12-05_19-36-37_888949",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-36-37_888949__f0000075__fruit_black_v8",
+        "video_2026-12-05_19-36-37_888949__f0000075__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_f02b399feb8da349ebbb",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0001262__fruit_black_v8",
+        "video_2026-12-05_18-52-36_607096__f0001262__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_f05a5f0a7451ec277993",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000915__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000915__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_f14a112d1ebd075bc8c4",
+      "source_recording": "video_2026-12-05_19-44-30_628978",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-44-30_628978__f0000856__fruit_black_v9",
+        "video_2026-12-05_19-44-30_628978__f0000856__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_f42ea4a516cce50d9ce3",
+      "source_recording": "video_2026-12-05_19-36-37_888949",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-36-37_888949__f0000870__fruit_black_v9",
+        "video_2026-12-05_19-36-37_888949__f0000870__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_f62cf6a09f0a7869cf30",
+      "source_recording": "video_2026-12-05_19-44-30_628978",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-44-30_628978__f0000660__fruit_black_v8",
+        "video_2026-12-05_19-44-30_628978__f0000660__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_f6780dbb68cda492b608",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000810__fruit_black_v9",
+        "video_2026-12-05_18-52-36_607096__f0000810__fruit_black_v9__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_fb65f4b0a84010fff351",
+      "source_recording": "video_2026-12-05_19-39-09_583894",
+      "partition": "evaluation",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_19-39-09_583894__f0000760__fruit_black_v8",
+        "video_2026-12-05_19-39-09_583894__f0000760__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_fb7680575f0f9d08c2c5",
+      "source_recording": "video_2026-12-05_18-52-36_607096",
+      "partition": "tune",
+      "class_name": "apple",
+      "image_ids": [
+        "video_2026-12-05_18-52-36_607096__f0000377__fruit_black_v8",
+        "video_2026-12-05_18-52-36_607096__f0000377__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_fd9cb29a0d8020e68389",
+      "source_recording": "video_2026-12-05_19-44-30_628978",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_19-44-30_628978__f0001134__fruit_black_v8",
+        "video_2026-12-05_19-44-30_628978__f0001134__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_fda33972c9ea23eb4dec",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000347__fruit_black_v8",
+        "video_2026-12-05_18-49-19_417675__f0000347__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_fdb63af2753126d1e3b3",
+      "source_recording": "video_2026-11-29_18-52-48_635493",
+      "partition": "evaluation",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-11-29_18-52-48_635493__f0000391__fruit_black_v8",
+        "video_2026-11-29_18-52-48_635493__f0000391__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_fdee770cfdcd45d207a7",
+      "source_recording": "video_2026-12-05_19-40-51_315755",
+      "partition": "evaluation",
+      "class_name": "orange",
+      "image_ids": [
+        "video_2026-12-05_19-40-51_315755__f0000660__fruit_black_v8",
+        "video_2026-12-05_19-40-51_315755__f0000660__fruit_black_v8__context_v9"
+      ]
+    },
+    {
+      "source_group": "src_fecb0f7bfbeee3450cd1",
+      "source_recording": "video_2026-12-05_18-49-19_417675",
+      "partition": "train",
+      "class_name": "banana",
+      "image_ids": [
+        "video_2026-12-05_18-49-19_417675__f0000558__fruit_black_v9",
+        "video_2026-12-05_18-49-19_417675__f0000558__fruit_black_v9__context_v9"
+      ]
+    }
+  ]
+}

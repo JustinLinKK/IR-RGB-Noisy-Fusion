@@ -1,0 +1,8 @@
+{
+  "release_archive_sha256": "a39c06264db4d600b3ae103bf15608f37e9d9969bcbb087449382d6ce94e7d44",
+  "sources": 112,
+  "observations": 448,
+  "both_actual_input_pixel_hashes_match_every_case": true,
+  "all_clean_reference_pixel_hashes_match": true,
+  "all_original_file_hashes_match": true
+}

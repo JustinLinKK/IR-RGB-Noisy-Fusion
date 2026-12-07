@@ -54,3 +54,7 @@ The two paired fruit lookahead gains were +20.1%, +20.3%. This met the prior pro
 On the final checkpoint, the short fruit scheduling control changed from 9.18 FPS serial to 11.03 FPS with CPU lookahead (+20.2%). Median admission-to-output latency changed from 109.8 to 180.8 ms. These are two shorter runs per schedule, separate from the five sustained runs.
 
 Per-repeat FPS, per-frame stage timings, temperatures, exact source hashes and quality outputs are available in the [run receipts](../results/jetson/). The [deployment instructions](JETSON_DEPLOYMENT.md) define the timing boundaries and reproduce the measurements.
+
+## Supplementary dark-only class experiment
+
+[Apple/banana task, original orange audit, fresh Jetson metrics and reproduction](DARK_CLASS_ABLATION.md). This additional study leaves the primary three-class results unchanged.
