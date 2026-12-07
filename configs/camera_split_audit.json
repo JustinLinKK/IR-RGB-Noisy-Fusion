@@ -1,0 +1,264 @@
+{
+  "annotation_sha256": "a74ae261b07d5696581f111e7fdf86cea43fea76adb0a51e33fff91895ce5c29",
+  "boundaries_by_recording": {
+    "video_2026-11-22_16-26-30_109414": [
+      4217,
+      5122
+    ],
+    "video_2026-11-22_16-36-52_520854": [
+      801,
+      1158
+    ],
+    "video_2026-11-22_16-39-45_321548": [
+      3618,
+      5942
+    ],
+    "video_2026-11-22_16-58-47_898504": [
+      14698,
+      16058
+    ],
+    "video_2026-11-22_17-11-19_221118": [
+      21037,
+      21370
+    ],
+    "video_2026-11-22_17-15-31_317770": [
+      22281,
+      22738
+    ],
+    "video_2026-11-22_17-19-52_750499": [
+      25237,
+      25503
+    ],
+    "video_2026-11-29_17-57-34_888070": [
+      1224,
+      1235
+    ],
+    "video_2026-11-29_17-59-29_981167": [
+      2148,
+      2148
+    ],
+    "video_2026-11-29_18-00-53_971670": [
+      3024,
+      3044
+    ],
+    "video_2026-11-29_18-02-26_967798": [
+      3943,
+      3943
+    ],
+    "video_2026-11-29_18-09-20_365807": [
+      7662,
+      7662
+    ],
+    "video_2026-11-29_18-52-02_767055": [
+      2867,
+      2884
+    ],
+    "video_2026-11-29_18-52-48_635493": [
+      3358,
+      3432
+    ],
+    "video_2026-12-05_18-49-19_417675": [
+      1263,
+      1432
+    ],
+    "video_2026-12-05_18-52-36_607096": [
+      2880,
+      3020
+    ],
+    "video_2026-12-05_18-55-19_777616": [
+      4477,
+      4580
+    ],
+    "video_2026-12-05_19-36-37_888949": [
+      1112,
+      1182
+    ],
+    "video_2026-12-05_19-39-09_583894": [
+      2021,
+      2040
+    ],
+    "video_2026-12-05_19-40-51_315755": [
+      3101,
+      3128
+    ],
+    "video_2026-12-05_19-44-30_628978": [
+      861,
+      947
+    ]
+  },
+  "boundary_guard_sensor_sequence_each_side": 5,
+  "counts": [
+    {
+      "condition": "no_light",
+      "content": "fruit",
+      "pairs": 17,
+      "partition": "buffer_excluded"
+    },
+    {
+      "condition": "normal",
+      "content": "fruit",
+      "pairs": 60,
+      "partition": "buffer_excluded"
+    },
+    {
+      "condition": "poor_light",
+      "content": "fruit",
+      "pairs": 36,
+      "partition": "buffer_excluded"
+    },
+    {
+      "condition": "no_light",
+      "content": "nonfruit",
+      "pairs": 5,
+      "partition": "buffer_excluded"
+    },
+    {
+      "condition": "normal",
+      "content": "nonfruit",
+      "pairs": 24,
+      "partition": "buffer_excluded"
+    },
+    {
+      "condition": "poor_light",
+      "content": "nonfruit",
+      "pairs": 8,
+      "partition": "buffer_excluded"
+    },
+    {
+      "condition": "no_light",
+      "content": "fruit",
+      "pairs": 19,
+      "partition": "diagnostic_excluded"
+    },
+    {
+      "condition": "no_light",
+      "content": "fruit",
+      "pairs": 112,
+      "partition": "evaluation"
+    },
+    {
+      "condition": "normal",
+      "content": "fruit",
+      "pairs": 128,
+      "partition": "evaluation"
+    },
+    {
+      "condition": "poor_light",
+      "content": "fruit",
+      "pairs": 22,
+      "partition": "evaluation"
+    },
+    {
+      "condition": "no_light",
+      "content": "nonfruit",
+      "pairs": 27,
+      "partition": "evaluation"
+    },
+    {
+      "condition": "normal",
+      "content": "nonfruit",
+      "pairs": 170,
+      "partition": "evaluation"
+    },
+    {
+      "condition": "poor_light",
+      "content": "nonfruit",
+      "pairs": 18,
+      "partition": "evaluation"
+    },
+    {
+      "condition": "no_light",
+      "content": "fruit",
+      "pairs": 85,
+      "partition": "train"
+    },
+    {
+      "condition": "normal",
+      "content": "fruit",
+      "pairs": 485,
+      "partition": "train"
+    },
+    {
+      "condition": "poor_light",
+      "content": "fruit",
+      "pairs": 105,
+      "partition": "train"
+    },
+    {
+      "condition": "no_light",
+      "content": "nonfruit",
+      "pairs": 145,
+      "partition": "train"
+    },
+    {
+      "condition": "normal",
+      "content": "nonfruit",
+      "pairs": 423,
+      "partition": "train"
+    },
+    {
+      "condition": "poor_light",
+      "content": "nonfruit",
+      "pairs": 156,
+      "partition": "train"
+    },
+    {
+      "condition": "no_light",
+      "content": "fruit",
+      "pairs": 24,
+      "partition": "tune"
+    },
+    {
+      "condition": "normal",
+      "content": "fruit",
+      "pairs": 138,
+      "partition": "tune"
+    },
+    {
+      "condition": "poor_light",
+      "content": "fruit",
+      "pairs": 18,
+      "partition": "tune"
+    },
+    {
+      "condition": "no_light",
+      "content": "nonfruit",
+      "pairs": 22,
+      "partition": "tune"
+    },
+    {
+      "condition": "normal",
+      "content": "nonfruit",
+      "pairs": 159,
+      "partition": "tune"
+    },
+    {
+      "condition": "poor_light",
+      "content": "nonfruit",
+      "pairs": 30,
+      "partition": "tune"
+    }
+  ],
+  "created_utc": "2026-12-07T12:41:21.070089+00:00",
+  "cut_quantiles": [
+    0.6,
+    0.8
+  ],
+  "limitations": [
+    "This is within-session temporal adaptation, not an independent scene/specimen/session test. Existing leakage groups are preserved and explicitly overlap partitions.",
+    "The full v11 benchmark was inspected historically before this new split. Evaluation blocks are withheld from this adaptation training and selection but are not a fresh blind benchmark.",
+    "Recording boundaries use sensor sequence order; no exposure synchronization is inferred.",
+    "Reflection diagnostic rows are not used for training, tuning, or headline evaluation."
+  ],
+  "manifest_sha256": "5642e6f1c9c9f69651e6252fb76c0142e2cda9ab6596355e060b99357e156343",
+  "protocol": "blocked_within_session_adaptation_v1",
+  "selection_on_evaluation": false,
+  "source_group_keys": [
+    "exact_IR_sensor_sequence_per_recording",
+    "augmentation_family_id",
+    "source_pair_id",
+    "exact_IR_file_hash"
+  ],
+  "source_groups_crossing_partitions": 0,
+  "split_manifest_sha256": "483f47fd9718b43959a9f75807b3ce6261424c20171a0e08372aa63dfbcaf327"
+}

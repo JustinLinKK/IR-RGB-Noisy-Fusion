@@ -1,0 +1,26 @@
+{
+  "architecture": "signal_aware",
+  "name": "camera_detail",
+  "trainable_scope": "detail",
+  "lr": 5e-05,
+  "box_loss_weight": 0.003,
+  "own_probability": 0.75,
+  "fruit_probability": 0.5,
+  "feature_weight": 0.03,
+  "steps": 12000,
+  "checkpoints": [
+    4000,
+    8000,
+    12000
+  ],
+  "batch": 8,
+  "patch": 224,
+  "seed": 2026120710,
+  "max_seconds": 6000,
+  "selected_candidate": "camera_detail",
+  "selected_step": 4000,
+  "camera_adaptation_promoted": true,
+  "public_scratch_recipe": "configs/train_public.json",
+  "camera_study_recipe": "configs/camera_study.json",
+  "interpolation": null
+}

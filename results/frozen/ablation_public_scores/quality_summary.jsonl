@@ -1,0 +1,16 @@
+{"group": "nonfruit/all", "method": "public_pretrained", "noise_case": "both_noisy", "images": 528, "psnr": 39.14160497622056, "ssim": 0.9607282420902541, "edge_error": 0.005655523758226384}
+{"group": "nonfruit/all", "method": "public_pretrained", "noise_case": "ir_noisy", "images": 528, "psnr": 39.83306818658655, "ssim": 0.9613547278850367, "edge_error": 0.005686610455582427}
+{"group": "nonfruit/all", "method": "public_pretrained", "noise_case": "original", "images": 528, "psnr": 44.37487070488207, "ssim": 0.9880034788088365, "edge_error": 0.0032972873010625003}
+{"group": "nonfruit/all", "method": "public_pretrained", "noise_case": "rgb_noisy", "images": 528, "psnr": 41.808467933625884, "ssim": 0.982599751515822, "edge_error": 0.003909757173625456}
+{"group": "nonfruit/no_light", "method": "public_pretrained", "noise_case": "both_noisy", "images": 176, "psnr": 41.123553557829425, "ssim": 0.9621570747007023, "edge_error": 0.005258674405261197}
+{"group": "nonfruit/no_light", "method": "public_pretrained", "noise_case": "ir_noisy", "images": 176, "psnr": 39.653652321208604, "ssim": 0.9678043580868028, "edge_error": 0.004810017635463737}
+{"group": "nonfruit/no_light", "method": "public_pretrained", "noise_case": "original", "images": 176, "psnr": 43.84359762885354, "ssim": 0.986194337633523, "edge_error": 0.0032715033015516715}
+{"group": "nonfruit/no_light", "method": "public_pretrained", "noise_case": "rgb_noisy", "images": 176, "psnr": 43.901450872421265, "ssim": 0.9823765575208447, "edge_error": 0.003938527639547829}
+{"group": "nonfruit/normal", "method": "public_pretrained", "noise_case": "both_noisy", "images": 176, "psnr": 38.12410015409643, "ssim": 0.9568637595935301, "edge_error": 0.0066111791992708195}
+{"group": "nonfruit/normal", "method": "public_pretrained", "noise_case": "ir_noisy", "images": 176, "psnr": 38.729616436091334, "ssim": 0.9530680758709257, "edge_error": 0.006883680767549033}
+{"group": "nonfruit/normal", "method": "public_pretrained", "noise_case": "original", "images": 176, "psnr": 44.351904760707505, "ssim": 0.9888448945500634, "edge_error": 0.003566920591931028}
+{"group": "nonfruit/normal", "method": "public_pretrained", "noise_case": "rgb_noisy", "images": 176, "psnr": 41.851752335375004, "ssim": 0.9841136346486482, "edge_error": 0.004133317653296134}
+{"group": "nonfruit/poor_light", "method": "public_pretrained", "noise_case": "both_noisy", "images": 176, "psnr": 38.17716121673584, "ssim": 0.9631638919765299, "edge_error": 0.005096717670147138}
+{"group": "nonfruit/poor_light", "method": "public_pretrained", "noise_case": "ir_noisy", "images": 176, "psnr": 41.11593580245972, "ssim": 0.9631917496973817, "edge_error": 0.00536613296373451}
+{"group": "nonfruit/poor_light", "method": "public_pretrained", "noise_case": "original", "images": 176, "psnr": 44.92910972508517, "ssim": 0.9889712042429231, "edge_error": 0.003053438009704802}
+{"group": "nonfruit/poor_light", "method": "public_pretrained", "noise_case": "rgb_noisy", "images": 176, "psnr": 39.672200593081385, "ssim": 0.981309062377973, "edge_error": 0.003657426228032405}

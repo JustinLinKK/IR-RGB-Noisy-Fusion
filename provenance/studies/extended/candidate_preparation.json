@@ -1,0 +1,8 @@
+{
+  "status": "ready",
+  "original_cpu_contracts": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/candidate_preparation.json",
+  "extension_predeclared": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/EXTENDED_STUDY_PLAN.json",
+  "architecture_and_losses_unchanged_from_prepared_public_study": true,
+  "new_gpu_use_before_launch": false,
+  "private_scores_examined": false
+}

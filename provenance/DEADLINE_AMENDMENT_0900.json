@@ -1,0 +1,8 @@
+{
+  "authorized_by": "User: delay due to 9am",
+  "deadline_utc": "2026-12-07T17:00:00Z",
+  "deadline_local": "2026-12-07 09:00 America/Los_Angeles",
+  "graceful_stop_utc": "2026-12-07T16:58:00Z",
+  "recorded_utc": "2026-12-07T12:37:52.711079+00:00",
+  "active_extended_guard_preserved": "Earlier guard still stops by 07:30 and will finish before handoff. Every subsequent GPU stage uses the 09:00 cutoff."
+}

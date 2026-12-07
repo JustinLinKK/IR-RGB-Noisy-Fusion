@@ -1,0 +1,70 @@
+{
+  "run_id": "joint_overnight_20261207",
+  "timezone": "America/Los_Angeles",
+  "gpu_not_before": "2026-12-07T03:30:00-08:00",
+  "gpu_deadline": "2026-12-07T06:00:00-08:00",
+  "gpu_not_before_utc": "2026-12-07T11:30:00Z",
+  "gpu_deadline_utc": "2026-12-07T14:00:00Z",
+  "new_candidate_training_cutoff_utc": "2026-12-07T14:15:00Z",
+  "freeze_selection_by_utc": "2026-12-07T14:30:00Z",
+  "gpu_graceful_stop_utc": "2026-12-07T13:58:00Z",
+  "no_gpu_before_start": true,
+  "public_training_and_selection_only": true,
+  "v11_role": "fixed transfer validation, never training or checkpoint selection",
+  "single_gpu_owner": true,
+  "guard": "deadline_guard.py",
+  "publication": "/mnt/d/IR_Fusion_Denoise_paper/revisions/20261207_overnight",
+  "baseline_results": "/mnt/d/253_dataset_curated/experiments/joint_public_revision_20261206",
+  "python": "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+  "reuse_public_cache": "/home/justin/.cache/ir_rgb_fusion/joint_public_revision_20261206",
+  "candidate_priorities": [
+    "Longer low-learning-rate continuation of the selected native-resolution residual model, using balanced lighting/classes and corruption cases",
+    "Learned or smoothly regularized noise-aware RGB/IR restoration and a stabilized chromaticity prior for noisy near-black RGB; ablate against unchanged architecture",
+    "Fruit-focused training using PUBLIC boxes or frozen detector features, with unchanged detector weights and public nonfruit fidelity guards",
+    "Choose subsequent bounded candidates from measured PUBLIC errors; record every architecture/training amendment before its run"
+  ],
+  "selection": {
+    "incumbent_in_candidate_set": true,
+    "no_combined_private_detection_quality_score": true,
+    "public_fruit_macro_map50_min_improvement": 0.002,
+    "public_postech_mean_psnr_max_drop_db": 0.2,
+    "public_postech_mean_ssim_max_drop": 0.002,
+    "public_fruit_normal_map50_max_drop": 0.01,
+    "public_fruit_dim_or_black_map50_max_drop": 0.02,
+    "reference_for_guards": "fresh evaluation of current released incumbent under exactly the same public evaluator",
+    "ranking_of_eligible": "highest public fruit macro mAP50, then public POSTECH SSIM, then PSNR",
+    "if_none_qualify": "retain incumbent; publish best experimental candidates and failure analysis separately without claiming promotion"
+  },
+  "validation": {
+    "same_frozen_three_class_yolo": true,
+    "classes": [
+      "apple",
+      "orange",
+      "banana"
+    ],
+    "fruit_main": 1230,
+    "fruit_diagnostic": 19,
+    "nonfruit": 1187,
+    "noise_cases": [
+      "original",
+      "rgb_noisy",
+      "ir_noisy",
+      "both_noisy"
+    ],
+    "fixed_noise_namespace": "own-v9-postech-v2-fixed",
+    "preserve_reference_mask_and_detector_protocol": true,
+    "cached_baselines_allowed_only_with_unchanged_hashes": true,
+    "evaluate_v11_only_after_public_selection_freeze": true
+  },
+  "delivery": [
+    "Best qualifying checkpoint, inference code, exact training configuration and public-selection evidence",
+    "Separate fruit detection and nonfruit quality reports by lighting and noise, including losses and regressions",
+    "All candidate logs, histories, bounded checkpoints and provenance",
+    "LATEST_RESULTS.md in paper root pointing to versioned final delivery; preserve old full ZIP and baseline artifacts",
+    "New dated archive and checksums if final packaging changes the release; CPU packaging can finish after GPU cutoff"
+  ],
+  "question_popups": false,
+  "automatic_reset_credits": false,
+  "schedule_amendment": "User delayed the GPU start from 01:30 to 03:30 Pacific; 06:00 cutoff unchanged. CPU candidate preparation authorized beforehand.",
+  "extended_gpu_deadline_utc": "2026-12-07T15:30:00Z"
+}

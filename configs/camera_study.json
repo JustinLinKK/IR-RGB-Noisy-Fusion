@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "authorized": "User explicitly requested tuning proposed ML on collected data; deadline amended to 09:00 Pacific",
+  "created_utc": "2026-12-07T12:41:21.243467+00:00",
+  "protocol": "blocked_within_session_adaptation_v1",
+  "deadline_utc": "2026-12-07T17:00:00Z",
+  "training_cutoff_utc": "2026-12-07T15:20:00Z",
+  "selection_cutoff_utc": "2026-12-07T15:50:00Z",
+  "evaluation_cutoff_utc": "2026-12-07T16:45:00Z",
+  "parallel_workers": 3,
+  "initialization": "Frozen winner of extended public-only study",
+  "fixed": [
+    "fruit detector",
+    "original DVN",
+    "classical noise-adaptive bilateral HSV guided-filter baseline",
+    "teacher pseudo-reference",
+    "noise realization",
+    "split manifest"
+  ],
+  "gates": {
+    "own_tune_map50_gain_min": 0.003,
+    "own_tune_psnr_max_drop_db": 0.2,
+    "own_tune_ssim_max_drop": 0.002,
+    "own_tune_lighting_map50_max_drop": 0.02,
+    "public_fruit_map50_max_drop": 0.01,
+    "public_postech_psnr_max_drop_db": 0.5,
+    "public_postech_ssim_max_drop": 0.005
+  },
+  "ranking": [
+    "own_tune_macro_map50",
+    "own_tune_nonfruit_macro_ssim",
+    "own_tune_nonfruit_macro_psnr"
+  ],
+  "fallback": "public-only winner if no camera candidate passes every gate",
+  "evaluation_not_used_for_selection": true,
+  "report_full_v11_as": "retrospective all-data descriptive results, includes training/tuning rows; never held-out accuracy",
+  "candidates": [
+    {
+      "name": "camera_detail",
+      "trainable_scope": "detail",
+      "lr": 5e-05,
+      "box_loss_weight": 0.003,
+      "own_probability": 0.75,
+      "fruit_probability": 0.5,
+      "feature_weight": 0.03,
+      "steps": 12000,
+      "checkpoints": [
+        4000,
+        8000,
+        12000
+      ],
+      "batch": 8,
+      "patch": 224,
+      "seed": 2026120710,
+      "max_seconds": 6000
+    },
+    {
+      "name": "camera_full",
+      "trainable_scope": "all",
+      "lr": 1e-05,
+      "box_loss_weight": 0.003,
+      "own_probability": 0.75,
+      "fruit_probability": 0.5,
+      "feature_weight": 0.03,
+      "steps": 12000,
+      "checkpoints": [
+        4000,
+        8000,
+        12000
+      ],
+      "batch": 8,
+      "patch": 224,
+      "seed": 2026120711,
+      "max_seconds": 6000
+    },
+    {
+      "name": "camera_task",
+      "trainable_scope": "all",
+      "lr": 2e-05,
+      "box_loss_weight": 0.012,
+      "own_probability": 0.7,
+      "fruit_probability": 0.5,
+      "feature_weight": 0.03,
+      "steps": 12000,
+      "checkpoints": [
+        4000,
+        8000,
+        12000
+      ],
+      "batch": 8,
+      "patch": 224,
+      "seed": 2026120712,
+      "max_seconds": 6000
+    },
+    {
+      "name": "camera_fidelity",
+      "trainable_scope": "all",
+      "lr": 2e-05,
+      "box_loss_weight": 0.0,
+      "own_probability": 0.6,
+      "fruit_probability": 0.3,
+      "feature_weight": 0.01,
+      "mse_weight": 25.0,
+      "steps": 8000,
+      "checkpoints": [
+        2000,
+        4000,
+        8000
+      ],
+      "batch": 12,
+      "patch": 224,
+      "seed": 2026120713,
+      "max_seconds": 1800,
+      "loss_wrapper_sha256": "c4f16afbdb0fb98492b63c587676847bce701ba19dbdeecf848e55639e322dc6"
+    }
+  ],
+  "freeze_selection_by_utc": "2026-12-07T15:50:00Z",
+  "predeclared_interpolation": {
+    "if": "No trained camera candidate passes every gate",
+    "source": "trained candidate with highest camera-tune macro mAP50; ties by tune SSIM then PSNR",
+    "mix_with": "frozen public-pretrained initialization",
+    "camera_weight_fractions": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "uses_evaluation_partition": false
+  },
+  "fidelity_amendment": {
+    "created_utc": "2026-12-07T13:17:20.991848+00:00",
+    "camera_tune_metrics_examined": false,
+    "reason": "Add a fidelity-focused candidate to complement task-focused tuning before selection; preserve all promotion gates."
+  }
+}

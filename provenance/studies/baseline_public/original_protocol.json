@@ -1,0 +1,49 @@
+{
+  "seed": 2026120607,
+  "max_steps": 5000,
+  "batch": 16,
+  "patch": 192,
+  "checkpoints": [
+    0,
+    500,
+    1500,
+    3000,
+    5000
+  ],
+  "variants": [
+    "direct_finetune",
+    "residual_joint"
+  ],
+  "initialization": "old public-trained joint weights; residual variant zeroes output head and adds differentiable HSV/guided fusion skip",
+  "training_sources": [
+    "POSTECH existing 5053 public training frames",
+    "Open Images 1092 public training fruit images without lemon; grayscale-derived IR proxy explicitly synthetic"
+  ],
+  "validation_sources": [
+    "POSTECH existing 176 validation frames",
+    "Open Images 67 validation fruit images without lemon; synthetic IR proxy"
+  ],
+  "selection": "Choose highest public validation fruit macro mAP50 over normal/dim/black and original/both-noisy, subject to POSTECH mean SSIM >= old joint minus 0.002 and PSNR >= old joint minus 0.2 dB. If none passes, retain old checkpoint. Fixed checkpoints and same noise draws; no own-data selection.",
+  "training_augmentations": "public-only normal, reduced RGB exposure and complete RGB dropout; source IR gain/gamma randomization only in training; four equally sampled noise cases; aspect-preserving random resize/crop/rotation/flip",
+  "targets": "released POSTECH single-pair duplicated-batch teacher from same uncorrupted lighting condition; original stereo targets retained for a separate diagnostic only",
+  "loss": "Charbonnier RGB + 0.2 SSIM + 0.3 multi-scale gradient + 0.15 chroma + 0.03 frozen YOLO early-feature L1; teacher is feature target, not private boxes",
+  "public_validation_selection_is_reused": true,
+  "own_data_is_reused_transfer_benchmark": true,
+  "own_images_or_labels_in_training": false,
+  "own_data_evaluated_only_after_public_selection": true,
+  "teacher_sha256": "18e840fe980fcd984f5eadde6d402dd18c6f53a5d38a29c8f4bbd0ac012e6fe0",
+  "old_model_sha256": "078d487d87b46c9f9a78a2364219a5dc1cddc21245840a8eb43676eb4c884577",
+  "detector_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f",
+  "public_manifest_sha256": "52fb4a61ae0d9424cc2e02b682bd3146eeb4de34567f4ba461d2e2bf6aa88bbf",
+  "fruit_manifest_sha256": "aaa7bbccc553511f2dfa889f0ab2ecd6f425eb9664f7214cafb7d4c865a06cf7",
+  "classes": [
+    "apple",
+    "orange",
+    "banana"
+  ],
+  "own_manifest_sha256": "61b74fb8d2ff7df89e5ca97e71694f793011fdec144c75a4820174692439d2a2",
+  "own_annotation_sha256": "a74ae261b07d5696581f111e7fdf86cea43fea76adb0a51e33fff91895ce5c29",
+  "own_reference_index_sha256": "bbad23c6b8a505e5bb6202fcffe10a8d95ccc20f43573047436686cacb5a8a50",
+  "noise_profile_sha256": "66076e8136fe8b73cf483a51fd7ed5f20e695c747b7a9c9ba24d98ee865f69c4",
+  "initialization_step_is_diagnostic_only": true
+}

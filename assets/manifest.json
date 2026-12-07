@@ -1,0 +1,36 @@
+{
+  "weights": [
+    {
+      "path": "assets/weights/proposed.pt",
+      "sha256": "89fa2363e6b884a2281aa47359c586b00fe0f2737afdfba632a73cf06bb908e0",
+      "bytes": 3233786
+    },
+    {
+      "path": "assets/weights/fruit3_detector.pt",
+      "sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f",
+      "bytes": 40526428
+    },
+    {
+      "path": "assets/weights/dvn_original.pth",
+      "sha256": "e9878fd9bad8e916ecfc2f91a25c13e8770f6fa61e93324a291e3bfc2347bc01",
+      "bytes": 83756695
+    },
+    {
+      "path": "assets/vendor/postech/weights/model_image_fusion.pth",
+      "sha256": "18e840fe980fcd984f5eadde6d402dd18c6f53a5d38a29c8f4bbd0ac012e6fe0",
+      "bytes": 7567931
+    },
+    {
+      "path": "assets/weights/yolo11m_initial.pt",
+      "sha256": "d5ffc1a674953a08e11a8d21e022781b1b23a19b730afc309290bd9fb5305b95",
+      "bytes": 40684120
+    }
+  ],
+  "proposed_model": "assets/weights/proposed.pt",
+  "git_storage": "Git LFS",
+  "detector_classes": [
+    "apple",
+    "orange",
+    "banana"
+  ]
+}

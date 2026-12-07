@@ -1,0 +1,48 @@
+{
+  "declared_unix": 1796644804.1926305,
+  "deadline_amendment": "USER_DEADLINE_AMENDMENT.json",
+  "purpose": "Use the extended window for longer public-only detector-supervised continuation.",
+  "selection_basis": "Public validation only; do not inspect new v11 score tables until extended public selection is frozen.",
+  "original_primary_gates_unchanged": true,
+  "new_candidates": [
+    {
+      "name": "public_best_extended",
+      "initialization": "Highest-ranked eligible original public candidate, or released incumbent if none qualifies",
+      "architecture": "same as chosen public initialization",
+      "steps": 24000,
+      "checkpoints": [
+        6000,
+        12000,
+        24000
+      ],
+      "batch": 12,
+      "patch": 224,
+      "lr": 2e-05,
+      "seed": 2026120709,
+      "feature_weight": 0.03,
+      "box_loss_weight": 0.003,
+      "fruit_probability": 0.5,
+      "max_seconds": 2700
+    }
+  ],
+  "eligible_pool": "Original public candidates, original incumbent, and completed extended checkpoints. Same frozen gates and public ranking.",
+  "new_training_cutoff_utc": "2026-12-07T14:15:00Z",
+  "public_selection_cutoff_utc": "2026-12-07T14:30:00Z",
+  "gpu_graceful_utc": "2026-12-07T15:28:00Z",
+  "gpu_deadline_utc": "2026-12-07T15:30:00Z",
+  "private_evaluation": "Only after extended public selection; retain original stage evidence, no private-score reranking.",
+  "public_error_observation": "Signal-aware public checkpoints improved fruit AP more strongly but lost >0.2 dB POSTECH PSNR. Test a bounded parameter interpolation toward the released initialization to recover fidelity; no v11 scores examined.",
+  "parameter_interpolation": {
+    "declared_unix": 1796645430.182481,
+    "source": "Original-study signal_aware architecture checkpoint with highest public fruit macro AP; tie break SSIM then PSNR",
+    "anchors": "Exact incumbent-equivalent signal-aware initialization and the chosen public signal-aware checkpoint",
+    "trained_parameter_fraction": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "additional_optimizer_updates": 0,
+    "validation": "Same complete public evaluator and unchanged promotion gates",
+    "no_private_selection": true
+  }
+}

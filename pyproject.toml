@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "ir-fusion-denoise-paper"
+version = "1.0.0"
+description = "Public pretraining and camera adaptation for RGB/IR fusion; separate detection and quality metrics"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6", "torchvision", "numpy<2", "opencv-python", "Pillow", "scipy", "ultralytics"]
+[project.scripts]
+irfd-predict = "ir_fusion_denoise.predict:main"
+irfd-evaluate = "ir_fusion_denoise.evaluate:main"
+irfd-score = "ir_fusion_denoise.score:main"
+[tool.setuptools.packages.find]
+include = ["ir_fusion_denoise*", "training*", "camera_training*"]

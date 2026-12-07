@@ -1,0 +1,17 @@
+{
+  "status": "stopped",
+  "pid": 23685,
+  "pgid": 23685,
+  "command": [
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "-m",
+    "night.pipeline"
+  ],
+  "started_utc": "2026-12-07T11:36:46.438112+00:00",
+  "deadline_epoch": 1796652000.0,
+  "guard_pid": 23683,
+  "returncode": -15,
+  "term_requested": true,
+  "forced_kill": false,
+  "ended_utc": "2026-12-07T12:17:25.208389+00:00"
+}

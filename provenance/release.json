@@ -1,0 +1,22 @@
+{
+  "release": "20261207",
+  "checkpoint_sha256": "89fa2363e6b884a2281aa47359c586b00fe0f2737afdfba632a73cf06bb908e0",
+  "architecture": "signal_aware",
+  "selected_candidate": "camera_detail",
+  "selected_step": 4000,
+  "camera_adaptation_promoted": true,
+  "public_selection_only": false,
+  "own_pairs": 2436,
+  "fruit_main": 1230,
+  "reflection_diagnostic": 19,
+  "nonfruit": 1187,
+  "camera_training_images": 1399,
+  "camera_tuning_images": 391,
+  "camera_evaluation_images": 477,
+  "evaluation_protocol": "blocked_within_session_adaptation_v1",
+  "fresh_blind_test": false,
+  "supplied_proposed_fusion_checkpoints": 1,
+  "state": "verified",
+  "original_archive_preserved": true,
+  "earlier_fusion_weights_archived_outside_release": true
+}

@@ -1,0 +1,40 @@
+{
+  "camera_macro": {
+    "map50_percent": {
+      "classical": 56.73380487327265,
+      "original_dvn": 55.69451576268206,
+      "proposed": 62.15015041226616
+    },
+    "psnr": {
+      "classical": 35.9133184393853,
+      "original_dvn": 17.124794623396408,
+      "proposed": 35.82318373225093
+    },
+    "ssim": {
+      "classical": 0.9416884823475701,
+      "original_dvn": 0.4584640316639979,
+      "proposed": 0.961406662659794
+    }
+  },
+  "public_macro": {
+    "map50_percent": {
+      "classical": 39.88126380629989,
+      "original_dvn": 20.985605748388426,
+      "proposed": 43.375691702911816
+    },
+    "psnr": {
+      "classical": 39.89099747755311,
+      "original_dvn": 24.226934476332232,
+      "proposed": 40.85524448842713
+    },
+    "ssim": {
+      "classical": 0.9605270900170911,
+      "original_dvn": 0.3801627824315084,
+      "proposed": 0.9719027011852823
+    }
+  },
+  "camera_ablation_map50_delta_pp": 0.48971521992818845,
+  "camera_adaptation_promoted": true,
+  "checkpoint_sha256": "89fa2363e6b884a2281aa47359c586b00fe0f2737afdfba632a73cf06bb908e0",
+  "source": "computed from frozen score JSONL; equal weight over 12 lighting/noise cells"
+}

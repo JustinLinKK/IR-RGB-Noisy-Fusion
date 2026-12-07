@@ -1,0 +1,25 @@
+{
+  "complete": true,
+  "domain": "public",
+  "partition": "public_validation",
+  "pairs": 729,
+  "fruit": 201,
+  "nonfruit": 528,
+  "classes": [
+    "apple",
+    "orange",
+    "banana"
+  ],
+  "quality_rows": 16,
+  "detection_rows": 20,
+  "split_manifest_sha256": null,
+  "annotation_sha256": null,
+  "within_session_adaptation": false,
+  "includes_training_images": false,
+  "image_quality_aggregation": "image-weighted within lighting/corruption cell",
+  "tracks": [
+    "fruit_detection",
+    "nonfruit_fusion_quality"
+  ],
+  "combined_score": null
+}

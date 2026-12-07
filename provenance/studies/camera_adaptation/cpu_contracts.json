@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "stateless_sampling_repeated": 24,
+  "shape_mask_box_contract": true,
+  "cache_train_rows_only": 1399,
+  "cuda_used": false,
+  "split_sha256": "483f47fd9718b43959a9f75807b3ce6261424c20171a0e08372aa63dfbcaf327"
+}

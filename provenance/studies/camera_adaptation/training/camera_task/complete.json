@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "step": 12000,
+  "seconds": 2349.9284994602203,
+  "stopped_by_signal": false,
+  "candidates": [
+    {
+      "candidate": "camera_task",
+      "step": 4000,
+      "architecture": "signal_aware",
+      "checkpoint": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/results/training/camera_task/step_004000.pt",
+      "checkpoint_sha256": "95743bd34f828363452e4f4be65ea3cd57c7444befe528fef369320334d721e1"
+    },
+    {
+      "candidate": "camera_task",
+      "step": 8000,
+      "architecture": "signal_aware",
+      "checkpoint": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/results/training/camera_task/step_008000.pt",
+      "checkpoint_sha256": "da7e0fed40aeda7885b93b91b2b7ee17d7c5be060f62443e987782e61ff77305"
+    },
+    {
+      "candidate": "camera_task",
+      "step": 12000,
+      "architecture": "signal_aware",
+      "checkpoint": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/results/training/camera_task/step_012000.pt",
+      "checkpoint_sha256": "20c8aefd5d32293d7eed817a04461b78335a73e9e952015e29c3e8d8a656dc44"
+    }
+  ],
+  "detector_sha256_unchanged": true
+}

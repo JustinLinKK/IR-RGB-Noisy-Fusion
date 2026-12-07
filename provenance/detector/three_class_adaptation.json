@@ -1,0 +1,13 @@
+{
+  "method": "remove lemon classification output channels; preserve all remaining pretrained parameters",
+  "source_sha256": "50daccf65bd7026b939acbab9260fc2d80f8c3782fd09bbbbfa48d557c88d19f",
+  "checkpoint_sha256": "0f79470118b6581c42b555d3e9dc45a9a73092a33220830dbd61156ee6c4626f",
+  "classes": {
+    "0": "apple",
+    "1": "orange",
+    "2": "banana"
+  },
+  "retained_box_and_class_score_max_error": 0.0,
+  "training_on_own_data": false,
+  "additional_detector_training": false
+}

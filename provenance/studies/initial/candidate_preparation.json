@@ -1,0 +1,47 @@
+{
+  "status": "prepared_cpu_verified",
+  "prepared_at_utc": "2026-12-07T09:46:31.269538+00:00",
+  "gpu_used": false,
+  "gpu_start": "2026-12-07T03:30:00-08:00",
+  "gpu_stop": "2026-12-07T06:00:00-08:00",
+  "candidate_count": 4,
+  "cpu_tests_passed": 10,
+  "public_cache_verification": {
+    "status": "passed",
+    "gpu_used": false,
+    "entries": 14111,
+    "bytes": 4488014527,
+    "all_public_cache_hashes_verified": true,
+    "seconds": 3.2255971431732178
+  },
+  "new_model_initial_output_exact": true,
+  "public_box_gradients_update_fusion_only": true,
+  "frozen_detector_parameters_and_buffers_unchanged": true,
+  "exported_cpu_cli_png_exact": true,
+  "gpu_amp_memory_and_performance": "pending_authorized_window",
+  "source_sha256": {
+    "deadline_guard.py": "d2ca9e3ac5b0e132815235dc437289d0516ac668687c2aa53d8fd9e96611331d",
+    "launch_guard.py": "e13535f844cd920059123d730606914a1582e80ffd5c9af6a595c792314fcae3",
+    "night/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "night/common.py": "d42b6be9dfff7ad66f756daa20d1a81d7f64057dadee5d51b7d72627d1f1f7c1",
+    "night/data.py": "fe9f239b550616776fccd9dde4f17cee46095ff9f56515c0762286db0c51e80c",
+    "night/evaluate_own.py": "881cc88f5e4449dd3d0a9dc83da7c3626bfdb5cb3d8f1d0e947c20eaf26ac5cd",
+    "night/losses.py": "3765be34a38d97d17e0c9e0f53e86fe0e87e261ff6e92eefba1335e5641589e7",
+    "night/models.py": "b2e63219faae8ef37b74a46f4b11ab9351c6d050477ea3d56fa542ac764f66ea",
+    "night/pipeline.py": "fb93aa4b655efaef79caf0df4f25f57ab0514face3bf855f05a335acafb28ff4",
+    "night/report.py": "5aa109e40f99e8f7e01d4465a585c78bf8f6275c132213550c08bc14d6f95b09",
+    "night/selection.py": "cc283163611fc5bf66c67ff28259c720a28dbeec1cff9352e60ac5dbc4faad6c",
+    "night/train.py": "32c5f7fba77bd36260c474a99203835b468960bafe7361f2f39c3553b5c9173d",
+    "night/validate_public.py": "b5b9185174d063bff20e4d7665ee5c4587f0b25ea36f7dea5c648d8a1f14f1a1",
+    "night/verify_selected.py": "50765c47091455e7067fac51e0a9c7f83967030db60a6be97d3c07451010e79c",
+    "templates/predict.py": "1e63b4b4c160fd230b1e5431437883ca08b2340c4b2db8ef6b6b4a68e2f6751a",
+    "test_candidates_cpu.py": "e6f02d3f82e6dfc2b80db1bc08646754dc5a6ee4e63635312e24764abb4da61e",
+    "test_deadline_guard.py": "02d5add558d4a8578d04999400ea31da7eac66fdf24d5829a0787c5b79a48fca"
+  },
+  "configuration_sha256": {
+    "plan.json": "7b1c096ffdf44dd9681fee0044cf83e95508f56bf1bd024f9601395308204055",
+    "candidates.json": "426e7abb76de6b975bd9b97f3b523052c519e19181e417622a41d30447c9b997",
+    "inputs.json": "aa59334243cefa5c18aae47defaeb4f396f82d9ddff25ca559d86ef84c7e676e"
+  },
+  "autonomous_pipeline": "night.pipeline"
+}

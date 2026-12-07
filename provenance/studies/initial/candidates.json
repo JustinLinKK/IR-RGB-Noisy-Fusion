@@ -1,0 +1,79 @@
+{
+  "candidates": [
+    {
+      "name": "continuation",
+      "steps": 8000,
+      "batch": 12,
+      "patch": 224,
+      "seed": 2026120703,
+      "checkpoints": [
+        2000,
+        4000,
+        8000
+      ],
+      "max_seconds": 1100,
+      "feature_weight": 0.03,
+      "fruit_probability": 0.3,
+      "box_loss_weight": 0.0,
+      "architecture": "incumbent",
+      "lr": 3e-05
+    },
+    {
+      "name": "signal_aware",
+      "steps": 8000,
+      "batch": 12,
+      "patch": 224,
+      "seed": 2026120703,
+      "checkpoints": [
+        2000,
+        4000,
+        8000
+      ],
+      "max_seconds": 1100,
+      "feature_weight": 0.03,
+      "fruit_probability": 0.3,
+      "box_loss_weight": 0.0,
+      "architecture": "signal_aware",
+      "lr": 5e-05
+    },
+    {
+      "name": "fruit_supervised",
+      "steps": 8000,
+      "batch": 12,
+      "patch": 224,
+      "seed": 2026120703,
+      "checkpoints": [
+        2000,
+        4000,
+        8000
+      ],
+      "max_seconds": 1100,
+      "feature_weight": 0.03,
+      "fruit_probability": 0.5,
+      "box_loss_weight": 0.003,
+      "architecture": "incumbent",
+      "lr": 3e-05
+    },
+    {
+      "name": "signal_fruit_supervised",
+      "steps": 8000,
+      "batch": 12,
+      "patch": 224,
+      "seed": 2026120703,
+      "checkpoints": [
+        2000,
+        4000,
+        8000
+      ],
+      "max_seconds": 1100,
+      "feature_weight": 0.03,
+      "fruit_probability": 0.5,
+      "box_loss_weight": 0.003,
+      "architecture": "signal_aware",
+      "lr": 5e-05
+    }
+  ],
+  "order": "fixed; skip remaining candidates when the authorized time reserve is reached",
+  "data": "public training only; incumbent and all candidates share the same fixed public validator",
+  "mutable_at_launch": "Only measured-memory batch fallback or finite-loss repairs; record before running. No gate relaxation."
+}

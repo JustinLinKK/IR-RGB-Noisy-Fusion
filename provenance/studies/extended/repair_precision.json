@@ -1,0 +1,16 @@
+{
+  "reason": "All four initial GPU candidates failed before a successful optimizer update: initial AMP scale 65536 overflowed gradients. The same public batches had finite loss and finite gradients at scale 4096.",
+  "evidence": "precision_probe.json",
+  "optimizer_updates_in_initial_attempt": 0,
+  "changes": [
+    "Start GradScaler at 4096 with growth interval beyond the run length",
+    "On detected AMP overflow, prove weights were not updated, back off the scaler, and retry the SAME public batch without incrementing the optimizer step",
+    "Keep all nonfinite-loss and persistent-overflow errors; keep quality gates, losses, splits, architecture and deadline unchanged"
+  ],
+  "current_results": "results_attempt2",
+  "prior_results_preserved": "results",
+  "public_baseline_reused": "The fresh same-run incumbent evaluation is reused only after checkpoint and cache hashes match",
+  "private_data_used_for_repair": false,
+  "deadline_utc": "2026-12-07T14:00:00Z",
+  "time_unix": 1796643406.4038498
+}

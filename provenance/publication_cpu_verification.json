@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "portable_model_odd_size": true,
+  "public_dataset_repeatable": true,
+  "detector_prune_parameters_exact_to_released_detector": true,
+  "gpu_used": false
+}

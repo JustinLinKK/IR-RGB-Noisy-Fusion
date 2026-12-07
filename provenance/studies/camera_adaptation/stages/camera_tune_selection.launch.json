@@ -1,0 +1,17 @@
+{
+  "state": "guard_launched",
+  "guard_pid": 347448,
+  "stage": "camera_tune_selection",
+  "command": [
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/deadline_guard.py",
+    "--stage",
+    "camera_tune_selection",
+    "--cwd",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation",
+    "--",
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/select_camera.py"
+  ],
+  "gpu_worker_must_remain_in_guarded_child_group": true
+}

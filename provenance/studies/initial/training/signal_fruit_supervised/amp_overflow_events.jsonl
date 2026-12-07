@@ -1,0 +1,2 @@
+{"step": 3, "retry": 0, "old_scale": 4096.0, "new_scale": 2048.0, "optimizer_updated": false, "same_public_batch_retried": true}
+{"step": 3, "retry": 1, "old_scale": 2048.0, "new_scale": 1024.0, "optimizer_updated": false, "same_public_batch_retried": true}

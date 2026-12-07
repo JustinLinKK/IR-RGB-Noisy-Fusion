@@ -1,0 +1,32 @@
+{
+  "weights": "outputs/fruit4_m_candidate/detector_train/weights/best.pt",
+  "sha256": "50daccf65bd7026b939acbab9260fc2d80f8c3782fd09bbbbfa48d557c88d19f",
+  "classes": {
+    "0": "apple",
+    "1": "orange",
+    "2": "banana",
+    "3": "lemon"
+  },
+  "metrics": {
+    "metrics/precision(B)": 0.6166602678038733,
+    "metrics/recall(B)": 0.5210859709644292,
+    "metrics/mAP50(B)": 0.5643485275413017,
+    "metrics/mAP50-95(B)": 0.4538457611873781,
+    "fitness": 0.4538457611873781
+  },
+  "per_class_map50": [
+    0.6954245298876771,
+    0.6746922501485666,
+    0.11623392996333344,
+    0.7710434001656298
+  ],
+  "per_class_map50_95": [
+    0.5660271071047068,
+    0.5681052894249173,
+    0.0538657744272447,
+    0.6273848737926435
+  ],
+  "evaluation_scope": "Open Images held-out validation; not camera test accuracy",
+  "device": "NVIDIA GeForce RTX 5090",
+  "ultralytics": "8.4.211"
+}

@@ -1,0 +1,11 @@
+{
+  "path": "results/frozen_predictions.zip",
+  "sha256": "80eb4b307cc7831cf507275abf6c8c42449f65d8d33d6f13ac9a87cecd0119d5",
+  "bytes": 18970897,
+  "pairs": {
+    "own_results": 2436,
+    "public_results": 729,
+    "ablation_own": 477,
+    "ablation_public": 729
+  }
+}

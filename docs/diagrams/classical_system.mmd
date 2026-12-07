@@ -1,0 +1,7 @@
+flowchart LR
+ R[RGB] --> NR[Estimate RGB noise] --> BR[Bilateral RGB] --> H[RGB to HSV]
+ I[IR] --> NI[Estimate IR noise] --> BI[Bilateral IR]
+ H --> V[Value = 0.5 V + 0.5 IR]
+ BI --> V
+ V --> C[HSV to RGB] --> G[IR-guided filter] --> F[Fused RGB]
+ BI --> G

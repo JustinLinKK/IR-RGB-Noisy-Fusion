@@ -1,0 +1,21 @@
+{
+  "reason": "Residual-only candidate fails public SSIM gate: downsampled correction lacks native-pixel capacity to cancel high-frequency noise. Add a native-resolution refinement branch before any own evaluation.",
+  "own_evaluation_started": false,
+  "variant": "residual_highres",
+  "initialize": "best public SSIM trained residual_joint checkpoint, never own metrics",
+  "max_steps": 5000,
+  "checkpoints": [
+    0,
+    500,
+    1500,
+    3000,
+    5000
+  ],
+  "batch": 16,
+  "patch": 192,
+  "learning_rate": "cosine 0.0001 to 0.00001",
+  "loss_and_data": "unchanged public-only loss and cached data",
+  "selection": "unchanged original quality guards and maximum public fruit macro mAP50 across all trained candidates; step0 diagnostic only",
+  "original_protocol_sha256": "01c49061565820938e5e40b634f1ec324f0d0e8c018cab8be6911000d92e9b5b",
+  "amended_at_unix": 1796607131.7461376
+}

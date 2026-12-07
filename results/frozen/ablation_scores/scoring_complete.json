@@ -1,0 +1,25 @@
+{
+  "complete": true,
+  "domain": "own",
+  "partition": "evaluation",
+  "pairs": 477,
+  "fruit": 262,
+  "nonfruit": 215,
+  "classes": [
+    "apple",
+    "orange",
+    "banana"
+  ],
+  "quality_rows": 16,
+  "detection_rows": 20,
+  "split_manifest_sha256": "483f47fd9718b43959a9f75807b3ce6261424c20171a0e08372aa63dfbcaf327",
+  "annotation_sha256": "a74ae261b07d5696581f111e7fdf86cea43fea76adb0a51e33fff91895ce5c29",
+  "within_session_adaptation": true,
+  "includes_training_images": false,
+  "image_quality_aggregation": "image-weighted within lighting/corruption cell",
+  "tracks": [
+    "fruit_detection",
+    "nonfruit_fusion_quality"
+  ],
+  "combined_score": null
+}

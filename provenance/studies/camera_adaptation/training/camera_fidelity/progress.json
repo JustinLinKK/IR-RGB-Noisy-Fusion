@@ -1,0 +1,16 @@
+{
+  "candidate": "camera_fidelity",
+  "step": 8000,
+  "seconds": 487.7146098613739,
+  "loss": 0.02146986313164234,
+  "parts": {
+    "pixel": 0.007787549402564764,
+    "structure": 0.03298914432525635,
+    "edge": 0.003617596346884966,
+    "chroma": 0.0040958840399980545,
+    "feature": 0.239501953125,
+    "public_detection": 0.0,
+    "masked_rgb_mse": 0.00011956776870647445
+  },
+  "max_cuda_memory_gb": 2.9152445793151855
+}

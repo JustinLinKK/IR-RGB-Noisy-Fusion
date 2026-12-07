@@ -1,0 +1,22 @@
+flowchart TD
+ R[Capture RGB camera] --> C[Select calibration for camera configuration]
+ I[Capture IR-sensitive camera] --> C
+ C --> A[Rectify, verify pairing, register and crop]
+ A --> M[Retain matched RGB/IR with masks and scene groups]
+ I --> B[Clear IR plus synthetic black RGB; grouped crop variants]
+ B --> M
+ M --> RN[Add noise on RGB]
+ M --> IN[Add noise on IR]
+ M --> T[Uncorrupted stored RGB/IR to POSTECH teacher]
+ RN --> F[Five images; four corruption cases]
+ IN --> F
+ T --> F
+ T --> BOX[Fruit: add and review label boxes with source views]
+ BOX --> SPLIT[Freeze source families and temporal train / tune / evaluation blocks]
+ F --> SPLIT
+ SPLIT --> FIT[Adapt proposed fusion on camera training + public replay]
+ FIT --> TUNE[Select using camera tuning and public retention gates]
+ TUNE --> FREEZE[Freeze one proposed checkpoint]
+ FREEZE --> DET[Fixed-detector evaluation on withheld camera blocks]
+ F --> DET
+ F --> Q[Nonfruit: masked pseudo-reference quality evaluation]

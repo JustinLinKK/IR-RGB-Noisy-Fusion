@@ -1,0 +1,18 @@
+{
+  "state": "guard_launched",
+  "guard_pid": 340351,
+  "stage": "extended_pipeline",
+  "command": [
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/extended/deadline_guard.py",
+    "--stage",
+    "extended_pipeline",
+    "--cwd",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/extended",
+    "--",
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "-m",
+    "night.pipeline"
+  ],
+  "gpu_worker_must_remain_in_guarded_child_group": true
+}

@@ -1,0 +1,73 @@
+{
+  "rule": "highest public-validation mAP50-95; selected before examining camera outcomes",
+  "selected": "yolo11m",
+  "candidates": [
+    {
+      "name": "yolo11n",
+      "weights": "outputs/fruit4_v1/detector_train/weights/best.pt",
+      "sha256": "29a565a3c87b446833051ce80dcbe0cdd7cdd0afaec340501dcabc7a2dc252c6",
+      "classes": {
+        "0": "apple",
+        "1": "orange",
+        "2": "banana",
+        "3": "lemon"
+      },
+      "metrics": {
+        "metrics/precision(B)": 0.4975990017642071,
+        "metrics/recall(B)": 0.4896047388732959,
+        "metrics/mAP50(B)": 0.5194092456198913,
+        "metrics/mAP50-95(B)": 0.4202804217340141,
+        "fitness": 0.4202804217340141
+      },
+      "per_class_map50": [
+        0.6872318768703167,
+        0.5619267415846515,
+        0.06017748719443636,
+        0.7683008768301609
+      ],
+      "per_class_map50_95": [
+        0.553638610868452,
+        0.47091064288830226,
+        0.029684662474492984,
+        0.6268877707048089
+      ],
+      "evaluation_scope": "Open Images held-out validation; not camera test accuracy",
+      "device": "NVIDIA GeForce RTX 5090",
+      "ultralytics": "8.4.211"
+    },
+    {
+      "name": "yolo11m",
+      "weights": "outputs/fruit4_m_candidate/detector_train/weights/best.pt",
+      "sha256": "50daccf65bd7026b939acbab9260fc2d80f8c3782fd09bbbbfa48d557c88d19f",
+      "classes": {
+        "0": "apple",
+        "1": "orange",
+        "2": "banana",
+        "3": "lemon"
+      },
+      "metrics": {
+        "metrics/precision(B)": 0.6166602678038733,
+        "metrics/recall(B)": 0.5210859709644292,
+        "metrics/mAP50(B)": 0.5643485275413017,
+        "metrics/mAP50-95(B)": 0.4538457611873781,
+        "fitness": 0.4538457611873781
+      },
+      "per_class_map50": [
+        0.6954245298876771,
+        0.6746922501485666,
+        0.11623392996333344,
+        0.7710434001656298
+      ],
+      "per_class_map50_95": [
+        0.5660271071047068,
+        0.5681052894249173,
+        0.0538657744272447,
+        0.6273848737926435
+      ],
+      "evaluation_scope": "Open Images held-out validation; not camera test accuracy",
+      "device": "NVIDIA GeForce RTX 5090",
+      "ultralytics": "8.4.211"
+    }
+  ],
+  "local_camera_frames_used_for_training_or_selection": 0
+}

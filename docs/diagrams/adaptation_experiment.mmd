@@ -1,0 +1,14 @@
+flowchart LR
+ P[Public paired training + fruit proxy] --> PRE[Public pretraining]
+ C[Captured v11 source families and temporal blocks] --> TR[1399 camera training pairs]
+ C --> TU[391 tuning pairs]
+ C --> EV[477 evaluation pairs]
+ TR --> AD[Four camera adaptation candidates + public replay]
+ PRE --> AD
+ AD --> SEL[Tune metrics + public retention gates]
+ TU --> SEL
+ PV[729 public validation items] --> SEL
+ SEL --> FREEZE[Freeze one proposed checkpoint]
+ FREEZE --> EV
+ EV --> SCORES[Fixed YOLO fruit detection and nonfruit pseudo-reference quality]
+ DVN[Original DVN + classical + RGB/IR-only controls] --> SCORES

@@ -1,0 +1,17 @@
+{
+  "state": "guard_launched",
+  "guard_pid": 23539,
+  "stage": "precision_probe",
+  "command": [
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/deadline_guard.py",
+    "--stage",
+    "precision_probe",
+    "--cwd",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207",
+    "--",
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/precision_probe.py"
+  ],
+  "gpu_worker_must_remain_in_guarded_child_group": true
+}

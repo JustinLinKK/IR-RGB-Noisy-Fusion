@@ -1,0 +1,16 @@
+{
+  "steps": 24000,
+  "batch": 12,
+  "patch": 224,
+  "seed": 2026120703,
+  "checkpoints": [
+    8000,
+    16000,
+    24000
+  ],
+  "feature_weight": 0.03,
+  "fruit_probability": 0.3,
+  "box_loss_weight": 0.0,
+  "architecture": "signal_aware",
+  "lr": 5e-05
+}

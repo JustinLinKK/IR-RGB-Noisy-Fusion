@@ -1,0 +1,150 @@
+{
+  "public_training_batch_only": true,
+  "optimizer_updates": 0,
+  "results": [
+    {
+      "candidate": "continuation",
+      "scale": 65536.0,
+      "loss": 0.026348527520895004,
+      "parts": {
+        "pixel": 0.009251915849745274,
+        "structure": 0.033714473247528076,
+        "edge": 0.005039450712502003,
+        "chroma": 0.004777183290570974,
+        "feature": 0.270751953125,
+        "public_detection": 0.0
+      },
+      "bad_gradient_tensors": 214,
+      "first_bad": [
+        "coarse.backbone.rgb_encoder.stem.weight",
+        "coarse.backbone.rgb_encoder.stem.bias",
+        "coarse.backbone.rgb_encoder.blocks.0.0.scale"
+      ],
+      "max_unscaled_finite_gradient": null
+    },
+    {
+      "candidate": "continuation",
+      "scale": 4096.0,
+      "loss": 0.026348527520895004,
+      "parts": {
+        "pixel": 0.009251915849745274,
+        "structure": 0.033714473247528076,
+        "edge": 0.005039450712502003,
+        "chroma": 0.004777183290570974,
+        "feature": 0.270751953125,
+        "public_detection": 0.0
+      },
+      "bad_gradient_tensors": 0,
+      "first_bad": [],
+      "max_unscaled_finite_gradient": 0.09619140625
+    },
+    {
+      "candidate": "signal_aware",
+      "scale": 65536.0,
+      "loss": 0.026348527520895004,
+      "parts": {
+        "pixel": 0.009251915849745274,
+        "structure": 0.033714473247528076,
+        "edge": 0.005039450712502003,
+        "chroma": 0.004777183290570974,
+        "feature": 0.270751953125,
+        "public_detection": 0.0
+      },
+      "bad_gradient_tensors": 221,
+      "first_bad": [
+        "prior_mix",
+        "base.coarse.backbone.rgb_encoder.stem.weight",
+        "base.coarse.backbone.rgb_encoder.stem.bias"
+      ],
+      "max_unscaled_finite_gradient": null
+    },
+    {
+      "candidate": "signal_aware",
+      "scale": 4096.0,
+      "loss": 0.026348527520895004,
+      "parts": {
+        "pixel": 0.009251915849745274,
+        "structure": 0.033714473247528076,
+        "edge": 0.005039450712502003,
+        "chroma": 0.004777183290570974,
+        "feature": 0.270751953125,
+        "public_detection": 0.0
+      },
+      "bad_gradient_tensors": 0,
+      "first_bad": [],
+      "max_unscaled_finite_gradient": 0.09619140625
+    },
+    {
+      "candidate": "fruit_supervised",
+      "scale": 65536.0,
+      "loss": 0.043496906757354736,
+      "parts": {
+        "pixel": 0.009470220655202866,
+        "structure": 0.03875631093978882,
+        "edge": 0.005622576456516981,
+        "chroma": 0.004413916729390621,
+        "feature": 0.276123046875,
+        "public_detection": 5.213679790496826
+      },
+      "bad_gradient_tensors": 214,
+      "first_bad": [
+        "coarse.backbone.rgb_encoder.stem.weight",
+        "coarse.backbone.rgb_encoder.stem.bias",
+        "coarse.backbone.rgb_encoder.blocks.0.0.scale"
+      ],
+      "max_unscaled_finite_gradient": null
+    },
+    {
+      "candidate": "fruit_supervised",
+      "scale": 4096.0,
+      "loss": 0.043496906757354736,
+      "parts": {
+        "pixel": 0.009470220655202866,
+        "structure": 0.03875631093978882,
+        "edge": 0.005622576456516981,
+        "chroma": 0.004413916729390621,
+        "feature": 0.276123046875,
+        "public_detection": 5.213679790496826
+      },
+      "bad_gradient_tensors": 0,
+      "first_bad": [],
+      "max_unscaled_finite_gradient": 0.09686279296875
+    },
+    {
+      "candidate": "signal_fruit_supervised",
+      "scale": 65536.0,
+      "loss": 0.043496906757354736,
+      "parts": {
+        "pixel": 0.009470220655202866,
+        "structure": 0.03875631093978882,
+        "edge": 0.005622576456516981,
+        "chroma": 0.004413916729390621,
+        "feature": 0.276123046875,
+        "public_detection": 5.213679790496826
+      },
+      "bad_gradient_tensors": 221,
+      "first_bad": [
+        "prior_mix",
+        "base.coarse.backbone.rgb_encoder.stem.weight",
+        "base.coarse.backbone.rgb_encoder.stem.bias"
+      ],
+      "max_unscaled_finite_gradient": null
+    },
+    {
+      "candidate": "signal_fruit_supervised",
+      "scale": 4096.0,
+      "loss": 0.043496906757354736,
+      "parts": {
+        "pixel": 0.009470220655202866,
+        "structure": 0.03875631093978882,
+        "edge": 0.005622576456516981,
+        "chroma": 0.004413916729390621,
+        "feature": 0.276123046875,
+        "public_detection": 5.213679790496826
+      },
+      "bad_gradient_tensors": 0,
+      "first_bad": [],
+      "max_unscaled_finite_gradient": 0.09686279296875
+    }
+  ]
+}

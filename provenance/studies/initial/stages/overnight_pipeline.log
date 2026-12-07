@@ -1,0 +1,29 @@
+PIPELINE_PHASE public_training_and_selection
+PUBLIC_VAL incumbent_fixed 100 729
+PUBLIC_VAL incumbent_fixed 200 729
+PUBLIC_VAL incumbent_fixed 300 729
+PUBLIC_VAL incumbent_fixed 400 729
+PUBLIC_VAL incumbent_fixed 500 729
+PUBLIC_VAL incumbent_fixed 600 729
+PUBLIC_VAL incumbent_fixed 700 729
+PUBLIC_VALIDATED incumbent_fixed {'psnr': 40.82617157807017, 'ssim': 0.9678239360416516, 'edge_error': 0.005631067902278267} 0.43172306355990014
+CANDIDATE_FAILED continuation RuntimeError('The total norm of order 2.0 for gradients from `parameters` is non-finite, so it cannot be clipped. To disable this error and scale the gradients by the non-finite norm anyway, set `error_if_nonfinite=False`')
+CANDIDATE_FAILED signal_aware RuntimeError('The total norm of order 2.0 for gradients from `parameters` is non-finite, so it cannot be clipped. To disable this error and scale the gradients by the non-finite norm anyway, set `error_if_nonfinite=False`')
+CANDIDATE_FAILED fruit_supervised RuntimeError('The total norm of order 2.0 for gradients from `parameters` is non-finite, so it cannot be clipped. To disable this error and scale the gradients by the non-finite norm anyway, set `error_if_nonfinite=False`')
+CANDIDATE_FAILED signal_fruit_supervised RuntimeError('The total norm of order 2.0 for gradients from `parameters` is non-finite, so it cannot be clipped. To disable this error and scale the gradients by the non-finite norm anyway, set `error_if_nonfinite=False`')
+PUBLIC_SELECTION incumbent False
+PIPELINE_PHASE v11_transfer_validation
+OWN_VALIDATED 100 2436
+OWN_VALIDATED 200 2436
+OWN_VALIDATED 300 2436
+OWN_VALIDATED 400 2436
+OWN_VALIDATED 500 2436
+OWN_VALIDATED 600 2436
+OWN_VALIDATED 700 2436
+OWN_VALIDATED 800 2436
+OWN_VALIDATED 900 2436
+OWN_VALIDATED 1000 2436
+OWN_VALIDATED 1100 2436
+OWN_VALIDATED 1200 2436
+OWN_VALIDATED 1300 2436
+OWN_VALIDATED 1400 2436

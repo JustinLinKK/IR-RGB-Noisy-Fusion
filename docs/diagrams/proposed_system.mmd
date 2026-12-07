@@ -1,0 +1,17 @@
+flowchart LR
+ RGB[RGB] --> REST[Bounded input restoration: 4 to 24 to 24 to 4]
+ IR[IR] --> REST
+ REST --> RE[RGB encoder: 16/32/64/128]
+ REST --> IE[IR encoder: 16/32/64/128]
+ RE --> G[Multiscale softmax feature gates]
+ IE --> G
+ G --> D[Decoder residual]
+ REST --> P[Signal-stabilized HSV-value and IR-guided prior]
+ D --> A[Add coarse residual to prior]
+ P --> A
+ A --> N[Native refinement: 10 to 24 to 24 to 3]
+ REST --> N
+ N --> O[Add detail correction: fused RGB]
+ A --> O
+ O --> Y[Same frozen YOLO: fruit detection]
+ O --> Q[Masked nonfruit quality metrics]

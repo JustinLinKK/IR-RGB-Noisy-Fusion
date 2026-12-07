@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "training_rows": 1399,
+  "portable_cache_preparation": true,
+  "sampler_shape_mask_contract": true,
+  "cuda_initialized": false,
+  "test_root": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/portable_cpu_check",
+  "all_1399_cache_payload_hashes_identical": true,
+  "original_and_portable_sampler_exact_samples": 24,
+  "fidelity_loss_value_exact": true,
+  "fidelity_loss_gradient_parity": true,
+  "invalid_support_zero_gradient": true
+}

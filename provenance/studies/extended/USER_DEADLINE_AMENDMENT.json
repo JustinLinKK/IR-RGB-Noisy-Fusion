@@ -1,0 +1,10 @@
+{
+  "recorded_unix": 1796644730.7921064,
+  "user_instruction": "delay the due to 7:30",
+  "date": "2026-12-07",
+  "timezone": "America/Los_Angeles",
+  "authorized_gpu_end_utc": "2026-12-07T15:30:00Z",
+  "authorized_graceful_stop_utc": "2026-12-07T15:28:00Z",
+  "existing_attempt2_guard_keeps_earlier_14_00_utc_deadline": true,
+  "scope": "Additional guarded work may use the extension; no unrelated process may be stopped."
+}

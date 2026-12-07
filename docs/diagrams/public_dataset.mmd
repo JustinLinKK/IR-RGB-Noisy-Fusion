@@ -1,0 +1,16 @@
+flowchart TD
+ R[Collect public POSTECH RGB images] --> P[Aligned pair; recording-disjoint split]
+ I[Collect public POSTECH IR images] --> P
+ P --> RN[Branch 1: add RGB noise]
+ P --> IN[Branch 2: add IR noise]
+ P --> T[Branch 3: clean RGB and IR to POSTECH teacher]
+ RN --> FIVE[Five images: clean RGB, noisy RGB, clean IR, noisy IR, teacher fusion]
+ IN --> FIVE
+ T --> FIVE
+ FIVE --> FOUR[Four input-pair noise cases share one teacher target]
+ FOUR --> TRAIN[Public pretraining of proposed fusion]
+ OI[Open Images public fruit photos and human boxes] --> AUG[RGB and grayscale augmentation]
+ AUG --> YOLO[Train YOLO11m; public validation selection]
+ YOLO --> FIX[Retain apple, orange, banana channels; freeze detector]
+ OI --> PROXY[Explicit synthetic IR proxy; normal/dim/black augmentation]
+ PROXY --> TRAIN

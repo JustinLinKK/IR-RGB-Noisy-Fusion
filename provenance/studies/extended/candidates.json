@@ -1,0 +1,25 @@
+{
+  "candidates": [
+    {
+      "name": "public_best_extended",
+      "initialization": "Highest-ranked eligible original public candidate, or released incumbent if none qualifies",
+      "architecture": "signal_aware",
+      "steps": 24000,
+      "checkpoints": [
+        6000,
+        12000,
+        24000
+      ],
+      "batch": 12,
+      "patch": 224,
+      "lr": 2e-05,
+      "seed": 2026120709,
+      "feature_weight": 0.03,
+      "box_loss_weight": 0.003,
+      "fruit_probability": 0.5,
+      "max_seconds": 2700,
+      "initial_checkpoint": "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/results_attempt2/training/signal_aware/step_008000.pt",
+      "initial_checkpoint_sha256": "25fb2f0c4928d2f333348c1b9b89a035db09ca7aa31126ca5e0081f60c8b7881"
+    }
+  ]
+}

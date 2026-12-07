@@ -1,0 +1,17 @@
+{
+  "state": "guard_launched",
+  "guard_pid": 343460,
+  "stage": "parallel_camera_training",
+  "command": [
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/deadline_guard.py",
+    "--stage",
+    "parallel_camera_training",
+    "--cwd",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation",
+    "--",
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/train_coordinator.py"
+  ],
+  "gpu_worker_must_remain_in_guarded_child_group": true
+}

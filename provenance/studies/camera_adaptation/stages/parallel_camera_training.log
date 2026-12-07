@@ -1,0 +1,4 @@
+WORKER_STARTED camera_detail 343499 PGID 343461
+WORKER_STARTED camera_full 343500 PGID 343461
+WORKER_STARTED camera_task 343501 PGID 343461
+PARALLEL_TRAINING_ENDED [{'name': 'camera_detail', 'returncode': 0}, {'name': 'camera_full', 'returncode': 0}, {'name': 'camera_task', 'returncode': 0}]

@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "pid": 349132,
+  "pgid": 349132,
+  "command": [
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/final_coordinator.py"
+  ],
+  "started_utc": "2026-12-07T13:50:55.293583+00:00",
+  "deadline_epoch": 1796662800.0,
+  "guard_pid": 349131,
+  "returncode": 0,
+  "term_requested": false,
+  "forced_kill": false,
+  "ended_utc": "2026-12-07T14:00:24.255191+00:00"
+}

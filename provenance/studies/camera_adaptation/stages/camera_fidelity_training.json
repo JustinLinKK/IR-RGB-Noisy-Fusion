@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "pid": 346842,
+  "pgid": 346842,
+  "command": [
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/run_fidelity.py"
+  ],
+  "started_utc": "2026-12-07T13:30:03.114481+00:00",
+  "deadline_epoch": 1796662800.0,
+  "guard_pid": 346841,
+  "returncode": 0,
+  "term_requested": false,
+  "forced_kill": false,
+  "ended_utc": "2026-12-07T13:38:14.413741+00:00"
+}

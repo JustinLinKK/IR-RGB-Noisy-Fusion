@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "native_camera_ids": [
+    "dec05__c01_r000822_i000822",
+    "video_2026-11-29_18-52-48_635493__f0000380__no_light_ir",
+    "video_2026-11-22_16-26-30_109414__f0001265__no_light"
+  ],
+  "public_ids": [
+    "openimages_proxy/0471d3e80e3b5a37/dim",
+    "postech/01-24-21-31-40/21_31_45_013/normal"
+  ],
+  "three_fusion_methods_four_noise_cases_and_rgb_ir_controls_exact": true,
+  "teacher_reference_native_pixels_exact": true,
+  "public_training_cli_optimizer_update": true,
+  "camera_training_cli_optimizer_update": true,
+  "released_weights_unchanged": true,
+  "checkpoint_sha256": "89fa2363e6b884a2281aa47359c586b00fe0f2737afdfba632a73cf06bb908e0",
+  "deadline_utc": "2026-12-07T17:00:00Z"
+}

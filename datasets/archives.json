@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "format": "independently extractable ZIP shards; Git LFS",
+  "archives": [
+    {
+      "group": "validation_v11",
+      "path": "validation_v11-01-of-01.zip",
+      "bytes": 742208796,
+      "sha256": "4c95b2ce1e5b1ee6a85d6aa6991a0fd0824cc1ae3cb7883bef3d2be44bacf5b0",
+      "files": 12128,
+      "zip_crc": "passed"
+    },
+    {
+      "group": "public_fusion",
+      "path": "public_fusion-01-of-03.zip",
+      "bytes": 1703839329,
+      "sha256": "c0db071e449d76656403acb803d6368bae59a00e4b798254354748160599d507",
+      "files": 19411,
+      "zip_crc": "passed"
+    },
+    {
+      "group": "public_fusion",
+      "path": "public_fusion-02-of-03.zip",
+      "bytes": 1700814177,
+      "sha256": "97ac2508b3c4ca3eaba758025c0f4bd03012c27f2140ce6f26f80e9f1bf42d27",
+      "files": 5328,
+      "zip_crc": "passed"
+    },
+    {
+      "group": "public_fusion",
+      "path": "public_fusion-03-of-03.zip",
+      "bytes": 1117647665,
+      "sha256": "0847c4392847bed43153d94211855c027e1cf3c240e4b953d0b3788c64196de2",
+      "files": 3484,
+      "zip_crc": "passed"
+    },
+    {
+      "group": "public_detector",
+      "path": "public_detector-01-of-01.zip",
+      "bytes": 863195718,
+      "sha256": "40d01045e64a4094ca49be2a733ad1acd592d3b1397b47b320290db8aff3dbce",
+      "files": 6280,
+      "zip_crc": "passed"
+    }
+  ],
+  "uncompressed_bytes": 6396092376,
+  "files": 46631,
+  "validation_policy": "All 2436 image pairs, masks, references, labels, active manifest and calibration/registration records; bulky curation working arrays and retired release ZIP omitted with hashes in omitted_curation_audit.jsonl."
+}

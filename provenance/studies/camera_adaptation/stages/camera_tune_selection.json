@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "pid": 347449,
+  "pgid": 347449,
+  "command": [
+    "/home/justin/IR_RGB_Fusion_v2/.venv/bin/python",
+    "/home/justin/IR_RGB_Fusion_v2/overnight_20261207/adaptation/select_camera.py"
+  ],
+  "started_utc": "2026-12-07T13:38:15.187276+00:00",
+  "deadline_epoch": 1796662800.0,
+  "guard_pid": 347448,
+  "returncode": 0,
+  "term_requested": false,
+  "forced_kill": false,
+  "ended_utc": "2026-12-07T13:50:53.281548+00:00"
+}
