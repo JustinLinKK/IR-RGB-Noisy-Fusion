@@ -12,5 +12,5 @@ flowchart TD
  OI[Open Images public fruit photos and human boxes] --> AUG[RGB and grayscale augmentation]
  AUG --> YOLO[Train YOLO11m; public validation selection]
  YOLO --> FIX[Retain apple, orange, banana channels; freeze detector]
- OI --> PROXY[Explicit synthetic IR proxy; normal/dim/black augmentation]
+ OI --> PROXY[Explicit synthetic IR proxy; normal/poor-light/no-light augmentation]
  PROXY --> TRAIN

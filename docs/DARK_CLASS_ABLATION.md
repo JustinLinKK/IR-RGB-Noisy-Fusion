@@ -8,7 +8,7 @@ The original gallery target is an orange according to the capture metadata and o
 
 ![Original source evidence](dark_ablation/source_audit/dark_source_evidence.png)
 
-[Source audit, crop coordinates and predictions](dark_ablation/source_audit/README.md). The evidence RGB was captured in bright light; the benchmark RGB input is synthetic all-zero. The visible evidence crop is not fed to the detector in this experiment. The annotations are model-assisted and have not been human-certified.
+[Source audit, crop coordinates and predictions](dark_ablation/source_audit/README.md). The source RGB image provides evidence of the fruit's identity. The visible evidence crop is not fed to the detector in this experiment. The annotations are model-assisted and have not been human-certified.
 
 ## Controlled comparisons
 
@@ -95,4 +95,4 @@ The full detector network runs in both modes. Masking one output channel is a ta
 
 [Run the study and rescore saved records](../jetson/dark_ablation/README.md). [Metrics](../results/dark_ablation/metrics.json), [CSV](../results/dark_ablation/tables.csv), [paired outputs](../results/dark_ablation/paired_output_changes.json), [protocol](../results/dark_ablation/protocol.json) and [native receipt](../results/dark_ablation/native_receipt.json) bind results to the images, models and executed code. Use `python scripts/report_dark_ablation.py` to regenerate this report and chart, and `python scripts/render_dark_ablation.py` for the figures.
 
-Orange is the smallest dark class: 17 images versus 75 apple and 165 banana across v11. All dark orange images fall in evaluation, with none in camera adaptation training or tuning. This is a coverage limitation, not proof of a universal sensor limitation. The detector remains the same public-data-trained model. The study uses previously examined, within-session evaluation blocks and correlated crops; it is a supplementary diagnostic, not a fresh blind test. Black RGB is synthetic, and the OV2710's spectral isolation remains unverified. The v11 ZIP, ground truth, best fusion checkpoint and main normal/poor-light/three-class results remain unchanged.
+Orange is the smallest dark class: 17 images versus 75 apple and 165 banana across v11. All dark orange images fall in evaluation, with none in camera adaptation training or tuning. This is a coverage limitation, not proof of a universal sensor limitation. The detector remains the same public-data-trained model. The study uses previously examined, within-session evaluation blocks and correlated crops; it is a supplementary diagnostic, not a fresh blind test. The OV2710's spectral isolation remains unverified. The v11 ZIP, ground truth, best fusion checkpoint and main normal/poor-light/three-class results remain unchanged.

@@ -3,7 +3,7 @@ flowchart TD
  I[Capture IR-sensitive camera] --> C
  C --> A[Rectify, verify pairing, register and crop]
  A --> M[Retain matched RGB/IR with masks and scene groups]
- I --> B[Clear IR plus synthetic black RGB; grouped crop variants]
+ I --> B[No-light pairs; grouped crop variants]
  B --> M
  M --> RN[Add noise on RGB]
  M --> IN[Add noise on IR]

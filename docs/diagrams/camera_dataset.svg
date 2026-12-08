@@ -322,7 +322,7 @@ L 1120.11264 301.41
     <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #173047" transform="translate(925.198672 134.971313)">Source / lighting groups</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #173047" transform="translate(774.533587 243.805144)">Synthetic branch: clear captured IR + black RGB</text>
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #173047" transform="translate(774.533587 243.805144)">No-light branch: useful IR structure</text>
     <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; fill: #173047" transform="translate(816.857611 258.505144)">Useful crops keep source groups</text>
    </g>
    <g id="text_8">

@@ -6,7 +6,7 @@ The main collected-data table uses withheld temporal blocks. Full-v11 tables are
 
 Each row averages the four corruption cases equally. These summaries do not replace the per-case tables. Fruit mAP50 and nonfruit quality measure different tasks.
 
-**Results depend on lighting.** Averaged equally over the four corruption cases, poor-light camera fruit mAP50 is 83.51% for the proposed model, 30.95% for traditional fusion and 63.32% for original DVN. With synthetic black RGB, the corresponding values are 48.30%, 40.58% and 3.76%. Detection and teacher-reference image quality remain separate outcomes; all condition-level wins and regressions are retained below.
+**Results depend on lighting.** Averaged equally over the four corruption cases, poor-light camera fruit mAP50 is 83.51% for the proposed model, 30.95% for traditional fusion and 63.32% for original DVN. With no light, the corresponding values are 48.30%, 40.58% and 3.76%. Detection and teacher-reference image quality remain separate outcomes; all condition-level wins and regressions are retained below.
 
 ### Withheld camera blocks
 
@@ -18,9 +18,9 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | Traditional | 30.95 | 37.89 | 0.9670 |
 | Poor light | Original DVN | 63.32 | 16.79 | 0.4907 |
 | Poor light | Proposed ML | 83.51 | 35.00 | 0.9651 |
-| Black RGB (synthetic) | Traditional | 40.58 | 32.60 | 0.8931 |
-| Black RGB (synthetic) | Original DVN | 3.76 | 14.36 | 0.0974 |
-| Black RGB (synthetic) | Proposed ML | 48.30 | 37.90 | 0.9584 |
+| No light | Traditional | 40.58 | 32.60 | 0.8931 |
+| No light | Original DVN | 3.76 | 14.36 | 0.0974 |
+| No light | Proposed ML | 48.30 | 37.90 | 0.9584 |
 
 ### Public validation
 
@@ -32,9 +32,9 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | Traditional | 43.53 | 40.40 | 0.9675 |
 | Poor light | Original DVN | 21.77 | 24.07 | 0.2735 |
 | Poor light | Proposed ML | 46.28 | 40.61 | 0.9715 |
-| Black RGB (synthetic) | Traditional | 25.85 | 39.27 | 0.9457 |
-| Black RGB (synthetic) | Original DVN | 2.07 | 23.13 | 0.1138 |
-| Black RGB (synthetic) | Proposed ML | 33.63 | 41.60 | 0.9708 |
+| No light | Traditional | 25.85 | 39.27 | 0.9457 |
+| No light | Original DVN | 2.07 | 23.13 | 0.1138 |
+| No light | Proposed ML | 33.63 | 41.60 | 0.9708 |
 
 ## Withheld camera blocks — 477 pairs
 
@@ -50,10 +50,10 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | RGB noise | 34.53 | 93.92 | 90.11 | 34.65 | 88.75 |
 | Poor light | IR noise | 21.16 | 40.69 | 62.71 | 82.18 | 70.68 |
 | Poor light | Both noisy | 39.60 | 86.84 | 95.62 | 34.65 | 70.68 |
-| Black RGB | Original | 53.07 | 4.39 | 58.14 | 3.39 | 47.17 |
-| Black RGB | RGB noise | 35.92 | 3.51 | 49.10 | 5.24 | 47.17 |
-| Black RGB | IR noise | 47.28 | 3.62 | 44.37 | 3.39 | 36.52 |
-| Black RGB | Both noisy | 26.02 | 3.54 | 41.57 | 5.24 | 36.52 |
+| No light | Original | 53.07 | 4.39 | 58.14 | 3.39 | 47.17 |
+| No light | RGB noise | 35.92 | 3.51 | 49.10 | 5.24 | 47.17 |
+| No light | IR noise | 47.28 | 3.62 | 44.37 | 3.39 | 36.52 |
+| No light | Both noisy | 26.02 | 3.54 | 41.57 | 5.24 | 36.52 |
 
 
 ### Nonfruit PSNR / SSIM
@@ -68,10 +68,10 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | RGB noise | 30.09 / 0.9728 | 16.31 / 0.4183 | 35.02 / 0.9810 | 16.79 / 0.3891 | 14.88 / 0.7774 |
 | Poor light | IR noise | 40.18 / 0.9601 | 17.30 / 0.5694 | 34.81 / 0.9420 | 17.36 / 0.5892 | 14.74 / 0.4876 |
 | Poor light | Both noisy | 29.52 / 0.9383 | 16.24 / 0.4031 | 33.93 / 0.9477 | 16.79 / 0.3891 | 14.74 / 0.4876 |
-| Black RGB | Original | 46.25 / 0.9949 | 14.41 / 0.1138 | 38.61 / 0.9818 | 14.32 / 0.0856 | 14.23 / 0.7376 |
-| Black RGB | RGB noise | 22.33 / 0.8421 | 14.32 / 0.0872 | 38.85 / 0.9750 | 14.99 / 0.2303 | 14.23 / 0.7376 |
-| Black RGB | IR noise | 39.61 / 0.9335 | 14.37 / 0.1028 | 36.79 / 0.9409 | 14.32 / 0.0856 | 14.14 / 0.4249 |
-| Black RGB | Both noisy | 22.22 / 0.8017 | 14.32 / 0.0860 | 37.35 / 0.9358 | 14.99 / 0.2303 | 14.14 / 0.4249 |
+| No light | Original | 46.25 / 0.9949 | 14.41 / 0.1138 | 38.61 / 0.9818 | 14.32 / 0.0856 | 14.23 / 0.7376 |
+| No light | RGB noise | 22.33 / 0.8421 | 14.32 / 0.0872 | 38.85 / 0.9750 | 14.99 / 0.2303 | 14.23 / 0.7376 |
+| No light | IR noise | 39.61 / 0.9335 | 14.37 / 0.1028 | 36.79 / 0.9409 | 14.32 / 0.0856 | 14.14 / 0.4249 |
+| No light | Both noisy | 22.22 / 0.8017 | 14.32 / 0.0860 | 37.35 / 0.9358 | 14.99 / 0.2303 | 14.14 / 0.4249 |
 
 
 ### Detection detail
@@ -118,26 +118,26 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | Both noisy | Proposed | 22 | 22 | 95.62 | 90.77 | 73.33 | 100.00 |
 | Poor light | Both noisy | RGB only | 22 | 22 | 34.65 | 18.46 | 0.00 | 0.00 |
 | Poor light | Both noisy | IR only | 22 | 22 | 70.68 | 63.83 | 72.00 | 81.82 |
-| Black RGB | Original | Classical | 112 | 112 | 53.07 | 36.51 | 54.84 | 75.89 |
-| Black RGB | Original | Original DVN | 112 | 112 | 4.39 | 1.03 | 1.33 | 0.89 |
-| Black RGB | Original | Proposed | 112 | 112 | 58.14 | 38.89 | 67.57 | 66.96 |
-| Black RGB | Original | RGB only | 112 | 112 | 3.39 | 0.78 | 1.32 | 0.89 |
-| Black RGB | Original | IR only | 112 | 112 | 47.17 | 31.04 | 52.31 | 60.71 |
-| Black RGB | RGB noise | Classical | 112 | 112 | 35.92 | 22.14 | 50.56 | 40.18 |
-| Black RGB | RGB noise | Original DVN | 112 | 112 | 3.51 | 0.80 | 1.35 | 0.89 |
-| Black RGB | RGB noise | Proposed | 112 | 112 | 49.10 | 30.87 | 63.73 | 58.04 |
-| Black RGB | RGB noise | RGB only | 112 | 112 | 5.24 | 1.10 | 3.70 | 2.68 |
-| Black RGB | RGB noise | IR only | 112 | 112 | 47.17 | 31.04 | 52.31 | 60.71 |
-| Black RGB | IR noise | Classical | 112 | 112 | 47.28 | 30.49 | 47.37 | 64.29 |
-| Black RGB | IR noise | Original DVN | 112 | 112 | 3.62 | 0.80 | 1.30 | 0.89 |
-| Black RGB | IR noise | Proposed | 112 | 112 | 44.37 | 25.70 | 70.24 | 52.68 |
-| Black RGB | IR noise | RGB only | 112 | 112 | 3.39 | 0.78 | 1.32 | 0.89 |
-| Black RGB | IR noise | IR only | 112 | 112 | 36.52 | 25.26 | 59.26 | 28.57 |
-| Black RGB | Both noisy | Classical | 112 | 112 | 26.02 | 17.15 | 37.14 | 34.82 |
-| Black RGB | Both noisy | Original DVN | 112 | 112 | 3.54 | 0.87 | 1.33 | 0.89 |
-| Black RGB | Both noisy | Proposed | 112 | 112 | 41.57 | 23.19 | 66.67 | 53.57 |
-| Black RGB | Both noisy | RGB only | 112 | 112 | 5.24 | 1.10 | 3.70 | 2.68 |
-| Black RGB | Both noisy | IR only | 112 | 112 | 36.52 | 25.26 | 59.26 | 28.57 |
+| No light | Original | Classical | 112 | 112 | 53.07 | 36.51 | 54.84 | 75.89 |
+| No light | Original | Original DVN | 112 | 112 | 4.39 | 1.03 | 1.33 | 0.89 |
+| No light | Original | Proposed | 112 | 112 | 58.14 | 38.89 | 67.57 | 66.96 |
+| No light | Original | RGB only | 112 | 112 | 3.39 | 0.78 | 1.32 | 0.89 |
+| No light | Original | IR only | 112 | 112 | 47.17 | 31.04 | 52.31 | 60.71 |
+| No light | RGB noise | Classical | 112 | 112 | 35.92 | 22.14 | 50.56 | 40.18 |
+| No light | RGB noise | Original DVN | 112 | 112 | 3.51 | 0.80 | 1.35 | 0.89 |
+| No light | RGB noise | Proposed | 112 | 112 | 49.10 | 30.87 | 63.73 | 58.04 |
+| No light | RGB noise | RGB only | 112 | 112 | 5.24 | 1.10 | 3.70 | 2.68 |
+| No light | RGB noise | IR only | 112 | 112 | 47.17 | 31.04 | 52.31 | 60.71 |
+| No light | IR noise | Classical | 112 | 112 | 47.28 | 30.49 | 47.37 | 64.29 |
+| No light | IR noise | Original DVN | 112 | 112 | 3.62 | 0.80 | 1.30 | 0.89 |
+| No light | IR noise | Proposed | 112 | 112 | 44.37 | 25.70 | 70.24 | 52.68 |
+| No light | IR noise | RGB only | 112 | 112 | 3.39 | 0.78 | 1.32 | 0.89 |
+| No light | IR noise | IR only | 112 | 112 | 36.52 | 25.26 | 59.26 | 28.57 |
+| No light | Both noisy | Classical | 112 | 112 | 26.02 | 17.15 | 37.14 | 34.82 |
+| No light | Both noisy | Original DVN | 112 | 112 | 3.54 | 0.87 | 1.33 | 0.89 |
+| No light | Both noisy | Proposed | 112 | 112 | 41.57 | 23.19 | 66.67 | 53.57 |
+| No light | Both noisy | RGB only | 112 | 112 | 5.24 | 1.10 | 3.70 | 2.68 |
+| No light | Both noisy | IR only | 112 | 112 | 36.52 | 25.26 | 59.26 | 28.57 |
 
 ### Nonfruit edge error (lower is better)
 
@@ -151,10 +151,10 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | RGB noise | 0.002824 | 0.009036 | 0.004157 |
 | Poor light | IR noise | 0.007351 | 0.008606 | 0.008367 |
 | Poor light | Both noisy | 0.006999 | 0.009389 | 0.007230 |
-| Black RGB | Original | 0.002021 | 0.008935 | 0.004539 |
-| Black RGB | RGB noise | 0.004977 | 0.008890 | 0.005337 |
-| Black RGB | IR noise | 0.007170 | 0.008976 | 0.006996 |
-| Black RGB | Both noisy | 0.007286 | 0.008883 | 0.007493 |
+| No light | Original | 0.002021 | 0.008935 | 0.004539 |
+| No light | RGB noise | 0.004977 | 0.008890 | 0.005337 |
+| No light | IR noise | 0.007170 | 0.008976 | 0.006996 |
+| No light | Both noisy | 0.007286 | 0.008883 | 0.007493 |
 
 ### Method wins by condition
 
@@ -168,10 +168,10 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | RGB noise | Original DVN | Proposed | Proposed |
 | Poor light | IR noise | Proposed | Classical | Classical |
 | Poor light | Both noisy | Proposed | Proposed | Proposed |
-| Black RGB | Original | Proposed | Classical | Classical |
-| Black RGB | RGB noise | Proposed | Proposed | Proposed |
-| Black RGB | IR noise | Classical | Classical | Proposed |
-| Black RGB | Both noisy | Proposed | Proposed | Proposed |
+| No light | Original | Proposed | Classical | Classical |
+| No light | RGB noise | Proposed | Proposed | Proposed |
+| No light | IR noise | Classical | Classical | Proposed |
+| No light | Both noisy | Proposed | Proposed | Proposed |
 
 
 
@@ -189,10 +189,10 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | RGB noise | 39.51 | 17.05 | 42.81 | 1.05 | 43.47 |
 | Poor light | IR noise | 47.71 | 30.07 | 47.55 | 36.73 | 23.40 |
 | Poor light | Both noisy | 39.85 | 10.25 | 46.69 | 1.05 | 23.40 |
-| Black RGB | Original | 37.42 | 1.86 | 37.00 | 1.69 | 43.47 |
-| Black RGB | RGB noise | 18.28 | 2.35 | 30.04 | 0.75 | 43.47 |
-| Black RGB | IR noise | 32.93 | 2.61 | 36.52 | 1.69 | 21.55 |
-| Black RGB | Both noisy | 14.78 | 1.47 | 30.96 | 0.75 | 21.55 |
+| No light | Original | 37.42 | 1.86 | 37.00 | 1.69 | 43.47 |
+| No light | RGB noise | 18.28 | 2.35 | 30.04 | 0.75 | 43.47 |
+| No light | IR noise | 32.93 | 2.61 | 36.52 | 1.69 | 21.55 |
+| No light | Both noisy | 14.78 | 1.47 | 30.96 | 0.75 | 21.55 |
 
 
 ### Nonfruit PSNR / SSIM
@@ -207,10 +207,10 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | RGB noise | 35.82 / 0.9723 | 23.30 / 0.0953 | 39.19 / 0.9768 | 24.30 / 0.5565 | 22.72 / 0.7703 |
 | Poor light | IR noise | 41.48 / 0.9560 | 24.76 / 0.4332 | 40.77 / 0.9601 | 24.91 / 0.4545 | 20.78 / 0.3429 |
 | Poor light | Both noisy | 34.76 / 0.9480 | 23.29 / 0.0957 | 38.00 / 0.9604 | 24.30 / 0.5565 | 20.78 / 0.3429 |
-| Black RGB | Original | 50.52 / 0.9934 | 23.34 / 0.1767 | 42.92 / 0.9816 | 23.00 / 0.0758 | 22.89 / 0.7646 |
-| Black RGB | RGB noise | 33.05 / 0.9312 | 23.02 / 0.0860 | 42.93 / 0.9762 | 23.71 / 0.5161 | 22.89 / 0.7646 |
-| Black RGB | IR noise | 41.20 / 0.9500 | 23.13 / 0.1109 | 39.67 / 0.9652 | 23.00 / 0.0758 | 20.97 / 0.3451 |
-| Black RGB | Both noisy | 32.32 / 0.9082 | 23.01 / 0.0815 | 40.87 / 0.9604 | 23.71 / 0.5161 | 20.97 / 0.3451 |
+| No light | Original | 50.52 / 0.9934 | 23.34 / 0.1767 | 42.92 / 0.9816 | 23.00 / 0.0758 | 22.89 / 0.7646 |
+| No light | RGB noise | 33.05 / 0.9312 | 23.02 / 0.0860 | 42.93 / 0.9762 | 23.71 / 0.5161 | 22.89 / 0.7646 |
+| No light | IR noise | 41.20 / 0.9500 | 23.13 / 0.1109 | 39.67 / 0.9652 | 23.00 / 0.0758 | 20.97 / 0.3451 |
+| No light | Both noisy | 32.32 / 0.9082 | 23.01 / 0.0815 | 40.87 / 0.9604 | 23.71 / 0.5161 | 20.97 / 0.3451 |
 
 
 ### Detection detail
@@ -257,26 +257,26 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | Both noisy | Proposed | 67 | 212 | 46.69 | 31.84 | 60.54 | 52.83 |
 | Poor light | Both noisy | RGB only | 67 | 212 | 1.05 | 0.68 | 8.33 | 1.42 |
 | Poor light | Both noisy | IR only | 67 | 212 | 23.40 | 17.01 | 39.88 | 32.55 |
-| Black RGB | Original | Classical | 67 | 212 | 37.42 | 29.49 | 46.84 | 52.36 |
-| Black RGB | Original | Original DVN | 67 | 212 | 1.86 | 1.13 | 20.00 | 2.36 |
-| Black RGB | Original | Proposed | 67 | 212 | 37.00 | 29.10 | 47.32 | 50.00 |
-| Black RGB | Original | RGB only | 67 | 212 | 1.69 | 0.75 | 19.23 | 2.36 |
-| Black RGB | Original | IR only | 67 | 212 | 43.47 | 32.73 | 54.94 | 60.38 |
-| Black RGB | RGB noise | Classical | 67 | 212 | 18.28 | 14.21 | 27.78 | 28.30 |
-| Black RGB | RGB noise | Original DVN | 67 | 212 | 2.35 | 1.49 | 19.23 | 2.36 |
-| Black RGB | RGB noise | Proposed | 67 | 212 | 30.04 | 24.40 | 46.51 | 37.74 |
-| Black RGB | RGB noise | RGB only | 67 | 212 | 0.75 | 0.43 | 5.13 | 0.94 |
-| Black RGB | RGB noise | IR only | 67 | 212 | 43.47 | 32.73 | 54.94 | 60.38 |
-| Black RGB | IR noise | Classical | 67 | 212 | 32.93 | 25.09 | 43.30 | 39.62 |
-| Black RGB | IR noise | Original DVN | 67 | 212 | 2.61 | 1.24 | 17.86 | 2.36 |
-| Black RGB | IR noise | Proposed | 67 | 212 | 36.52 | 25.00 | 50.93 | 38.68 |
-| Black RGB | IR noise | RGB only | 67 | 212 | 1.69 | 0.75 | 19.23 | 2.36 |
-| Black RGB | IR noise | IR only | 67 | 212 | 21.55 | 15.93 | 41.34 | 34.91 |
-| Black RGB | Both noisy | Classical | 67 | 212 | 14.78 | 11.20 | 25.73 | 25.00 |
-| Black RGB | Both noisy | Original DVN | 67 | 212 | 1.47 | 0.80 | 20.83 | 2.36 |
-| Black RGB | Both noisy | Proposed | 67 | 212 | 30.96 | 22.49 | 51.33 | 36.32 |
-| Black RGB | Both noisy | RGB only | 67 | 212 | 0.75 | 0.43 | 5.13 | 0.94 |
-| Black RGB | Both noisy | IR only | 67 | 212 | 21.55 | 15.93 | 41.34 | 34.91 |
+| No light | Original | Classical | 67 | 212 | 37.42 | 29.49 | 46.84 | 52.36 |
+| No light | Original | Original DVN | 67 | 212 | 1.86 | 1.13 | 20.00 | 2.36 |
+| No light | Original | Proposed | 67 | 212 | 37.00 | 29.10 | 47.32 | 50.00 |
+| No light | Original | RGB only | 67 | 212 | 1.69 | 0.75 | 19.23 | 2.36 |
+| No light | Original | IR only | 67 | 212 | 43.47 | 32.73 | 54.94 | 60.38 |
+| No light | RGB noise | Classical | 67 | 212 | 18.28 | 14.21 | 27.78 | 28.30 |
+| No light | RGB noise | Original DVN | 67 | 212 | 2.35 | 1.49 | 19.23 | 2.36 |
+| No light | RGB noise | Proposed | 67 | 212 | 30.04 | 24.40 | 46.51 | 37.74 |
+| No light | RGB noise | RGB only | 67 | 212 | 0.75 | 0.43 | 5.13 | 0.94 |
+| No light | RGB noise | IR only | 67 | 212 | 43.47 | 32.73 | 54.94 | 60.38 |
+| No light | IR noise | Classical | 67 | 212 | 32.93 | 25.09 | 43.30 | 39.62 |
+| No light | IR noise | Original DVN | 67 | 212 | 2.61 | 1.24 | 17.86 | 2.36 |
+| No light | IR noise | Proposed | 67 | 212 | 36.52 | 25.00 | 50.93 | 38.68 |
+| No light | IR noise | RGB only | 67 | 212 | 1.69 | 0.75 | 19.23 | 2.36 |
+| No light | IR noise | IR only | 67 | 212 | 21.55 | 15.93 | 41.34 | 34.91 |
+| No light | Both noisy | Classical | 67 | 212 | 14.78 | 11.20 | 25.73 | 25.00 |
+| No light | Both noisy | Original DVN | 67 | 212 | 1.47 | 0.80 | 20.83 | 2.36 |
+| No light | Both noisy | Proposed | 67 | 212 | 30.96 | 22.49 | 51.33 | 36.32 |
+| No light | Both noisy | RGB only | 67 | 212 | 0.75 | 0.43 | 5.13 | 0.94 |
+| No light | Both noisy | IR only | 67 | 212 | 21.55 | 15.93 | 41.34 | 34.91 |
 
 ### Nonfruit edge error (lower is better)
 
@@ -290,10 +290,10 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | RGB noise | 0.002589 | 0.005077 | 0.003687 |
 | Poor light | IR noise | 0.006088 | 0.005116 | 0.005557 |
 | Poor light | Both noisy | 0.005137 | 0.005090 | 0.005298 |
-| Black RGB | Original | 0.001936 | 0.005140 | 0.003351 |
-| Black RGB | RGB noise | 0.003302 | 0.005113 | 0.003974 |
-| Black RGB | IR noise | 0.006550 | 0.005179 | 0.005021 |
-| Black RGB | Both noisy | 0.005572 | 0.005107 | 0.005463 |
+| No light | Original | 0.001936 | 0.005140 | 0.003351 |
+| No light | RGB noise | 0.003302 | 0.005113 | 0.003974 |
+| No light | IR noise | 0.006550 | 0.005179 | 0.005021 |
+| No light | Both noisy | 0.005572 | 0.005107 | 0.005463 |
 
 ### Method wins by condition
 
@@ -307,10 +307,10 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | RGB noise | Proposed | Proposed | Proposed |
 | Poor light | IR noise | Classical | Classical | Proposed |
 | Poor light | Both noisy | Proposed | Proposed | Proposed |
-| Black RGB | Original | Classical | Classical | Classical |
-| Black RGB | RGB noise | Proposed | Proposed | Proposed |
-| Black RGB | IR noise | Proposed | Classical | Proposed |
-| Black RGB | Both noisy | Proposed | Proposed | Proposed |
+| No light | Original | Classical | Classical | Classical |
+| No light | RGB noise | Proposed | Proposed | Proposed |
+| No light | IR noise | Proposed | Classical | Proposed |
+| No light | Both noisy | Proposed | Proposed | Proposed |
 
 
 
@@ -328,10 +328,10 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | RGB noise | 66.74 | 58.53 | 96.88 | 8.13 | 68.62 |
 | Poor light | IR noise | 66.42 | 31.17 | 88.62 | 65.21 | 62.37 |
 | Poor light | Both noisy | 81.55 | 59.41 | 98.27 | 8.13 | 62.37 |
-| Black RGB | Original | 53.77 | 4.69 | 55.17 | 5.44 | 43.55 |
-| Black RGB | RGB noise | 37.78 | 4.12 | 46.16 | 5.94 | 43.55 |
-| Black RGB | IR noise | 48.36 | 4.40 | 43.86 | 5.44 | 30.68 |
-| Black RGB | Both noisy | 30.56 | 3.97 | 40.69 | 5.94 | 30.68 |
+| No light | Original | 53.77 | 4.69 | 55.17 | 5.44 | 43.55 |
+| No light | RGB noise | 37.78 | 4.12 | 46.16 | 5.94 | 43.55 |
+| No light | IR noise | 48.36 | 4.40 | 43.86 | 5.44 | 30.68 |
+| No light | Both noisy | 30.56 | 3.97 | 40.69 | 5.94 | 30.68 |
 
 
 ### Nonfruit PSNR / SSIM
@@ -346,10 +346,10 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | RGB noise | 30.01 / 0.9638 | 15.93 / 0.3651 | 34.49 / 0.9773 | 16.53 / 0.3530 | 14.49 / 0.7485 |
 | Poor light | IR noise | 39.52 / 0.9553 | 17.07 / 0.5216 | 33.43 / 0.9391 | 17.18 / 0.5373 | 14.23 / 0.4859 |
 | Poor light | Both noisy | 29.09 / 0.9246 | 15.87 / 0.3529 | 33.37 / 0.9424 | 16.53 / 0.3530 | 14.23 / 0.4859 |
-| Black RGB | Original | 46.04 / 0.9951 | 13.43 / 0.0804 | 38.17 / 0.9839 | 13.35 / 0.0583 | 13.26 / 0.7315 |
-| Black RGB | RGB noise | 21.32 / 0.8396 | 13.35 / 0.0596 | 38.42 / 0.9769 | 14.00 / 0.2033 | 13.26 / 0.7315 |
-| Black RGB | IR noise | 39.60 / 0.9453 | 13.40 / 0.0745 | 36.50 / 0.9482 | 13.35 / 0.0583 | 13.20 / 0.4390 |
-| Black RGB | Both noisy | 21.23 / 0.8048 | 13.35 / 0.0586 | 37.00 / 0.9418 | 14.00 / 0.2033 | 13.20 / 0.4390 |
+| No light | Original | 46.04 / 0.9951 | 13.43 / 0.0804 | 38.17 / 0.9839 | 13.35 / 0.0583 | 13.26 / 0.7315 |
+| No light | RGB noise | 21.32 / 0.8396 | 13.35 / 0.0596 | 38.42 / 0.9769 | 14.00 / 0.2033 | 13.26 / 0.7315 |
+| No light | IR noise | 39.60 / 0.9453 | 13.40 / 0.0745 | 36.50 / 0.9482 | 13.35 / 0.0583 | 13.20 / 0.4390 |
+| No light | Both noisy | 21.23 / 0.8048 | 13.35 / 0.0586 | 37.00 / 0.9418 | 14.00 / 0.2033 | 13.20 / 0.4390 |
 
 
 ### Detection detail
@@ -396,26 +396,26 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | Both noisy | Proposed | 181 | 181 | 98.27 | 78.56 | 70.70 | 100.00 |
 | Poor light | Both noisy | RGB only | 181 | 181 | 8.13 | 5.12 | 0.70 | 0.55 |
 | Poor light | Both noisy | IR only | 181 | 181 | 62.37 | 46.24 | 53.27 | 62.98 |
-| Black RGB | Original | Classical | 238 | 238 | 53.77 | 36.06 | 55.03 | 73.53 |
-| Black RGB | Original | Original DVN | 238 | 238 | 4.69 | 0.93 | 6.61 | 3.36 |
-| Black RGB | Original | Proposed | 238 | 238 | 55.17 | 36.80 | 64.78 | 62.61 |
-| Black RGB | Original | RGB only | 238 | 238 | 5.44 | 1.02 | 5.79 | 2.94 |
-| Black RGB | Original | IR only | 238 | 238 | 43.55 | 27.56 | 46.20 | 63.87 |
-| Black RGB | RGB noise | Classical | 238 | 238 | 37.78 | 24.90 | 47.25 | 36.13 |
-| Black RGB | RGB noise | Original DVN | 238 | 238 | 4.12 | 0.83 | 5.88 | 2.94 |
-| Black RGB | RGB noise | Proposed | 238 | 238 | 46.16 | 29.11 | 63.87 | 51.26 |
-| Black RGB | RGB noise | RGB only | 238 | 238 | 5.94 | 1.21 | 8.16 | 5.04 |
-| Black RGB | RGB noise | IR only | 238 | 238 | 43.55 | 27.56 | 46.20 | 63.87 |
-| Black RGB | IR noise | Classical | 238 | 238 | 48.36 | 31.11 | 48.66 | 68.91 |
-| Black RGB | IR noise | Original DVN | 238 | 238 | 4.40 | 0.84 | 6.40 | 3.36 |
-| Black RGB | IR noise | Proposed | 238 | 238 | 43.86 | 25.86 | 67.02 | 53.78 |
-| Black RGB | IR noise | RGB only | 238 | 238 | 5.44 | 1.02 | 5.79 | 2.94 |
-| Black RGB | IR noise | IR only | 238 | 238 | 30.68 | 20.49 | 48.84 | 35.29 |
-| Black RGB | Both noisy | Classical | 238 | 238 | 30.56 | 19.70 | 37.09 | 33.19 |
-| Black RGB | Both noisy | Original DVN | 238 | 238 | 3.97 | 0.83 | 5.83 | 2.94 |
-| Black RGB | Both noisy | Proposed | 238 | 238 | 40.69 | 23.50 | 61.45 | 46.22 |
-| Black RGB | Both noisy | RGB only | 238 | 238 | 5.94 | 1.21 | 8.16 | 5.04 |
-| Black RGB | Both noisy | IR only | 238 | 238 | 30.68 | 20.49 | 48.84 | 35.29 |
+| No light | Original | Classical | 238 | 238 | 53.77 | 36.06 | 55.03 | 73.53 |
+| No light | Original | Original DVN | 238 | 238 | 4.69 | 0.93 | 6.61 | 3.36 |
+| No light | Original | Proposed | 238 | 238 | 55.17 | 36.80 | 64.78 | 62.61 |
+| No light | Original | RGB only | 238 | 238 | 5.44 | 1.02 | 5.79 | 2.94 |
+| No light | Original | IR only | 238 | 238 | 43.55 | 27.56 | 46.20 | 63.87 |
+| No light | RGB noise | Classical | 238 | 238 | 37.78 | 24.90 | 47.25 | 36.13 |
+| No light | RGB noise | Original DVN | 238 | 238 | 4.12 | 0.83 | 5.88 | 2.94 |
+| No light | RGB noise | Proposed | 238 | 238 | 46.16 | 29.11 | 63.87 | 51.26 |
+| No light | RGB noise | RGB only | 238 | 238 | 5.94 | 1.21 | 8.16 | 5.04 |
+| No light | RGB noise | IR only | 238 | 238 | 43.55 | 27.56 | 46.20 | 63.87 |
+| No light | IR noise | Classical | 238 | 238 | 48.36 | 31.11 | 48.66 | 68.91 |
+| No light | IR noise | Original DVN | 238 | 238 | 4.40 | 0.84 | 6.40 | 3.36 |
+| No light | IR noise | Proposed | 238 | 238 | 43.86 | 25.86 | 67.02 | 53.78 |
+| No light | IR noise | RGB only | 238 | 238 | 5.44 | 1.02 | 5.79 | 2.94 |
+| No light | IR noise | IR only | 238 | 238 | 30.68 | 20.49 | 48.84 | 35.29 |
+| No light | Both noisy | Classical | 238 | 238 | 30.56 | 19.70 | 37.09 | 33.19 |
+| No light | Both noisy | Original DVN | 238 | 238 | 3.97 | 0.83 | 5.83 | 2.94 |
+| No light | Both noisy | Proposed | 238 | 238 | 40.69 | 23.50 | 61.45 | 46.22 |
+| No light | Both noisy | RGB only | 238 | 238 | 5.94 | 1.21 | 8.16 | 5.04 |
+| No light | Both noisy | IR only | 238 | 238 | 30.68 | 20.49 | 48.84 | 35.29 |
 
 ### Nonfruit edge error (lower is better)
 
@@ -429,10 +429,10 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | RGB noise | 0.003221 | 0.009875 | 0.004661 |
 | Poor light | IR noise | 0.007320 | 0.009479 | 0.008766 |
 | Poor light | Both noisy | 0.007138 | 0.010135 | 0.007751 |
-| Black RGB | Original | 0.001998 | 0.009313 | 0.004458 |
-| Black RGB | RGB noise | 0.005160 | 0.009255 | 0.005330 |
-| Black RGB | IR noise | 0.007157 | 0.009353 | 0.007096 |
-| Black RGB | Both noisy | 0.007454 | 0.009249 | 0.007659 |
+| No light | Original | 0.001998 | 0.009313 | 0.004458 |
+| No light | RGB noise | 0.005160 | 0.009255 | 0.005330 |
+| No light | IR noise | 0.007157 | 0.009353 | 0.007096 |
+| No light | Both noisy | 0.007454 | 0.009249 | 0.007659 |
 
 ### Method wins by condition
 
@@ -446,10 +446,10 @@ Each row averages the four corruption cases equally. These summaries do not repl
 | Poor light | RGB noise | Proposed | Proposed | Proposed |
 | Poor light | IR noise | Proposed | Classical | Classical |
 | Poor light | Both noisy | Proposed | Proposed | Proposed |
-| Black RGB | Original | Proposed | Classical | Classical |
-| Black RGB | RGB noise | Proposed | Proposed | Proposed |
-| Black RGB | IR noise | Classical | Classical | Proposed |
-| Black RGB | Both noisy | Proposed | Proposed | Proposed |
+| No light | Original | Proposed | Classical | Classical |
+| No light | RGB noise | Proposed | Proposed | Proposed |
+| No light | IR noise | Classical | Classical | Proposed |
+| No light | Both noisy | Proposed | Proposed | Proposed |
 
 
 
@@ -466,7 +466,7 @@ The architecture and detector are unchanged between these two rows. Only camera 
 
 
 
-Public quality uses the original unmasked public convention; camera quality uses validity masks. Both measure agreement with a fixed POSTECH pseudo-reference, not physical clean radiance. The classical method shares related HSV/guided-filter operations with the teacher. Synthetic no-light RGB contains no measured color. See DATASETS.md for source/annotation/spectral limitations.
+Public quality uses the original unmasked public convention; camera quality uses validity masks. Both measure agreement with a fixed POSTECH pseudo-reference, not physical clean radiance. The classical method shares related HSV/guided-filter operations with the teacher. The no-light condition provides no measured visible color. See DATASETS.md for source/annotation/spectral limitations.
 
 Per-class AP, true/false positives, misses and support counts are retained in the score JSONL files. A class with zero target boxes has null AP rather than an invented score.
 

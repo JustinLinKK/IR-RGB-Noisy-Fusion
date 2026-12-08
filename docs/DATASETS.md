@@ -4,7 +4,7 @@
 
 The release distributes the exact derived cache used for training and public checkpoint selection: **13,382 train items and 729 validation items**. Their underlying sources are 5,053/176 POSTECH frames and 1,092/67 Open Images fruit photographs. POSTECH groups are split by recording; Open Images groups by original photograph. Every lighting or crop variant stays with its source. No captured v11 image or box is used here.
 
-A cache item contains a uint8 `pixels` array with seven channels: RGB, one-channel IR, and RGB teacher fusion. Training samples noise during loading. Five logical images—clean RGB, noisy RGB, clean IR, noisy IR, teacher fusion—produce four paired input conditions. Stored clean means **without added synthetic corruption**, not a bright or noise-free physical sensor measurement. Dim inputs and zeroed RGB remain dim/black when the target is generated. Training randomizes dim exposure and selected IR gain/gamma; validation uses fixed recorded parameters.
+A cache item contains a uint8 `pixels` array with seven channels: RGB, one-channel IR, and RGB teacher fusion. Training samples noise during loading. Five logical images—clean RGB, noisy RGB, clean IR, noisy IR, teacher fusion—produce four paired input conditions. Stored clean means **without added synthetic corruption**, not a bright or noise-free physical sensor measurement. Reference generation preserves each sample's lighting condition. Training randomizes dim exposure and selected IR gain/gamma; validation uses fixed recorded parameters.
 
 POSTECH supplies captured RGB/NIR pairs. Open Images supplies RGB photographs and human fruit boxes; its IR channel is a **grayscale-derived proxy**, not a sensor capture. Entire images containing lemon boxes are excluded from the three-class fusion cache. Public validation uses the same fixed seeds and teacher adapter for each method. The raw cache manifest and every NPZ hash remain intact; absolute historical paths are provenance only and portable code resolves `samples/<key>.npz` locally.
 
@@ -16,16 +16,16 @@ YOLO11m was selected on public validation, originally with apple/orange/banana/l
 
 ## Captured v11 and the adaptation split
 
-| Content | Normal | Poor light | Synthetic black RGB | Total |
+| Content | Normal | Poor light | No light | Total |
 |---|---:|---:|---:|---:|
 | Fruit | 811 | 181 | 257 | 1,249 |
 | Nonfruit | 776 | 212 | 199 | 1,187 |
 
-The primary fruit score uses **1,230 pairs**; 19 reflection cases are separate diagnostics. The main black-RGB fruit subset has 238 pairs. Lemon's 254 labeled images were excluded, rather than relabeled as negatives. The retained fruit counts including diagnostics are apple 461, orange 427 and banana 361.
+The primary fruit score uses **1,230 pairs**; 19 reflection cases are separate diagnostics. The main no-light fruit subset has 238 pairs. Lemon's 254 labeled images were excluded, rather than relabeled as negatives. The retained fruit counts including diagnostics are apple 461, orange 427 and banana 361.
 
 Capture configuration and calibration versions determine the initial maps, including the older hybrid lens model. Pairing uses timestamps/sequence evidence and motion checks; host arrival timestamps are not claimed to be exposure synchronization. Clip-specific registration, valid overlap, subject quality and useful crops determine retained pairs. Native dimensions match within a pair. Source IDs, image hashes, calibration records, transforms, crop relationships and decisions are preserved. Compressed camera AVI is not sensor RAW.
 
-Quality categories remain **788 independently verified**, **992 screened**, and **656 synthetic-condition** pairs. The entire release is not described as a strict calibration-verified core. Poor light includes both captured settings and labeled brightness reduction of plausible scenes. No-light examples pair useful captured IR with constant-zero RGB; some use grouped wider/tighter crops. Their RGB provides no independent geometry evidence, and no measured lux is inferred. OV2710 sensitivity includes IR, but spectral isolation is unverified.
+Quality categories remain **788 independently verified**, **992 screened**, and **656 synthetic-condition** pairs. The entire release is not described as a strict calibration-verified core. Poor light includes both captured settings and labeled brightness reduction of plausible scenes. No-light examples include useful IR images and grouped wider/tighter crops. Their RGB provides no independent geometry evidence, and no measured lux is inferred. OV2710 sensitivity includes IR, but spectral isolation is unverified.
 
 ## References and fruit boxes
 

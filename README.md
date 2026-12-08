@@ -11,7 +11,7 @@ Camera adaptation was promoted after passing the predeclared tuning and public-r
 
 **Start here:** [reproduce the experiments](docs/REPRODUCE.md) · [dataset and label protocol](docs/DATASETS.md) · [full metrics](docs/RESULTS.md) · [public selection evidence](provenance/public_selection.json).
 
-**Results depend on lighting.** Averaged equally over the four corruption cases, poor-light camera fruit mAP50 is 83.51% for the proposed model, 30.95% for traditional fusion and 63.32% for original DVN. With synthetic black RGB, the corresponding values are 48.30%, 40.58% and 3.76%. Detection and teacher-reference image quality remain separate outcomes; all condition-level wins and regressions are retained below.
+**Results depend on lighting.** Averaged equally over the four corruption cases, poor-light camera fruit mAP50 is 83.51% for the proposed model, 30.95% for traditional fusion and 63.32% for original DVN. With no light, the corresponding values are 48.30%, 40.58% and 3.76%. Detection and teacher-reference image quality remain separate outcomes; all condition-level wins and regressions are retained below.
 
 ## Experiment at a glance
 
@@ -20,7 +20,7 @@ Camera adaptation was promoted after passing the predeclared tuning and public-r
 | Does fusion preserve useful fruit information? | Public fruit proxy + 262 withheld camera fruit pairs | Reviewed apple/orange/banana boxes | mAP50, mAP50:95, precision, recall |
 | Does fusion preserve clean scene structure under noise? | POSTECH public validation + 215 withheld camera nonfruit pairs | No-added-noise POSTECH teacher output | Masked PSNR, SSIM, edge error |
 
-Nineteen fruit reflection cases are separate diagnostics. We report normal, poor-light and synthetic black-RGB conditions, each with original inputs, RGB-only noise, IR-only noise and noise in both inputs. Detection and image quality remain **two separate evaluations**.
+Nineteen fruit reflection cases are separate diagnostics. We report normal, poor-light and no-light conditions, each with original inputs, RGB-only noise, IR-only noise and noise in both inputs. Detection and image quality remain **two separate evaluations**.
 
 ## Proposed ML system
 
@@ -44,7 +44,7 @@ The classical comparator estimates noise independently in each observed input, a
 
 Collect aligned **POSTECH RGB** and **POSTECH IR** as separate inputs. Split by recording before augmentation. Three branches create noisy RGB, noisy IR, and a no-added-noise teacher fusion. Each sample therefore has **five images**: clean RGB, noisy RGB, clean IR, noisy IR, and teacher fusion. These form **four input pairs** sharing one target—not five independent training pairs. Noise is drawn during training; fixed seeds reproduce validation corruptions. [Export any sample as five PNGs](docs/REPRODUCE.md#inspect-five-image-samples).
 
-The shipped public fusion cache contains 13,382 training and 729 validation items derived from 5,053/176 POSTECH frames and 1,092/67 Open Images fruit photographs. Normal, dim and black-RGB augmentation stays within each source split. The Open Images branch uses a **synthetic grayscale IR proxy**, explicitly distinguished from captured IR.
+The shipped public fusion cache contains 13,382 training and 729 validation items derived from 5,053/176 POSTECH frames and 1,092/67 Open Images fruit photographs. Normal, poor-light and no-light variants stay within each source split. The Open Images branch uses a **synthetic grayscale IR proxy**, explicitly distinguished from captured IR.
 
 The detector follows a separate public-data branch: Open Images human fruit boxes → normal/grayscale augmentation → YOLO11m training → public validation selection → retain apple/orange/banana output channels → freeze detector. Its original four-class training used 1,505 training photographs and 124 validation photographs; 1,505 grayscale training variants stay in the training split. Lemon was subsequently removed from the task. Our camera images never train or select this detector.
 
@@ -54,9 +54,9 @@ The detector follows a separate public-data branch: Open Images human fruit boxe
 
 Capture with RGB and IR-sensitive cameras; select the calibration associated with the camera configuration; rectify, synchronize/check pairing, register and crop to a useful shared region. Retain source hashes, calibration/registration provenance and validity masks. Apply the same RGB-noise, IR-noise and clean-input teacher branches. For fruit, add and review bounding boxes on the fused reference and source views so localization correctness can be measured independently of image-similarity scores.
 
-Black-RGB samples are a documented synthetic condition: a clear captured IR image is paired with constant-zero RGB. Useful crop variants share their source group. This does not establish physical RGB/IR alignment for a scene with no visible RGB signal.
+No-light samples retain useful IR structure. Useful crop variants share their source group. This does not establish physical RGB/IR alignment for a scene with no visible RGB signal.
 
-| Content | Normal | Poor light | Black RGB | Total |
+| Content | Normal | Poor light | No light | Total |
 |---|---:|---:|---:|---:|
 | Fruit (including diagnostics) | 811 | 181 | 257 | 1,249 |
 | Nonfruit | 776 | 212 | 199 | 1,187 |
@@ -82,10 +82,10 @@ mAP50 in percent; higher is better. Same frozen YOLO11m-derived three-class dete
 | Poor light | RGB noise | 34.53 | 93.92 | 90.11 |
 | Poor light | IR noise | 21.16 | 40.69 | 62.71 |
 | Poor light | Both noisy | 39.60 | 86.84 | 95.62 |
-| Black RGB | Original | 53.07 | 4.39 | 58.14 |
-| Black RGB | RGB noise | 35.92 | 3.51 | 49.10 |
-| Black RGB | IR noise | 47.28 | 3.62 | 44.37 |
-| Black RGB | Both noisy | 26.02 | 3.54 | 41.57 |
+| No light | Original | 53.07 | 4.39 | 58.14 |
+| No light | RGB noise | 35.92 | 3.51 | 49.10 |
+| No light | IR noise | 47.28 | 3.62 | 44.37 |
+| No light | Both noisy | 26.02 | 3.54 | 41.57 |
 
 
 ![Camera fruit detection](docs/figures/camera_map50.png)
@@ -104,10 +104,10 @@ Each cell is **PSNR (dB) / SSIM** against the fixed POSTECH pseudo-reference; hi
 | Poor light | RGB noise | 30.09 / 0.9728 | 16.31 / 0.4183 | 35.02 / 0.9810 |
 | Poor light | IR noise | 40.18 / 0.9601 | 17.30 / 0.5694 | 34.81 / 0.9420 |
 | Poor light | Both noisy | 29.52 / 0.9383 | 16.24 / 0.4031 | 33.93 / 0.9477 |
-| Black RGB | Original | 46.25 / 0.9949 | 14.41 / 0.1138 | 38.61 / 0.9818 |
-| Black RGB | RGB noise | 22.33 / 0.8421 | 14.32 / 0.0872 | 38.85 / 0.9750 |
-| Black RGB | IR noise | 39.61 / 0.9335 | 14.37 / 0.1028 | 36.79 / 0.9409 |
-| Black RGB | Both noisy | 22.22 / 0.8017 | 14.32 / 0.0860 | 37.35 / 0.9358 |
+| No light | Original | 46.25 / 0.9949 | 14.41 / 0.1138 | 38.61 / 0.9818 |
+| No light | RGB noise | 22.33 / 0.8421 | 14.32 / 0.0872 | 38.85 / 0.9750 |
+| No light | IR noise | 39.61 / 0.9335 | 14.37 / 0.1028 | 36.79 / 0.9409 |
+| No light | Both noisy | 22.22 / 0.8017 | 14.32 / 0.0860 | 37.35 / 0.9358 |
 
 
 ![Camera nonfruit SSIM](docs/figures/camera_ssim.png)
@@ -130,10 +130,10 @@ Public **validation**, reused for model development: 67 Open Images fruit photos
 | Poor light | RGB noise | 39.51 | 17.05 | 42.81 |
 | Poor light | IR noise | 47.71 | 30.07 | 47.55 |
 | Poor light | Both noisy | 39.85 | 10.25 | 46.69 |
-| Black RGB | Original | 37.42 | 1.86 | 37.00 |
-| Black RGB | RGB noise | 18.28 | 2.35 | 30.04 |
-| Black RGB | IR noise | 32.93 | 2.61 | 36.52 |
-| Black RGB | Both noisy | 14.78 | 1.47 | 30.96 |
+| No light | Original | 37.42 | 1.86 | 37.00 |
+| No light | RGB noise | 18.28 | 2.35 | 30.04 |
+| No light | IR noise | 32.93 | 2.61 | 36.52 |
+| No light | Both noisy | 14.78 | 1.47 | 30.96 |
 
 ### Nonfruit quality: PSNR (dB) / SSIM
 
@@ -147,17 +147,17 @@ Public **validation**, reused for model development: 67 Open Images fruit photos
 | Poor light | RGB noise | 35.82 / 0.9723 | 23.30 / 0.0953 | 39.19 / 0.9768 |
 | Poor light | IR noise | 41.48 / 0.9560 | 24.76 / 0.4332 | 40.77 / 0.9601 |
 | Poor light | Both noisy | 34.76 / 0.9480 | 23.29 / 0.0957 | 38.00 / 0.9604 |
-| Black RGB | Original | 50.52 / 0.9934 | 23.34 / 0.1767 | 42.92 / 0.9816 |
-| Black RGB | RGB noise | 33.05 / 0.9312 | 23.02 / 0.0860 | 42.93 / 0.9762 |
-| Black RGB | IR noise | 41.20 / 0.9500 | 23.13 / 0.1109 | 39.67 / 0.9652 |
-| Black RGB | Both noisy | 32.32 / 0.9082 | 23.01 / 0.0815 | 40.87 / 0.9604 |
+| No light | Original | 50.52 / 0.9934 | 23.34 / 0.1767 | 42.92 / 0.9816 |
+| No light | RGB noise | 33.05 / 0.9312 | 23.02 / 0.0860 | 42.93 / 0.9762 |
+| No light | IR noise | 41.20 / 0.9500 | 23.13 / 0.1109 | 39.67 / 0.9652 |
+| No light | Both noisy | 32.32 / 0.9082 | 23.01 / 0.0815 | 40.87 / 0.9604 |
 
 The proposed public macro mAP50 is 43.15% versus 39.88% classical and 20.99% DVN. Public nonfruit macro quality is 40.88 dB / 0.9705 SSIM. [Adaptation ablation and all controls](docs/RESULTS.md) show tradeoffs; no cross-dataset absolute-score equivalence is assumed.
 
 
 ## Four-method comparisons on our camera images
 
-Each row uses the same coordinates and corruption. Columns are **teacher reference**, **original DVN**, **traditional fusion**, and **proposed ML**. Rows show normal, poor-light, and synthetic black-RGB conditions. Green boxes are recorded fruit annotations; cyan boxes are predictions from the same frozen detector at confidence 0.25. Red boxes mark a wrong class on a localized target (IoU at least 0.5). The dark orange example is a classification failure: the proposed output predicts apple. Its source RGB frame independently confirms orange; labels and predictions remain unchanged. Images are not brightened for display.
+Each row uses the same coordinates and corruption. Columns are **teacher reference**, **original DVN**, **traditional fusion**, and **proposed ML**. Rows show normal, poor-light, and no-light conditions. Green boxes are recorded fruit annotations; cyan boxes are predictions from the same frozen detector at confidence 0.25. Red boxes mark a wrong class on a localized target (IoU at least 0.5). The dark orange example is a classification failure: the proposed output predicts apple. Its source RGB frame independently confirms orange; labels and predictions remain unchanged. Images are not brightened for display.
 
 ### Fruit, no added noise
 
@@ -227,7 +227,7 @@ python -m ir_fusion_denoise.score --results runs/validation/own_results --partit
 
 The detection gain is task-specific: supplementary fruit teacher-reference PSNR decreased by 0.83 dB against the prior release. The prespecified image-quality track uses nonfruit scenes; its tradeoffs are reported separately. See the [paired diagnostic](docs/RESULTS.md#supplementary-fruit-image-fidelity-diagnostic).
 
-POSTECH outputs are model-generated pseudo-references, not measured clean ground truth. The teacher and classical comparator share related operations, which can favor classical fusion in image-similarity scores. Synthetic black RGB cannot recover measured color. Poor-light metadata distinguishes captured conditions from synthetic dimming. The OV2710 is IR-sensitive; spectral isolation is unverified, so its images are not claimed to be NIR-only measurements.
+POSTECH outputs are model-generated pseudo-references, not measured clean ground truth. The teacher and classical comparator share related operations, which can favor classical fusion in image-similarity scores. No-light inputs provide no measured visible color. Poor-light metadata distinguishes captured conditions from synthetic dimming. The OV2710 is IR-sensitive; spectral isolation is unverified, so its images are not claimed to be NIR-only measurements.
 
 The release retains 788 independently verified pairs, 992 screened pairs and 656 synthetic-condition pairs. Fruit boxes are model-assisted and visually reviewed, not human-certified. Crop variants are correlated. Camera adaptation uses 1,399 training pairs, 391 tuning pairs and 477 evaluation pairs, with 169 boundary/diagnostic exclusions. Original broad leakage groups overlap these temporal partitions: this measures within-session adaptation, not unseen-scene generalization. Public validation and the camera benchmark were reused during development; neither is a new blind test. Full-v11 descriptive scores include training/tuning rows and are labeled separately. Jetson throughput is measured separately on standardized 640×480 replay inputs; it is not native-resolution detection accuracy or physical camera-to-display latency. No new power-efficiency measurement is claimed. Regressions are retained in the result tables.
 

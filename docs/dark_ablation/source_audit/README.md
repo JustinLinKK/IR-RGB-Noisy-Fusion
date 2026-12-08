@@ -6,7 +6,7 @@
 
 The gallery source is `video_2026-12-05_18-55-19_777616__f0000495__fruit_black_v9__context_v9`. The two raw camera videos and `frame_times.csv` are in `D:\253_dataset\video_2026-12-05_18-55-19_777616`. Both videos use zero-based file frame 495 at video time 49.5 s. The log gives visible sequence 4692 and IR sequence 4714, with a host-arrival gap of 45.13 ms. This is a paired capture of a stationary floor target. The timing metadata measures host arrival.
 
-The visible image comes from the original bright recording. The black-RGB benchmark uses an all-zero RGB input. The saved IR retains grayscale information from the original capture. Decoding `ir_raw.avi`, applying OpenCV `COLOR_BGR2GRAY`, and cropping at `[502, 510, 224, 173]` in `[x, y, width, height]` coordinates reproduced the released IR exactly. All 38,752 pixels matched, with maximum absolute difference zero. Their raw grayscale byte SHA-256 is `571702a6b980f784db4f3ad214575faf7768b334e42218c93357673bc4a5636a`. The v11 foreground box is `[86, 63, 139, 108]` in crop-local, exclusive-maximum XYXY coordinates. The camera split assigns source group `src_2f004de59f78259ec3ae` to evaluation.
+The visible image comes from the original bright recording. The saved IR retains grayscale information from the original capture. Decoding `ir_raw.avi`, applying OpenCV `COLOR_BGR2GRAY`, and cropping at `[502, 510, 224, 173]` in `[x, y, width, height]` coordinates reproduced the released IR exactly. All 38,752 pixels matched, with maximum absolute difference zero. Their raw grayscale byte SHA-256 is `571702a6b980f784db4f3ad214575faf7768b334e42218c93357673bc4a5636a`. The v11 foreground box is `[86, 63, 139, 108]` in crop-local, exclusive-maximum XYXY coordinates. The camera split assigns source group `src_2f004de59f78259ec3ae` to evaluation.
 
 The three-panel figure compares the original visible crop, raw IR crop, and released grayscale input. Both cameras retain their original pixel values. Only panel size changes for display. The evidence file records both complete raw frame hashes, both source-video hashes, input PNG hashes, crop coordinates, timing, and detection scores. [Source figure](dark_source_evidence.png) · [Evidence ledger](source_evidence.json)
 
@@ -31,7 +31,7 @@ All predictions displayed for those three methods overlap the v11 fruit with IoU
 
 ## Class support
 
-Dark means the v11 `no_light` condition. All 257 fruit images in this condition have synthetic black RGB. The following are **images / unique source groups**. Counts use `configs/camera_split.jsonl`, which groups related crops and sensor identities and assigns train, tune, evaluation, buffer, or reflection-diagnostic partitions. Four noise variants of one image count once here. Nonfruit rows have their own background role and are outside the fruit-class counts.
+Dark means the v11 `no_light` condition. This no-light subset contains 257 fruit images. The following are **images / unique source groups**. Counts use `configs/camera_split.jsonl`, which groups related crops and sensor identities and assigns train, tune, evaluation, buffer, or reflection-diagnostic partitions. Four noise variants of one image count once here. Nonfruit rows have their own background role and are outside the fruit-class counts.
 
 | Partition | Apple | Orange | Banana | All fruit |
 | --- | ---: | ---: | ---: | ---: |

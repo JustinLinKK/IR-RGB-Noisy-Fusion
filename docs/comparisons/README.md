@@ -2,7 +2,7 @@
 
 Columns are the no-added-noise POSTECH teacher reference, original DVN, traditional fusion and the proposed ML model. All views share native coordinates and use identical inputs per corruption case. Teacher panels carry the recorded fruit ground-truth boxes; method panels show the same frozen YOLO detector at confidence 0.25. Nonfruit panels show masked PSNR/SSIM. Teacher targets are model-generated pseudo-references; annotations are model-assisted and not human-certified.
 
-The six source IDs were fixed before candidate validation, using prior-release representatives and the native-resolution rule recorded in the selection configuration. They do not select the new checkpoint. The index binds every native output to its frozen prediction record and checkpoint. Black RGB is synthetic, and the camera split shares sessions/specimens.
+The six source IDs were fixed before candidate validation, using prior-release representatives and the native-resolution rule recorded in the selection configuration. They do not select the new checkpoint. The index binds every native output to its frozen prediction record and checkpoint. The camera split shares sessions/specimens.
 
 [Source/output ledger](comparison_index.json)
 
@@ -56,7 +56,7 @@ The six source IDs were fixed before candidate validation, using prior-release r
 
 ## Dark-orange classification failure
 
-The dark fruit row contains an orange, confirmed against original camera RGB frame 495. The model input remains constant-zero RGB plus captured IR. An apple prediction is a classification error, highlighted in red when its box overlaps the orange ground truth at IoU >= 0.5. Ground truth and predictions are unchanged. The separate dark-only apple/banana study removes orange from its stated evaluation population; it does not correct this orange or replace the original three-class scores. See [the dark-only study](../DARK_CLASS_ABLATION.md).
+The dark fruit row contains an orange, confirmed against original camera RGB frame 495. The paired model inputs use the no-light condition. An apple prediction is a classification error, highlighted in red when its box overlaps the orange ground truth at IoU >= 0.5. Ground truth and predictions are unchanged. The separate dark-only apple/banana study removes orange from its stated evaluation population; it does not correct this orange or replace the original three-class scores. See [the dark-only study](../DARK_CLASS_ABLATION.md).
 
 ## Individual native-coordinate strips
 

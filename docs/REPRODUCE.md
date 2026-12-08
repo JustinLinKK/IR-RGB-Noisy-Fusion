@@ -50,7 +50,7 @@ python -m ir_fusion_denoise.score --results results/frozen/ablation_own --partit
 python scripts/compare_scores.py results/frozen/ablation_scores runs/ablation_scores
 ```
 
-The main camera populations are **262 fruit and 215 nonfruit pairs**. Normal/poor/black fruit counts are 128/22/112; nonfruit counts are 170/18/27. The full dataset retains 1,230 main fruit images, 19 reflection diagnostics and 1,187 nonfruit images. Public fruit uses 67 Open Images photographs with normal/dim/black variants and a synthetic grayscale IR proxy; public nonfruit uses 176 POSTECH validation frames with those lighting variants. Detection and quality remain separate. Missing class support is explicit in per-class outputs.
+The main camera populations are **262 fruit and 215 nonfruit pairs**. Normal/poor/no-light fruit counts are 128/22/112; nonfruit counts are 170/18/27. The full dataset retains 1,230 main fruit images, 19 reflection diagnostics and 1,187 nonfruit images. Public fruit uses 67 Open Images photographs with normal/poor-light/no-light variants and a synthetic grayscale IR proxy; public nonfruit uses 176 POSTECH validation frames with those lighting variants. Detection and quality remain separate. Missing class support is explicit in per-class outputs.
 
 ## 4. Replay fusion and detection on GPU
 
@@ -119,7 +119,7 @@ python scripts/export_five_images.py --source v11 --id PAIR_ID --output runs/fiv
 python scripts/export_five_images.py --source public --id PUBLIC_SAMPLE_ID --output runs/public_five_images
 ```
 
-Teacher inputs retain their stored lighting: dim remains dim, black remains black. The adapter duplicates the same pair into a batch of two, resets cached padding, pads right/bottom to multiples of 32 and crops to native size; this accommodates the upstream global branch and does not fabricate a stereo capture. All four corruption cases use the same fixed pseudo-reference.
+Teacher inputs retain their stored lighting: poor light remains poor light, no light remains no light. The adapter duplicates the same pair into a batch of two, resets cached padding, pads right/bottom to multiples of 32 and crops to native size; this accommodates the upstream global branch and does not fabricate a stereo capture. All four corruption cases use the same fixed pseudo-reference.
 
 Each sample has five logical images: clean RGB, noisy RGB, clean IR, noisy IR and teacher fusion. They form **four input pairs**, not five independent pairs. The released display-domain corruption model rounds onto the 8-bit intensity lattice and returns normalized float32 arrays. PNG export and decode preserve those sensor-input values exactly. Fused model outputs are evaluated as float arrays; display PNGs quantize the fused outputs. POSTECH targets are model-generated pseudo-references, not physical clean ground truth. Fruit boxes, validity masks, synthetic-condition labels, spectral limitations and correlated source families remain part of the experiment.
 
